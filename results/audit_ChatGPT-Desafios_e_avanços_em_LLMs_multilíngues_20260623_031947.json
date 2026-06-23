@@ -185,14 +185,911 @@
       "score": 1.0,
       "error": null,
       "timestamp": "2026-06-23T03:21:50.539"
+    },
+    {
+      "chunk_index": 14,
+      "chunk_text": ", 30% menor custo de pré-treino), métodos de tradução seletiva para alinhar dados de instrução",
+      "references": [
+        "[14]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_014.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence mentions selective/LLM translation for multilingual alignment and translation of high-resource data as a common strategy, but it does not state or support a “30% lower pre-training cost.”",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:21:55.420"
+    },
+    {
+      "chunk_index": 15,
+      "chunk_text": ", e criação de benchmarks próprios (ex.: testes nacionais portugueses e novos esquemas de avaliação usados por Amália",
+      "references": [
+        "[15]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_015.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma que foram usados exames nacionais PT-PT, foi criado um benchmark linguístico e há uma nova suite portuguesa de avaliação/benchmarks, além de um harness estendido com tarefas específicas para português usado nas avaliações.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:22:08.019"
+    },
+    {
+      "chunk_index": 16,
+      "chunk_text": "). Em termos de benchmarks, comparamos GLUE/ExtraGLUE, XTREME/XTREME-R, FLORES-101, MMLU/MMLU-ProX, MASSIVE, ASSIN, BRaWaC etc, observando que apenas ExtraGLUE, MMLU-ProX e MASSIVE incluem português explicitamente",
+      "references": [
+        "[7]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_016.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence supports that PORTULAN ExtraGLUE includes Portuguese variants and mentions MASSIVE, XTREME, GLUE, and ASSIN2 in some contexts, but it does not provide enough information to verify the full comparison list or the claim that only ExtraGLUE, MMLU-ProX, and MASSIVE explicitly include Portuguese. Several named benchmarks such as FLORES-101, MMLU-ProX, and BRaWaC are not evidenced.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:22:18.445"
+    },
+    {
+      "chunk_index": 17,
+      "chunk_text": "; muitas tarefas genéricas (NER, QA) carecem de versões em pt. Como lacunas, faltam modelos de larga escala (>10B) para pt, benchs de QA e diálogo nativos em pt, e métricas culturais-linguísticas finas. Recomenda-se: priorizar corpora em pt de alta qualidade (como GigaVerbo, ClassiCC",
+      "references": [
+        "[4]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_017.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence supports the existence and importance of Portuguese corpora such as GigaVerbo and ClassiCC, and mentions limitations of Portuguese evaluation frameworks and the need for fine-grained linguistic benchmarks. However, it does not explicitly establish that NER and QA lack Portuguese versions, that there are no Portuguese models larger than 10B parameters, or that native Portuguese QA and dialogue benchmarks are missing.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:22:30.133"
+    },
+    {
+      "chunk_index": 18,
+      "chunk_text": "), investir em tokenização e quantização específicas (redução de vocabulário)",
+      "references": [
+        "[13]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_018.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma que um tokenizer português otimizado foi transplantado, reduzindo o vocabulário de 151K para 49K tokens, e também menciona que pesquisas devem priorizar técnicas eficientes como quantização para reduzir custos computacionais.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:22:41.198"
+    },
+    {
+      "chunk_index": 19,
+      "chunk_text": ", criar benchmarks centrados no português (e.g. ALBA",
+      "references": [
+        "[5]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_019.md",
+      "label": "SUPPORTED",
+      "justification": "The evidence states that ALBA is a benchmark designed from the ground up for European Portuguese (pt-PT), manually constructed by language experts, and focused on evaluating Portuguese linguistic dimensions.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:22:46.897"
+    },
+    {
+      "chunk_index": 20,
+      "chunk_text": "), e desenvolver diretrizes éticas (proteção de dados, auditoria de viés) antes de implantar LLMs em aplicações lusófonas. \n\n## Avanços recentes (2021–2026) \n\n- Modelos e arquiteturas: Os LLMs modernos são majoritariamente Transformers (decodificador) com aprimoramentos recentes: LLaMA (Meta, 2023) introduziu norma pré-ativação (RMSNorm), embeddings rotatórios (RoPE) e ativações SwiGLU",
+      "references": [
+        "[1]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_020.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence supports some elements, such as privacy concerns, the need for safety guidelines, Transformer-based architectures, and LLaMA/Llama-based use of RMSNorm, RoPE, and SwiGLU. However, it does not explicitly support developing ethical guidelines specifically before deploying LLMs in lusophone applications, does not mention bias auditing in that context, and does not establish that modern LLMs are mostly decoder-only Transformers or that Meta’s 2023 LLaMA introduced all listed components.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:22:56.014"
+    },
+    {
+      "chunk_index": 21,
+      "chunk_text": ". Modelos diversos usam técnicas de eficiência (ALiBi em Falcon/Claude, SwiGLU em Llama, GeGLU em Gemma)",
+      "references": [
+        "[18]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_021.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia que Falcon usa ALiBi, LLaMA usa SwiGLU e Gemma usa GeGLU, mas não menciona Claude usando ALiBi. Portanto, a afirmação completa não é verificável apenas com a evidência fornecida.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:23:02.062"
+    },
+    {
+      "chunk_index": 22,
+      "chunk_text": ". O uso de arquiteturas misturadas (Mixture-of-Experts) ou variantes emergentes (Pythia, RWKV) foi estudado, mas os mais populares são ainda decodificadores densos. \n\n- Pré-treinamento: Iniciativas multilíngues (GPT-3/4, BLOOM, XLM-R) treinaram trilhões de tokens em grande escala. Lançamentos como GPT-4 (2023), LLaMA-3 (2024) e Qwen-3 (Alibaba, 2025) aproveitaram crescentes volumes de texto. Para o português, foram reunidos grandes corpora: o GigaVerbo original (Correa et al. 2025) reuniu 200B tokens em pt",
+      "references": [
+        "[19]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_022.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia apenas partes da alegação, como a existência de trabalhos com Mixture-of-Experts, a preferência por modelos decoder-only em certo contexto, e que GigaVerbo reuniu mais de 200B tokens em português. Porém, não há evidência suficiente sobre Pythia, RWKV, popularidade relativa de decodificadores densos, GPT-3/4, BLOOM, LLaMA-3, nem que esses lançamentos treinaram ou aproveitaram trilhões/crescentes volumes de texto.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:23:12.291"
+    },
+    {
+      "chunk_index": 23,
+      "chunk_text": ", ClassiCC-PT (Almeida et al. 2025) construiu 120B tokens filtrados",
+      "references": [
+        "[19]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_023.md",
+      "label": "SUPPORTED",
+      "justification": "The evidence states that ClassiCC-PT, developed by almeida2025buildinghighqualitydatasetsportuguese, is a Portuguese web corpus with approximately 120 billion tokens, built using a reproducible processing/filtering pipeline.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:23:19.158"
+    },
+    {
+      "chunk_index": 24,
+      "chunk_text": ", e GigaVerbo-v2 (Correa et al. 2026) expandiu para 320B tokens limpos",
+      "references": [
+        "[4]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_024.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence supports that GigaVerbo-v2 is a cleaned corpus of about 320B tokens, but it does not identify it as “Correa et al. 2026,” so the claim is not fully verified by the provided evidence.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:23:29.698"
+    },
+    {
+      "chunk_index": 25,
+      "chunk_text": ". Estes projetos incluem dados anotados (qualidade educacional/toxicidade) para melhor filtragem. Com isso, modelo nativo de médio porte (Tucano, 1–3B) já iguala ou supera modelos multilíngues de tamanho similar com corpora muito maiores",
+      "references": [
+        "[20]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_025.md",
+      "label": "SUPPORTED",
+      "justification": "The evidence states that Tucano 2 uses a Portuguese corpus enriched with educational and toxicity annotations and includes annotation/filtering models. It also states that Tucano models outperform or match comparable-size multilingual models trained with substantially larger computational budgets and broader multilingual corpora, with specific evidence of Tucano2-qwen-1.5B outperforming Qwen3-1.7B.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:23:40.542"
+    },
+    {
+      "chunk_index": 26,
+      "chunk_text": ". \n\n- Ajuste fino e RLHF: A virada de 2022 com InstructGPT (Ouyang et al., 2022) e ChatGPT (OpenAI 2022) consolidou RLHF e instrução como padrão. Estudos destacam que “as capacidades do ChatGPT advêm de SFT de alta qualidade e RLHF intenso”",
+      "references": [
+        "[2]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_026.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence supports that ChatGPT’s capabilities arise from quality supervised fine-tuning data and intense RLHF, and that SFT/RLHF are typical alignment stages. However, it does not explicitly state that 2022 was a turning point, that InstructGPT is involved, or that InstructGPT and ChatGPT consolidated RLHF and instruction tuning as the standard.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:23:48.051"
+    },
+    {
+      "chunk_index": 27,
+      "chunk_text": ". Isso estimulou emergir de modelos de chat específicos multilíngues (Qwen-Chat, Llama-Chat, Baichuan-Chat), mas quase todos são calibrados com feedback humano majoritariamente em inglês",
+      "references": [
+        "[2]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_027.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence states that Qwen-Chat, LLaMA-Chat, and Baichuan 2-Chat emerged and underwent SFT and RLHF, but it does not state that almost all are calibrated with human feedback predominantly in English, nor does it fully establish the claimed causal relationship.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:23:54.632"
+    },
+    {
+      "chunk_index": 28,
+      "chunk_text": ". Iniciativas recentes em português (p. ex. Tucano 2 e Amália) também aplicam ajuste de instruções usando conjuntos criados por tradutores e especialistas em pt (ver seção de métodos). \n\n**==> picture [389 x 183] intentionally omitted <==**\n\n## Desafios técnicos \n\n- Dados (escassez e qualidade): Apesar de grande número de falantes, o português carece de corpora filtrados comparáveis a línguas de alta-recurso. Corpora multilíngues amplos (mC4, OSCAR, Wiki) incluem apenas modestos terabytes em pt",
+      "references": [
+        "[8]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_028.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence supports that Tucano 2 includes supervised fine-tuning and preference datasets and that Portuguese has limited large-scale pretraining corpora, but it does not state that Tucano 2 or Amália use instruction tuning datasets created by translators and Portuguese experts. It also does not substantiate the specific claim that mC4, OSCAR, and Wiki contain only modest terabytes in Portuguese.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:24:00.764"
+    },
+    {
+      "chunk_index": 29,
+      "chunk_text": ". Iniciativas como ClassiCC-PT construíram 120B tokens usando filtros de idioma e heurísticas de qualidade",
+      "references": [
+        "[19]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_029.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma que o ClassiCC-PT introduz um corpus português de cerca de 120B tokens e menciona filtros aprendidos para português, filtragem específica de idioma e regras de filtragem/seleção como MassiveWeb e C4, o que sustenta o uso de filtros de idioma e heurísticas/regras de qualidade.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:24:10.410"
+    },
+    {
+      "chunk_index": 30,
+      "chunk_text": ", enquanto Tucano/GigaVerbo-v2 usaram LLMs anotadores para refinar 320B de dados",
+      "references": [
+        "[4]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_030.md",
+      "label": "SUPPORTED",
+      "justification": "The evidence states that Tucano 2/GigaVerbo-v2 constructs an approximately 320B-token Portuguese corpus enriched with annotations, uses annotation/filtering models for data curation, and specifically employs an LLM judge (Qwen2.5-32B-Instruct) to annotate document quality.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:24:21.088"
+    },
+    {
+      "chunk_index": 31,
+      "chunk_text": ". Ainda assim, o balanceamento permanece: textos científicos e educacionais são raros; conteúdo do web (blogs, notícias) domina. A curadoria com múltiplos filtros (idioma, domínio, toxicidade) tem sido empregada",
+      "references": [
+        "[4]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_031.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence mentions filtering pipelines including educational quality and toxicity, and rule-based filters using metadata such as source URLs, but it does not state that scientific and educational texts are rare, that blogs/news dominate, or that filters specifically include language, domain, and toxicity together.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:24:25.438"
+    },
+    {
+      "chunk_index": 32,
+      "chunk_text": ", mas falta padronização global. A falta de paralelismo (corpora bilíngues de alta qualidade) limita alinhamento. \n\n- Tokenização e subword: Tokenizadores multilíngues genéricos tratam palavras portuguesas fragmentando demais. Trabalhos recentes treinaram tokenizadores específicos: p.ex. um SentencePiece em mistura 40% pt, 40% en, 20% código (49K vocab) atingiu fertilidade 1.51 (menor entre comparados) e compressão 2.88 chars/token",
+      "references": [
+        "[13]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_032.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia que um tokenizador treinado com SentencePiece em mistura 40% português, 40% inglês e 20% código obteve fertilidade 1.51 e compressão 2.88 chars/token, sendo o menor/maior entre comparados. Porém, não há evidência sobre falta de padronização global, falta de corpora bilíngues de alta qualidade limitando alinhamento, vocabulário de 49K, nem que tokenizadores multilíngues genéricos fragmentem demais palavras portuguesas.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:24:31.807"
+    },
+    {
+      "chunk_index": 33,
+      "chunk_text": ". Isso gerou ~30% de economia de FLOPs no pré-treinamento",
+      "references": [
+        "[13]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_033.md",
+      "label": "SUPPORTED",
+      "justification": "The evidence states that using the tokenizer for training on 500 billion tokens would require fewer FLOPs than Qwen3’s tokenizer, corresponding to a reduction/compute savings of approximately 30%.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:24:36.909"
+    },
+    {
+      "chunk_index": 34,
+      "chunk_text": ", pois reduz tokens. A implantação de tokenização domínio-específica (e.g. para educação ou jurídico) é sugerida para manter eficiência. \n\n- Transferência cross-línguas e alinhamento: MLLMs pré-treinados multilíngues (mBERT, XLM-R, BLOOM etc.) proporcionam transferência zero-shot. Contudo, estudos mostram grandes lacunas: GPT-4 comete ~5× mais erros em línguas de baixíssimo recurso (incluindo pt?) do que em inglês",
+      "references": [
+        "[9]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_034.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia apenas afirmações gerais de que tokenizadores específicos de domínio podem reduzir tokens/custos e que MLLMs podem apresentar transferência cross-lingual zero-shot/few-shot. Porém, não verifica a lista específica de modelos citados nem a afirmação quantitativa de que GPT-4 comete cerca de 5× mais erros em línguas de baixíssimo recurso, incluindo português, do que em inglês.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:24:46.617"
+    },
+    {
+      "chunk_index": 35,
+      "chunk_text": ". Métodos de alinhamento sem paralelo incluem tradução automática de dados de instrução (com dificuldades como preservação de código e fórmulas",
+      "references": [
+        "[14]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_035.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia que traduzir dados de alinhamento/instrução de alta disponibilidade é uma estratégia comum e que a tradução pode falhar ao preservar código e expressões matemáticas. Porém, ela não estabelece que isso seja um método de alinhamento 'sem paralelo'.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:24:56.608"
+    },
+    {
+      "chunk_index": 36,
+      "chunk_text": "), aprendizado de representações comuns ou pivote em inglês. A estratégia de tradução seletiva (preservar trechos não traduzíveis) mostrou melhoria em idiomas como hindi",
+      "references": [
+        "[14]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_036.md",
+      "label": "SUPPORTED",
+      "justification": "The evidence states that selective translation preserves non-translatable content and significantly improves model performance, with experiments focused on Hindi. It also mentions approaches using English as the pivot language in cross-lingual alignment.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:25:06.524"
+    },
+    {
+      "chunk_index": 37,
+      "chunk_text": "e pode ser aplicada ao português. Ainda assim, não há solução única: treinamentos contínuos em pt (fine-tuning no idioma) tendem a melhorar desempenho",
+      "references": [
+        "[22]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_037.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma que o continual pretraining em português pode gerar ganhos substanciais, que adaptar um modelo ao idioma-alvo leva a melhorias de desempenho, e que SFT em português melhora capacidades de seguir instruções. Também afirma que os resultados são mistos e que o continual pretraining não é garantido, exigindo desenho cuidadoso, o que apoia a ideia de que não há solução única.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:25:13.726"
+    },
+    {
+      "chunk_index": 38,
+      "chunk_text": ". \n\n- Eficiência computacional e compressão: Treinar LLMs trilionários tokens exige hardware massivo. Soluções incluem: distilação para modelos menores (ex. versões 0.5–4B como Tucano, Curió) e quantização (e.g. 4/8-bit pós-treinamento). A redução de vocabulário (viabilizada por “tokenizer transplantation” com OMP",
+      "references": [
+        "[13]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_038.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia que o treinamento em trilhões de tokens exige muitos recursos e menciona distilação, quantização, tokenização eficiente e tokenizer transplantation como estratégias de eficiência. Porém, não confirma detalhes específicos do claim, como distilação para modelos Tucano/Curió, quantização pós-treinamento 4/8-bit, redução de vocabulário via tokenizer transplantation ou OMP.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:25:22.521"
+    },
+    {
+      "chunk_index": 39,
+      "chunk_text": ") corta ~68% dos parâmetros de embedding",
+      "references": [
+        "[23]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_039.md",
+      "label": "SUPPORTED",
+      "justification": "The evidence explicitly states that reducing the vocabulary from 151K to 49K “removes approximately 68% of embedding parameters.”",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:25:24.826"
+    },
+    {
+      "chunk_index": 40,
+      "chunk_text": ". Além disso, otimizações de infraestrutura (atenção linear, FlashAttention) e paralelismo distribuído (DDP/FSDP) têm sido adotadas nas implementações mais recentes",
+      "references": [
+        "[1]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_040.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência mostra adoção de FlashAttention2 e estratégias de paralelismo distribuído DDP/FSDP, mas não afirma explicitamente a adoção de 'atenção linear' como otimização nas implementações mais recentes.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:25:31.352"
+    },
+    {
+      "chunk_index": 41,
+      "chunk_text": ". Contudo, o custo energético de treinos prolongados (centenas de bilhões de tokens) segue restritivo, aumentando o apelo por estratégias de few-shot e LoRA para adaptação eficiente. \n\n- Avaliação e benchmarks: Avaliar LLMs em pt-específico é desafiador. Muitos benchmarks existentes têm ruído estatístico alto. Por exemplo, texto explica que \n\nbenchmarks gerativos em português precisariam de ~1T tokens de referência para serem estáveis",
+      "references": [
+        "[25]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_041.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence supports that LLM training can have high computational cost, that continued pretraining and LoRA can improve efficiency, and that some Portuguese benchmarks show volatility or may require 755B–1T+ tokens for meaningful signal. However, it does not mention few-shot strategies, does not explicitly state that energy costs of hundreds-of-billions-token training remain restrictive, and does not state that Portuguese generative benchmarks need ~1T reference tokens to be stable.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:25:38.431"
+    },
+    {
+      "chunk_index": 42,
+      "chunk_text": ". O PORTULAN ExtraGLUE (2024) criou versões pt-PT/pt-BR de tarefas do GLUE/SuperGLUE",
+      "references": [
+        "[7]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_042.md",
+      "label": "SUPPORTED",
+      "justification": "The evidence states that PORTULAN ExtraGLUE relies on machine translation of tasks from GLUE and SuperGLUE and provides versions of several tasks for European Portuguese (pt-PT) and Brazilian Portuguese (pt-BR), with a 2024 reference.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:25:41.289"
+    },
+    {
+      "chunk_index": 43,
+      "chunk_text": ", mas não engloba tarefas em profundidade (não cobre Q&A, diálogo). Benchmarks multilíngues como XTREME/XTREME-R incluem português apenas incidentalmente (maior foco em idiomas como espanhol, alemão) e não possuem conjuntos dedicados de pt",
+      "references": [
+        "[5]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_043.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence discusses limited Portuguese benchmarks and some Portuguese benchmark suites, including tasks such as question answering in one suite, but it does not mention XTREME/XTREME-R, their language coverage, whether Portuguese is incidental, or whether they lack dedicated Portuguese sets. The antecedent of the first clause is also unclear from the claim.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:25:49.029"
+    },
+    {
+      "chunk_index": 44,
+      "chunk_text": ". Outros benchmarks multilingues de uso geral (MMLU, MASSIVE) incluem pt em suas línguas avaliadas, mas não testam nuances culturais. Em resumo, a ausência de task-specific benchmarks nativos em pt (e.g. QA em pt, NER pt-br, diálogo pt-pt) dificulta medição precisa de progresso. \n\n## Desafios éticos \n\n- Vieses culturais e linguísticos: Modelos LLM refletem tendências nos dados. Estudos mostram que LLMs tendem a reproduzir predominância do português do Brasil, negligenciando variantes europeias",
+      "references": [
+        "[5]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_044.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence supports related points that culturally aware evaluation is needed, pt-PT is affected by data/benchmark imbalance toward pt-BR, and many non-English languages lack native-language assessment benchmarks. However, it does not state that MMLU or MASSIVE include Portuguese or fail to test cultural nuances, nor does it directly show an absence of native task-specific Portuguese benchmarks or studies demonstrating LLMs reproduce Brazilian Portuguese predominance while neglecting European variants.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:26:00.936"
+    },
+    {
+      "chunk_index": 45,
+      "chunk_text": ". Cadências culturais e valores são mais fielmente captados em línguas com muitos recursos: GPT-4 apresentou 44% de variância em capacidade de refletir valores correlacionada ao volume de recursos digitais da língua",
+      "references": [
+        "[9]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_045.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma explicitamente que 44% da variância na capacidade do GPT-4o de refletir valores sociais correlaciona-se com a disponibilidade de recursos digitais/online na língua, e que línguas de menor recurso tiveram taxas de erro muito maiores do que línguas de maior recurso.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:26:08.247"
+    },
+    {
+      "chunk_index": 46,
+      "chunk_text": ". Isso evidencia que idiomas de pouca representação (como pt-PT) podem ter saliência reduzida. Há risco de perpetuar estereótipos regionais ou falhas de entendimento cultural (e.g. frases idiomáticas locais). Além disso, vieses socioeconômicos podem emergir se corpora de comunidades urbanas dominarem. Ainda faltam benchmarks e métricas específicas para avaliar viéses em português. \n\n- Segurança: LLMs podem gerar conteúdo ofensivo, tóxico ou não-intencional. Ferramentas de moderação baseadas em listas de palavras ou classificadores ajudam, mas tendem a ser baseadas em inglês. Desafios incluem prompt injection, evasão de filtros, e criação de instruções perigosas (“jailbreak”). Apesar de técnicas de alinhamento (RLHF) reduzirem outputs nocivos, sua eficácia em português não é bem estudada. Projetos como Amália incorporam testes de segurança e aprendizado por reforço focados em pt",
+      "references": [
+        "[15]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_046.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence supports that pt-PT is under-represented relative to pt-BR, that benchmarks are lacking or English/translation-centric, and that idioms/regional variation can be poorly evaluated. However, it does not provide evidence for socioeconomic bias from urban corpora, moderation tools being English-based, prompt injection/jailbreak risks, RLHF effectiveness in Portuguese, or Amália incorporating safety tests and reinforcement learning focused on pt.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:26:16.259"
+    },
+    {
+      "chunk_index": 47,
+      "chunk_text": ", mas ainda há lacuna de metodologias de defesa linguísticas específicas (e.g. detecção de toxicidade em pt). \n\n- Privacidade: Grandes LLMs memorizaram trechos de seu treinamento (Carlini et al. 2023), o que permite ataques de inferência de associação (Membership Inference) ou extração de dados sensíveis",
+      "references": [
+        "[10]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_047.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence supports that LLMs can memorize training data and that such data may be extracted by adversaries, with MIAs discussed as privacy threats. However, it does not explicitly establish a gap in language-specific defense methodologies, specifically for Portuguese toxicity detection, so the full claim is not fully verified.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:26:27.233"
+    },
+    {
+      "chunk_index": 48,
+      "chunk_text": ". Em português, isso poderia revelar informações pessoais presentes nos dados (dados de nomes brasileiros, documentos, posts privados). Abordagens de proteção incluem pré-processamento para remover PII e técnicas de treinamento diferenciado (DP-SGD), mas seu uso em LLMs comerciais é raro. Pesquisadores de privacidade recomendam cuidado no uso de dados fechados ou sensíveis ao coletar corpora em pt",
+      "references": [
+        "[10]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_048.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence supports general privacy concerns in LLMs, including memorization/leakage of sensitive training data, PII filtering, sanitizing training data, and differential privacy as defenses. However, it does not specifically mention Brazilian names, documents, private posts, DP-SGD, rarity of such techniques in commercial LLMs, or privacy researchers recommending caution with closed or sensitive Portuguese corpora.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:26:32.977"
+    },
+    {
+      "chunk_index": 49,
+      "chunk_text": ". \n\n- Desinformação: LLMs multilíngues podem criar narrativas convincentes sem verificação de fatos, potencializando fake news. Em comunidades lusófonas, onde revisão de conteúdo digital é menor, há risco aumentado de disparo de desinformação. A literatura sugere uso de grounding (ligar respostas a fontes confiáveis) e modelos de fact-checking, mas implementações para português ainda são incipientes. \n\n- Direitos Autorais e uso ético: A legalidade de usar textos protegidos em treino de LLMs é controversa. No Brasil, por exemplo, a Folha de S.Paulo entrou com ação contra OpenAI (agosto de 2025), alegando que o ChatGPT foi treinado sem autorização em conteúdos protegidos do jornal, violando direitos de reprodução e causando concorrência desleal",
+      "references": [
+        "[11]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_049.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence supports only limited parts, such as risks of LLM inaccuracy and a Folha lawsuit against OpenAI for copyright infringement and unfair competition in August 2025. It does not state that multilingual LLMs create convincing fake-news narratives, that lusophone communities have less digital content review and increased misinformation risk, that grounding/fact-checking implementations for Portuguese are incipient, or that Folha specifically alleged unauthorized training on protected texts.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:26:42.332"
+    },
+    {
+      "chunk_index": 50,
+      "chunk_text": ". Ela exige até mesmo a destruição dos modelos que contêm infracção",
+      "references": [
+        "[12]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_050.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma que Folha solicita “the destruction of the models involved in the infringement”, o que corresponde à alegação de que ela exige a destruição dos modelos relacionados à infração.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:26:46.576"
+    },
+    {
+      "chunk_index": 51,
+      "chunk_text": ". Esse caso espelha debates globais sobre “fair use” (não tipificado no Brasil) e destaca a necessidade de cuidados com licenciamento de dados (usar fontes abertas ou de domínio público) e eventual rastreabilidade de conteúdo gerado. LLMs devem ser projetados para citar fontes quando apropriado, e políticas transparentes de uso de dados são fundamentais. \n\n- Impacto social e inclusão linguística: A expansão de LLMs amplia o acesso à tecnologia, mas pode aumentar desigualdades: línguas mais ricas continuam a receber melhorias (mais dados, melhores modelos), enquanto as minorias (dialetos, línguas indígenas) ficam atrás. Isso pode exacerbar a “divisão digital” já observada",
+      "references": [
+        "[9]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_051.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia a parte sobre desigualdades linguísticas e divisão digital: afirma que línguas de alto recurso têm mais dados e melhores modelos, enquanto línguas de baixo recurso ficam para trás e isso pode piorar divisões digitais. Porém, não há evidência sobre debates de “fair use”, sua tipificação no Brasil, licenciamento de dados, domínio público, rastreabilidade de conteúdo gerado, obrigação de citar fontes ou políticas transparentes de uso de dados.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:26:52.188"
+    },
+    {
+      "chunk_index": 52,
+      "chunk_text": ". Além disso, existe impacto em empregos (tradução, escrita), educação e privacidade cultural. Para combater isso, é recomendada inclusão ativa de comunidades diversas no desenvolvimento de LLMs, treinamento em línguas de herança e popularização de modelos open-source locais. Por exemplo, o consórcio do LLM Amália enfocou pt-PT e criou benchmarks próprios",
+      "references": [
+        "[15]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_052.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia parcialmente a necessidade de inclusão linguística/cultural, benchmarks pt-PT como ALBA e recursos open-source. Porém não fornece suporte para impactos em empregos de tradução/escrita, educação, 'privacidade cultural', treinamento em línguas de herança, nem afirma que o consórcio do LLM Amália enfocou pt-PT e criou benchmarks próprios.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:26:59.409"
+    },
+    {
+      "chunk_index": 53,
+      "chunk_text": ", incentivando que futuras políticas de AI apoiem modelos específicos por região. \n\n## Abordagens e soluções propostas \n\n- Filtros e curadoria de dados: Projetos como ClassiCC-PT e GigaVerbo/GigaVerbo-v2 utilizam pipelines robustos de filtragem (detecção de idioma, qualidade educacional, toxicidade) para obter corpora limpos",
+      "references": [
+        "[4]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_053.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia que GigaVerbo-v2 usa filtragem específica por idioma e classificadores/annotações de qualidade educacional e toxicidade, e menciona ClassiCC-PT como corpus português relacionado a pipelines de filtragem. Porém, não afirma que futuras políticas de AI devem apoiar modelos específicos por região, nem mostra que ClassiCC-PT e GigaVerbo/GigaVerbo-v2 todos utilizem especificamente detecção de idioma, qualidade educacional e toxicidade para obter corpora limpos.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:27:08.922"
+    },
+    {
+      "chunk_index": 54,
+      "chunk_text": ". Por exemplo, Tucano 2 empregou classificadores treinados (usando GPT-base) para rotular 700K documentos e refinar 320B de tokens",
+      "references": [
+        "[4]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_054.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence states that Tucano 2 built a 320B-token Portuguese corpus with annotations and trained annotation/filtering classifiers, but it does not state that GPT-base was used, that 700K documents were labeled, or that those classifiers refined 320B tokens.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:27:14.218"
+    },
+    {
+      "chunk_index": 55,
+      "chunk_text": ". Metodologias de filtragem LLM-driven (FineWeb, Textbooks need filters) surgem na literatura",
+      "references": [
+        "[21]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_055.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma explicitamente que filtros aprendidos, especialmente abordagens LLM-as-a-Judge, são usados para refinar qualidade de datasets e cita gunasekar2023textbooksneed e penedo2024finewebdatasetsdecantingweb, além de dizer que trabalhos recentes demonstraram filtros de qualidade baseados em julgamentos de LLM.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:27:21.007"
+    },
+    {
+      "chunk_index": 56,
+      "chunk_text": ". A geração sintética de dados (expansão via LLM) é sugerida para compensar lacunas temáticas ou dialetais; Tucano2 gerou 9.3B tokens sintéticos para estender cobertura de domínio",
+      "references": [
+        "[4]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_056.md",
+      "label": "SUPPORTED",
+      "justification": "The evidence states that Tucano 2 used 9.3 billion synthetic tokens “to mitigate domain gaps” and that GigaVerbo-v2 Synth was generated to fill gaps in domains where web data are scarce or low quality. It also describes synthetic/model-generated data augmentation as a way to supplement limited datasets.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:27:27.251"
+    },
+    {
+      "chunk_index": 57,
+      "chunk_text": ". \n\n- Tokenização e compressão: Tokenizadores customizados demonstraram ganhos claros: Treinar um SentencePiece exclusivo pt/en/código reduziu tokens e custo",
+      "references": [
+        "[13]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_057.md",
+      "label": "SUPPORTED",
+      "justification": "The evidence states that a tokenizer was trained with SentencePiece on a Portuguese/English/code mixture, achieved lower fertility and higher compression efficiency than compared tokenizers, and produced estimated computational cost savings of roughly 30% and 34% versus other tokenizers.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:27:35.048"
+    },
+    {
+      "chunk_index": 58,
+      "chunk_text": ". Esquemas como unigram ou novos vocabulários híbridos podem ser \n\nexplorados para outras línguas românicas (ex: galego)",
+      "references": [
+        "[13]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_058.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence says the Portuguese-focused findings/pipeline may be replicated for other languages and discusses adaptation to new languages, but it does not mention unigram schemes, hybrid vocabularies, or Galician specifically.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:27:39.251"
+    },
+    {
+      "chunk_index": 59,
+      "chunk_text": ". Outras técnicas de compressão incluem sub-espaces semânticos compartilhados (OMP) e quantização de embeddings. Transplantar tokenizador de modelo base (i.e. converter modelos multilíngues para vocabulário pt) usando OMP economizou ~68% dos parâmetros de embedding",
+      "references": [
+        "[23]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_059.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia que o transplante de tokenizador usando OMP reduziu o vocabulário de 151K para 49K e removeu aproximadamente 68% dos parâmetros de embedding. Porém, não sustenta explicitamente que OMP seja um 'sub-espaço semântico compartilhado' nem menciona especificamente 'quantização de embeddings' como técnica de compressão.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:27:46.028"
+    },
+    {
+      "chunk_index": 60,
+      "chunk_text": ". Tais técnicas tornam possível adaptar modelos “prontos” (e.g. Qwen ou Llama) para português sem retraíno completo. \n\n- Ajuste fino multilíngue: Estudos indicam ganho ao treinar modelos base (inicialmente em inglês) com dados específicos do idioma alvo",
+      "references": [
+        "[22]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_060.md",
+      "label": "SUPPORTED",
+      "justification": "The evidence states that continual pretraining/adapting existing models to Portuguese yields performance gains, including when starting from a base model originally trained exclusively or primarily in English. It also mentions adapting larger multilingual base models to Portuguese, examples involving Qwen and LLaMA-based models, and approaches such as continual pretraining and low-rank adaptation rather than training from scratch.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:27:53.612"
+    },
+    {
+      "chunk_index": 61,
+      "chunk_text": ". Em alinhamento, além de RLHF, destacam-se métodos como aprendizado de preferência multilingue. Pesquisas recentes criaram conjuntos de preferências em pt (GPT-generated comparações, similar ao MELD 2023) para calibrar respostas",
+      "references": [
+        "[4]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_061.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence supports general points about alignment, RLHF, preference tuning, and multilingual preference tuning, and mentions a Portuguese-focused case study. However, it does not state that recent research created Portuguese preference datasets with GPT-generated comparisons similar to MELD 2023 for calibrating responses.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:27:58.445"
+    },
+    {
+      "chunk_index": 62,
+      "chunk_text": ". Em 2025, modelos de preferência multilíngue (como Mixture-of-Preferences) mostram que incluir pares comparativos traduzidos pode melhorar o alinhamento. Estas técnicas visam tornar respostas mais seguras e culturalmente adequadas em pt. \n\n- Mitigação de viés: Propõe-se balancear dados incluindo fontes portuguesas diversas (jornais regionais, comunidades online). Alguns trabalhos sugerem ajustar representações por finetuning adversarial (penalizar saídas enviesadas). Ferramentas de avaliação de viés (ex.: lidar com conteúdo sensível ou estereótipos raciais/sexuais em pt) ainda são rudimentares. Porém, esforços acadêmicos já incluem conjuntos para medir comportamento de gênero/raça em pt e punem outputs problemáticos durante RLHF. Ex.: os filtros de toxicidade em ClassiCC-PT",
+      "references": [
+        "[26]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_062.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence mentions multilingual preference tuning, translated preference pairs, RLHF/DPO, and Portuguese model adaptation, but it does not mention 2025 Mixture-of-Preferences, Portuguese-specific cultural safety outcomes, bias mitigation via diverse Portuguese sources or adversarial finetuning, rudimentary bias tools, gender/race behavior datasets in Portuguese, or ClassiCC-PT toxicity filters.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:28:04.800"
+    },
+    {
+      "chunk_index": 63,
+      "chunk_text": "ajudam a reduzir conteúdo abusivo. \n\n- Privacidade: A adoção de DP-SGD (differential privacy) em LLMs massivos é conceitualmente viável, mas raramente praticada devido à queda de desempenho. Alternativas incluem data scrubbing (remover PII antes do treino) e criação de detonadores para re-identificação. Pesquisas recentes propõem “privacy attacks” para verificar vulnerabilidades, seguido de ajustes (p.ex. exemplos fictícios no dado de treino para confundir memorização). Tais métodos requerem desenvolvimento específico para língua portuguesa. \n\n- Melhoria de benchmarks: Para enfrentar ausência de dados de avaliação pt, vários grupos criaram ou adaptaram benchmarks: PORTULAN ExtraGLUE (traduzindo GLUE/SuperGLUE)",
+      "references": [
+        "[7]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_063.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence mentions privacy risks, memorization, membership inference attacks, differential privacy/DPSGD trade-offs, sanitizing training data, and filtering PII/toxicity. However, it does not support several specific claims, including that DP-SGD is rarely practiced in massive LLMs, creation of re-identification 'detonators', use of fictitious examples to confuse memorization, the need for Portuguese-specific development for these methods, or PORTULAN ExtraGLUE translating GLUE/SuperGLUE.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:28:12.042"
+    },
+    {
+      "chunk_index": 64,
+      "chunk_text": "; ALBA (pt-PT específico, 2026)",
+      "references": [
+        "[5]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_064.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence supports that ALBA is specifically designed for pt-PT/European Portuguese, but it does not state or support the year 2026.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:28:16.535"
+    },
+    {
+      "chunk_index": 65,
+      "chunk_text": "; e utiliza-se exames nacionais e conteúdos educativos reais para avaliar geração de linguagem",
+      "references": [
+        "[15]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_065.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence states that some Portuguese benchmarks include exam-based question answering and are implemented as generative tasks, but it does not explicitly state that national exams and real educational content are used to evaluate language generation.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:28:20.283"
+    },
+    {
+      "chunk_index": 66,
+      "chunk_text": ". Recomenda-se criar tarefas reais de QA, diálogo e raciocínio em português (p.e. baseado em ENEM, gabaritos, sinais de rádio amador). Método de “LLM como juiz” (usado em ALBA) permite escala de avaliação sem depender só de humanos",
+      "references": [
+        "[6]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_066.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia que ALBA usa um framework de LLM-as-a-judge para avaliação escalável e que há benchmarks portugueses incluindo ENEM e tarefas de QA. Porém, não afirma a recomendação de criar tarefas reais de QA, diálogo e raciocínio em português, nem menciona gabaritos ou sinais de rádio amador.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:28:25.290"
+    },
+    {
+      "chunk_index": 67,
+      "chunk_text": ". \n\n## Benchmarks multilíngues e em português \n\n|||||Port.|\n|---|---|---|---|---|\n|||||coberto? /|\n|||||Observaçõe|\n|Benchmark|Ano|Tarefas|Idiomas|s|\n|GLUE|2018|Classificaçã|Inglês (9|Não inclui|\n|||o (NLI,|tasks)|PT. Base de|\n|||CoLA, etc),||muitas|\n|||QA simples||tarefas de|\n|||||NLU em|\n|||||inglês.|\n|PORTULAN|2024|Tarefas|pt-PT, pt-BR|Sim|\n|ExtraGLUE||GLUE/Super||(pt-PT/pt-BR|\n|||GLUE||). Primeiro|\n|||traduzidas||conjunto|\n|||(NLI, CoLA||GLUE-like|\n|||etc.)||completo em|\n|||||português",
+      "references": [
+        "[7]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_067.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence supports that GLUE was originally developed for English and that PORTULAN ExtraGLUE (2024) builds on GLUE/SuperGLUE with machine-translated tasks for pt-PT and pt-BR. However, it does not explicitly verify several table details, such as GLUE having 9 tasks, the exact task list, or PORTULAN ExtraGLUE being the first complete GLUE-like benchmark in Portuguese.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:28:33.289"
+    },
+    {
+      "chunk_index": 68,
+      "chunk_text": "|\n|||||.|\n|XTREME|2020|XNLI,|40 línguas|Português|\n|||PAWS-X,|(multilíngue)|não teve|\n|||POS, NER,||conjuntos|\n|||QA (XQuAD,||dedicados|\n|||MLQA),||(foco em|\n|||Tatoeba,||idiomas|\n|||BUCC||como en, es,|\n|||||zh).|\n|XTREME-R|2022|Expande|~50 línguas|Similarment|\n|||XTREME||e não|\n|||com mais||enfatiza PT.|\n|||tarefas e|||\n|||estilos|||\n|FLORES-10|2021|Tradução|101 línguas|Inclui|\n|1||automática||Português|\n|||(conjunto de||(pt-PT e|\n|||teste||pt-BR) para|\n|||multilingue)||pares en-pt.|\n|||||Foco em|\n|||||tradução.|\n|MMLU|2021|Conhecimen|14 línguas|Inclui|\n|(Multi)||to geral e|(traduzidas)|Português|\n|||||(perguntas|\n\n|||||Port.|\n|---|---|---|---|---|\n|||||coberto? /|\n|||||Observaçõe|\n|Benchmark|Ano|Tarefas|Idiomas|s|\n|||raciocínio||traduzidas).|\n|||(57 subj.)||Mede|\n|||||desempenh|\n|||||o de|\n|||||conheciment|\n|||||o.|\n|MMLU-ProX|2023|Evolução de|29 línguas|Inclui|\n|||MMLU (29||Português|\n|||línguas)||(PT)",
+      "references": [
+        "[16]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_068.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence mentions XTREME as a 2020 massively multilingual multitask benchmark and references some datasets such as XNLI and XQuAD, but it does not provide enough information to verify the detailed table claims about XTREME tasks/languages/Portuguese coverage, XTREME-R, FLORES-101, MMLU, or MMLU-ProX.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:28:39.820"
+    },
+    {
+      "chunk_index": 69,
+      "chunk_text": ".|\n|||||Foca em|\n|||||raciocínio de|\n|||||alto nível.|\n|MASSIVE|2023|NLU|51 línguas|Inclui|\n|||(intents/slots||Português|\n|||) para||(pt-PT)",
+      "references": [
+        "[16]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_069.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence supports that MASSIVE is an NLU dataset spanning 51 languages with intents and slots, and includes Portuguese pt-PT. However, it does not support the claim's 2023 date or that it focuses on high-level reasoning.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:28:45.548"
+    },
+    {
+      "chunk_index": 70,
+      "chunk_text": ".|\n|||assistentes||Conjunto|\n|||virtuais||grande (1M|\n|||||utter.) para|\n|||||diálogos.|\n|ASSIN/ASSI|2019|Similaridade|Português|Sim.|\n|N2||semântica e|(pt-BR/pt-PT|Conjuntos|\n|||entailment|)|de avaliação|\n|||em PT||criados em|\n|||||pt (SemEval|\n|||||da USP).|\n|BRaWaC|2018|Corpus web|Português|Sim (corpus|\n|(BRWeb as||massivo|(Brasil)|aberto de|\n|Corpus)||(treino LMs,||~8B tokens|\n|||não||para PT).|\n|||avaliação)||Não é|\n|||||benchmark,|\n|||||mas base de|\n|||||dados.|\n|ALBA|2026|Geração em|Português|Sim. Novo|\n|||pt-PT (8|(pt-PT)|benchmark|\n|||dimensões||qualitativo|\n|||linguísticas)||desenhado|\n|||||para|\n|||||pt-PT",
+      "references": [
+        "[5]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_070.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence supports only limited elements, such as ASSIN/ASSIN2 involving semantic similarity and textual entailment and an eight-dimension pt-PT evaluation proposal. However, many claimed details are absent or insufficiently grounded, including the table entries for virtual assistants, BRaWaC, ALBA by name, the stated years, token counts, openness, and specific descriptions such as SemEval/USP or a 2026 benchmark.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:28:55.197"
+    },
+    {
+      "chunk_index": 71,
+      "chunk_text": ".|\n\nObserva-se que benchmarks multilíngues amplos nem sempre contemplam português de forma isolada. O PORTULAN ExtraGLUE",
+      "references": [
+        "[7]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_071.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência mostra que PORTULAN ExtraGLUE é um benchmark para português e menciona iniciativas multilíngues com representação limitada por idioma, mas não afirma explicitamente que benchmarks multilíngues amplos nem sempre contemplam o português de forma isolada. Além disso, a parte sobre PORTULAN ExtraGLUE no claim está incompleta.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:29:00.652"
+    },
+    {
+      "chunk_index": 72,
+      "chunk_text": "preenche algumas lacunas de NLI/STS em pt, e MASSIVE/MMLU-ProX incluem pt em suas línguas, mas tarefas específicas em português (e.g. QA contextual ou inferência profunda) ainda carecem de benchmarks dedicados. Muitas avaliações de pt são traduzidas a partir do inglês (introduzindo viés",
+      "references": [
+        "[5]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_072.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence supports that many Portuguese benchmarks are machine-translated from English and that this can introduce bias, and it mentions Portuguese NLI/STS benchmarks. However, it does not mention MASSIVE or MMLU-ProX including Portuguese, nor does it specifically establish that contextual QA or deep inference in Portuguese lack dedicated benchmarks.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:29:07.124"
+    },
+    {
+      "chunk_index": 73,
+      "chunk_text": "). Assim, ainda é necessário expandir recursos de avaliação nativos, como o ALBA (genere texto)",
+      "references": [
+        "[5]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_073.md",
+      "label": "SUPPORTED",
+      "justification": "The evidence states that ALBA is a benchmark developed natively in pt-PT, emphasizes text generation, and that future work should expand its capabilities to additional languages and linguistic phenomena.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:29:12.811"
+    },
+    {
+      "chunk_index": 74,
+      "chunk_text": ", exames escolares, e ferramentas de métrica cultural para PT. \n\n## Modelos e corpora em português \n\n||||Corpus|||\n|---|---|---|---|---|---|\n|||Parâmetr|PT||Observaç|\n|Modelo|Ano|os|(tokens)|Tipo|ões|\n|Curió|2023|~1.1B|~120B|Open-sou|Baseado|\n|(Rodrigue|||(coletados|rce|em|\n|s et al.)|||)||TinyLlama|\n||||||; obteve|\n||||||ganhos|\n||||||em|\n||||||tarefas|\n||||||pt",
+      "references": [
+        "[3]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_074.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence supports some elements, such as Curió 1.1B being based on TinyLlama and using 120B Portuguese tokens/ClassiCC-PT, but it does not explicitly support other claimed details such as the year 2023, Rodrigues et al., open-source status, or that it obtained gains in Portuguese tasks.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:29:22.306"
+    },
+    {
+      "chunk_index": 75,
+      "chunk_text": ".|\n|Sabia 7B /|2024|7B / 65B|10B|Open-sou|Dominó|\n|65B|||(CLUWEB|rce|em|\n||||-A)||tarefas PT|\n||||||após|\n||||||continuas|\n||||||no pt",
+      "references": [
+        "[3]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_075.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence supports that Sabia 7B and 65B are based on Llama 7B/65B and further trained on 10B tokens from ClueWeb-A with performance gains, but it does not state that they are open-source or fully verify the fragmented claims about 2024 and Portuguese-task dominance.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:29:29.085"
+    },
+    {
+      "chunk_index": 76,
+      "chunk_text": ".|\n|GlorIA|2024|~1.3B|~120B|Open-sou|Baseado|\n|(NILC)|||(ClueWeb|rce|em|\n||||/A)||GPT-J,|\n||||||usou|\n||||||grandes|\n||||||textões de|\n||||||Web em|\n||||||pt.|\n|Tucano 2|2026|0.6B|320B|Open-sou|Modelo pt|\n|(0.6B)|||(GigaVerb|rce|puro, 49K|\n||||o-v2)||vocabs,|\n||||||outperfor|\n||||||m em|\n||||||benchmar|\n||||||ks PT",
+      "references": [
+        "[4]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_076.md",
+      "label": "CONTRADICTED",
+      "justification": "The claim states GlorIA used ~120B tokens, but the evidence lists GlorIA-1.3B as trained on 35B tokens in J.5 and E.3. Other claimed details such as GPT-J basis, ClueWeb/A, Tucano2 year 2026, 320B tokens, and open-source status are not supported by the provided evidence.",
+      "score": 0.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:29:37.615"
+    },
+    {
+      "chunk_index": 77,
+      "chunk_text": ".|\n\n||||Corpus|||\n|---|---|---|---|---|---|\n|||Parâmetr|PT||Observaç|\n|Modelo|Ano|os|(tokens)|Tipo|ões|\n|Tucano 2|2026|3.7B|320B|Open-sou|Modelo pt|\n|(3.7B)|||(GigaVerb|rce|puro,|\n||||o-v2)||melhores|\n||||||resultados|\n||||||em|\n||||||compreen|\n||||||são de|\n||||||texto.|\n|LLaMA-7|2023|7B|1.4T|Open-sou|Multilíngu|\n|B(Meta)|||(diversos)|rce|e, treino|\n||||||geral|\n||||||(1.4T|\n||||||tokens)|\n||||||com|\n||||||CC+Wikip|\n||||||edia.|\n|MALIA/A|2025|não|Dados|Open-sou|Foco em|\n|mália||especific.|PT-PT|rce|português|\n||||dedicados||europeu|\n||||||(criando|\n||||||benchmar|\n||||||ks|\n||||||próprios)[|\n||||||15].|\n|BLOOM|2023|176B|366B|Open-sou|Suporta|\n|(BigScien|||(multilíngu|rce|PT; foi|\n|ce)|||e)||treinado|\n||||||em 46|\n||||||línguas,|\n||||||vocabs|\n||||||grandes.|\n|GPT-4|2023|fechado|?|Fechado|Suporte pt|\n|(OpenAI)|||(diversos)||avançado;|\n||||||porém|\n||||||modelo|\n||||||proprietári|\n||||||o da|\n||||||OpenAI.|\n\nPara LLMs em português, observa-se que os modelos abertos atuais operam com parâmetros de centenas de milhões a poucos bilhões, ou seja, mais leves que os 100B+ padrões. Por exemplo, Tucano 2 (Corrêa et al. 2026) disponibilizou modelos de 0.5–3.7B treinados com 320B tokens pt",
+      "references": [
+        "[4]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_077.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence supports some Tucano 2 details, including an open Portuguese LLM suite with 0.5–3.7B parameters and a roughly 320B-token Portuguese corpus. However, many other table claims about LLaMA-7B, BLOOM, GPT-4, MALIA/Amália, dates, token counts, training sources, and observations are not provided in the evidence. The broad claim about open Portuguese LLMs being limited to hundreds of millions to a few billions is also not fully established by the evidence.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:29:48.692"
+    },
+    {
+      "chunk_index": 78,
+      "chunk_text": ". O investimento público em Amália LLM (5.5M€) sinaliza interesse por modelos maiores, mas parâmetros exatos não foram divulgados",
+      "references": [
+        "[15]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_078.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência fornecida descreve o desempenho, desenvolvimento e alguma informação técnica do Amália, mas não menciona investimento público de 5,5M€, nem afirma que esse investimento sinalize interesse por modelos maiores. Também não estabelece claramente que os parâmetros exatos não tenham sido divulgados.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:29:53.975"
+    },
+    {
+      "chunk_index": 79,
+      "chunk_text": ". Modelos comerciais (GPT-4, Claude) suportam pt mas não têm pesos abertos. Um gap crítico é a falta de LLMs >10B de código aberto focados em português. \n\n## Lacunas e recomendações \n\nLacunas de pesquisa: - Modelos de grande porte específicos para pt (>10B) ainda são raros. - Faltam benchmarks extensivos: tarefas de geração (PG, resumo, diálogo) e compreensão complexa em pt. - Ausência de métricas culturais-linguísticas finas e de coleta de dados regionalizados (e.g. influência do gueto urbano, gírias). - Insuficiência de estudos de viés etnicorraciais e de gênero no domínio lusófono. - Métodos de adaptação (e.g. RLHF, Few-shot em pt) ainda carecem de corpora e protocolos abertos. \n\nRecomendações práticas: - Dados: Continuar construindo grandes corpora limpos (GPUs permitidos) em português; usar pipelines multilíngues adaptados (classifier-driven",
+      "references": [
+        "[4]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_079.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence supports some related points, such as rare fully open Portuguese LLM efforts, Portuguese models mostly in the 0.5B–3.7B range, lack/need of benchmarks, and efforts to build Portuguese corpora. However, it does not provide evidence that GPT-4 or Claude support Portuguese or lack open weights, does not establish a critical absence of open-source Portuguese-focused models >10B, and does not substantiate several listed gaps such as ethnic/racial and gender bias studies, regional slang data, or open RLHF/few-shot protocols.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:30:03.861"
+    },
+    {
+      "chunk_index": 80,
+      "chunk_text": "). Explorar colaborações para corpora proprietários (jornais, livros digitais licenciados). - Treinamento: Adotar tokenização otimizada (vocabulário reduzido",
+      "references": [
+        "[13]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_080.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence mentions partnerships/collaborative data sharing and optimized tokenization, but it does not explicitly support collaborations for proprietary corpora such as newspapers or licensed digital books, nor adopting a reduced-vocabulary tokenizer.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:30:09.735"
+    },
+    {
+      "chunk_index": 81,
+      "chunk_text": ") e técnicas de compressão (quantização, LoRA) para viabilizar treinamento em infraestruturas brasileiras. Incentivar uso de pré-treinamento contínuo (transfer learning) em modelos abertos, em vez de treinar do zero. - Avaliação: Desenvolver benchmarks nacionais para pt-BR e pt-PT (exames oficiais, corpora de escola, conversas reais). Recomendam-se pipelines de avaliação “automática” (LLM como avaliador) calibrados por falantes nativos (como ALBA",
+      "references": [
+        "[5]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_081.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence mentions quantization, model compression, LoRA, continual pretraining, and Portuguese evaluation benchmarks, but it does not support key claim details such as Brazilian infrastructure, preferring continual pretraining over training from scratch, benchmarks specifically using school corpora or real conversations, or automatic LLM-as-judge pipelines calibrated by native speakers like ALBA.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:30:16.916"
+    },
+    {
+      "chunk_index": 82,
+      "chunk_text": "). - Aspectos éticos: Criar guias e ferramentas em português para revisão e moderação de conteúdo gerado. Inserir cláusulas claras de privacidade e anonimização em coletas de dados. Investir em métricas de bias em pt, adaptando métodos globais (e.g. WEAT) para fonemas/vidas lusófonas. - Indústria: As empresas devem adotar licenças abertas e transparentes para LLMs que suportam pt, estimulando ecossistema local. Uso de LLMs em produto precisa de validação específica em português (testes de QA e segurança em pt). O projeto Governamental Amália exemplifica cooperação universidade-governo para superar barreiras de idioma. \n\nConclusão: Em resumo, avanços em LLMs multilíngues vêm ampliando capacidades, mas o português ainda precisa de dedicação especial: data governance, modelos dedicados, e critérios de avaliação localizados. O esforço coordenado entre academia, indústria e governos (como visto em ALBA, Amália, Tucano2) deverá continuar, preenchendo lacunas em dados, modelos e éticas para que LLMs sejam realmente úteis e seguros para a comunidade lusófona.",
+      "references": [
+        "[17]"
+      ],
+      "doc_path": "data/documentos/ChatGPT-multilingues/result_082.md",
+      "label": "UNSUPPORTED",
+      "justification": "The evidence supports some general points about Portuguese-specific LLM adaptation, ALBA benchmarks, openness, and Amália being developed by a consortium of Portuguese universities. However, it does not support many specific claims, including privacy/anonymization clauses, Portuguese bias metrics or WEAT adaptation, industry licensing requirements, product QA/safety validation in Portuguese, Amália as a government university-government cooperation project, or Tucano2.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:30:26.793"
     }
   ],
   "errors": [],
   "summary": {
-    "total_supported": 6,
-    "total_unsupported": 8,
-    "total_contradicted": 0,
+    "total_supported": 25,
+    "total_unsupported": 57,
+    "total_contradicted": 1,
     "total_errors": 0,
-    "overall_score": 0.7142857142857143
+    "overall_score": 0.6445783132530121
   }
 }
