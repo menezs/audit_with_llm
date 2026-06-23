@@ -1,0 +1,762 @@
+[
+  {
+    "text": "Realize uma pesquisa aprofundada e atualizada sobre os principais temas tecnológicos e regulatórios que profissionais do Direito precisam dominar atualmente no Brasil e no cenário internacional.\n\nA pesquisa deve abordar os seguintes tópicos:\n\nInteligência Artificial (IA)\n\nCibersegurança\n\nECA Digital (Lei nº 15.211)\n\nGovernança de IA\n\nFuturo Marco Legal da IA no Brasil (PL nº 2338/2023)\n\nTecnologia e Direito (Law & Technology)\n\nObjetivos da pesquisa:\n\nExplicar os fundamentos técnicos e jurídicos de cada tema.\n\nIdentificar impactos práticos para advogados, escritórios, departamentos jurídicos, empresas e órgãos públicos.\n\nMapear riscos jurídicos, regulatórios e reputacionais relacionados.\n\nApresentar tendências nacionais e internacionais.\n\nIdentificar desafios de conformidade (compliance) e governança.\n\nRelacionar os temas com LGPD, responsabilidade civil, proteção de dados, direitos fundamentais, propriedade intelectual e regulação digital.\n\nExplicar como esses assuntos estão impactando o Judiciário, contratos, provas digitais, investigações, relações de consumo e relações de trabalho.\n\nIdentificar oportunidades profissionais e novas áreas de atuação jurídica relacionadas à tecnologia.\n\nPara cada tópico, inclua:\n\nConceitos principais\n\nContexto histórico e regulatório\n\nLegislação relevante\n\nProjetos de lei em andamento\n\nCasos reais ou precedentes importantes\n\nExemplos práticos\n\nImpactos para empresas e profissionais\n\nPrincipais debates doutrinários\n\nTendências futuras\n\nRiscos e desafios jurídicos\n\nRecomendações estratégicas para profissionais do Direito\n\nA pesquisa deve priorizar:\n\nFontes oficiais\n\nLegislação brasileira\n\nDocumentos governamentais\n\nArtigos acadêmicos recentes\n\nRelatórios técnicos\n\nOrganizações internacionais\n\nJurisprudência relevante\n\nGuias de boas práticas\n\nTambém inclua:\n\nComparações entre Brasil, União Europeia e Estados Unidos sobre regulação tecnológica e IA.\n\nAnálise da influência do AI Act europeu nas futuras regulações brasileiras.\n\nDiscussão sobre ética em IA, transparência algorítmica e accountability.\n\nImpactos da IA generativa no setor jurídico.\n\nO papel da cibersegurança na proteção de dados e prevenção de incidentes.\n\nEstruture a resposta em formato de relatório técnico, com:\n\nSumário executivo\n\nSeções organizadas por tema\n\nTabelas comparativas\n\nLinha do tempo regulatória\n\nConclusões estratégicas\n\nReferências completas\n\nO relatório deve ter linguagem técnica, mas acessível para profissionais do Direito que não possuem formação em tecnologia.\n\nVou estruturar agora o relatório técnico completo com todas as informações coletadas, organizando por tópicos conforme solicitado.\n\nRELATÓRIO TÉCNICO: TEMAS TECNOLÓGICOS E REGULATÓRIOS PARA PROFISSIONAIS DO DIREITO\n\nSUMÁRIO EXECUTIVO\n\nEste relatório identifica e analisa os principais temas tecnológicos e regulatórios que profissionais do Direito precisam dominar no Brasil e no cenário internacional. A pesquisa aborda seis pilares fundamentais: Inteligência Artificial (IA), Cibersegurança, ECA Digital (Lei nº 15.211/2025), Governança de IA, Futuro Marco Legal da IA no Brasil (PL nº 2338/2023) e Tecnologia e Direito (Law & Technology).\n\nPrincipais achados:\n\n76% dos profissionais do Direito já utilizam IA generativa semanalmente, com 84% relatando economia de tempo",
+    "references": [
+      "[1]"
+    ]
+  },
+  {
+    "text": "O STF redefiniu em junho de 2025 a responsabilidade civil das plataformas digitais (Temas 533 e 987), ampliando os parâmetros de responsabilização",
+    "references": [
+      "[2]"
+    ]
+  },
+  {
+    "text": "O ECA Digital entrou em vigor em 17 de março de 2026, criando regime específico de responsabilidades para plataformas direcionadas a crianças e adolescentes",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "O Brasil segue a abordagem baseada em riscos do AI Act europeu, mas com ênfase maior em questões socioambientais e alinhamento ao CDC e Código Civil",
+    "references": [
+      "[6]"
+    ]
+  },
+  {
+    "text": "Multas por violações de IA podem chegar a 2% do faturamento (limitado a R$ 50 milhões), além de danos reputacionais",
+    "references": [
+      "[8]"
+    ]
+  },
+  {
+    "text": "1. INTELIGÊNCIA ARTIFICIAL (IA)\n\n1.1 Conceitos Principais\n\n1.2 Contexto Histórico e Regulatório\n\nLinha do Tempo Regulatória da IA:\n\n2016 → Diretrizes da OCDE para IA\n\n1.3 Legislação Relevante\n\n1.4 Casos Reais e Precedentes\n\nCasos de IA no Judiciário Brasileiro:\n\nPrecedentes do STF sobre Plataformas (2025):\n\nTema 987 & 533: Plataformas podem ser responsabilizadas sem ordem judicial se, após notificação extrajudicial, não removerem conteúdos manifestamente ilícitos",
+    "references": [
+      "[3]"
+    ]
+  },
+  {
+    "text": "Conteúdos manifestamente ilícitos incluem: discursos de ódio, perfis falsos, atividades criminosas",
+    "references": [
+      "[2]"
+    ]
+  },
+  {
+    "text": "1.5 Impactos Práticos para Profissionais do Direito\n\nUso de IA no Setor Jurídico:\n\nNovas Áreas de Atuação:\n\nJurimetria: análise estatística de decisões judiciais",
+    "references": [
+      "[16]"
+    ]
+  },
+  {
+    "text": "Compliance Digital: adequação a LGPD, AI Act, ECA Digital",
+    "references": [
+      "[16]"
+    ]
+  },
+  {
+    "text": "Legal Analytics: análise preditiva de casos",
+    "references": [
+      "[16]"
+    ]
+  },
+  {
+    "text": "Governança de IA: implementação de políticas corporativas",
+    "references": [
+      "[17]"
+    ]
+  },
+  {
+    "text": "Propriedade Intelectual de IA: direitos sobre conteúdo gerado por IA\n\n1.6 Riscos Jurídicos, Regulatórios e Reputacionais\n\n1.7 Debates Doutrinários Principais\n\nResponsabilidade Civil por IA: Objetiva vs. Subjetiva?\n\nTendência: responsabilidade objetiva quando há obrigação de resultado não cumprida",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "Base: Art. 927, parágrafo único, do Código Civil",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "Transparência Algorítmica: direito do titular vs. segredo industrial\n\nAI Act exige explicabilidade de sistemas de alto risco",
+    "references": [
+      "[7]"
+    ]
+  },
+  {
+    "text": "PL 2338/2023 segue abordagem semelhante",
+    "references": [
+      "[7]"
+    ]
+  },
+  {
+    "text": "Propriedade Intelectual de Conteúdo Gerado por IA:\n\nQuem é titular: usuário, desenvolvedor ou plataforma?\n\nDebate ativo no Brasil e internacionalmente\n\n1.8 Tendências Futuras\n\nESG e IA: maior ênfase brasileira em questões socioambientais",
+    "references": [
+      "[6]"
+    ]
+  },
+  {
+    "text": "Códigos de Prática: boa-fé na adoção por agentes da cadeia de valor",
+    "references": [
+      "[6]"
+    ]
+  },
+  {
+    "text": "Regulação Setorial: estrutura de governança por setores (saúde, finanças, etc.)",
+    "references": [
+      "[6]"
+    ]
+  },
+  {
+    "text": "1.9 Recomendações Estratégicas\n\nPara Advogados:\n\nDominar conceitos de IA (machine learning, modelos generativos, riscos)\n\nAcompanhamento contínuo da tramitação do PL 2338/2023",
+    "references": [
+      "[9]"
+    ]
+  },
+  {
+    "text": "Monitoramento da produção normativa da ANPD",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "Especialização em governança de IA e compliance digital\n\nPara Empresas:\n\nImplementar políticas de governança em IA antes da regulamentação",
+    "references": [
+      "[17]"
+    ]
+  },
+  {
+    "text": "Adotar safety by design e privacy by design",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "Realizar auditorias algorítmicas para detectar vieses",
+    "references": [
+      "[17]"
+    ]
+  },
+  {
+    "text": "Criar protocolos de transparência para usuários sobre uso de IA\n\nPara Escritórios:\n\nInvestir em IA generativa especializada (ex: JusIA)",
+    "references": [
+      "[19]"
+    ]
+  },
+  {
+    "text": "Treinar equipe em ethical AI e accountability\n\nDesenvolver modelos de peças atualizados para ECA Digital e futura IA law\n\n2. CIBERSEGURANÇA\n\n2.1 Conceitos Principais\n\n2.2 Contexto Histórico e Regulatório\n\nEvolução da Cibersegurança no Brasil:\n\nAté 2020: conjunto disperso de normas técnicas",
+    "references": [
+      "[20]"
+    ]
+  },
+  {
+    "text": "2021-2024: política pública estruturante de soberania digital",
+    "references": [
+      "[20]"
+    ]
+  },
+  {
+    "text": "2025: Marco Legal da Cibersegurança (PL 4752/2025) aprovado na CCJ",
+    "references": [
+      "[21]"
+    ]
+  },
+  {
+    "text": "2025 agosto: Decreto 12.573 institui Estratégia Nacional de Cibersegurança",
+    "references": [
+      "[22]"
+    ]
+  },
+  {
+    "text": "Arquitetura Institucional:\n\nGabinete de Segurança Institucional (GSI)\n\nComitê Nacional de Segurança da Informação\n\nANPD (para proteção de dados)",
+    "references": [
+      "[20]"
+    ]
+  },
+  {
+    "text": "2.3 Legislação Relevante\n\n2.4 Precedentes Importantes\n\nSTJ - Concessionária de Energia (2024):\n\n3ª Turma afastou alegação de \"fortuito externo\" em ataque hacker",
+    "references": [
+      "[12]"
+    ]
+  },
+  {
+    "text": "Tese: se empresa não demonstra medidas adequadas, ataque = fortuito interno",
+    "references": [
+      "[12]"
+    ]
+  },
+  {
+    "text": "Reforça accountability (art. 6º, X, LGPD)",
+    "references": [
+      "[12]"
+    ]
+  },
+  {
+    "text": "STJ - Vazamento de Dados Sensíveis (fev 2025):\n\nDados de saúde + bancários = dano moral presumido (in reipsa)",
+    "references": [
+      "[12]"
+    ]
+  },
+  {
+    "text": "Dispensa prova de prejuízo pela vítima",
+    "references": [
+      "[12]"
+    ]
+  },
+  {
+    "text": "STJ - Compartilhamento Não Autorizado (set 2025):\n\nRenda + telefone compartilhados com terceiros = indenização por dano moral",
+    "references": [
+      "[12]"
+    ]
+  },
+  {
+    "text": "Quebra legítima expectativa de privacidade",
+    "references": [
+      "[12]"
+    ]
+  },
+  {
+    "text": "STJ - Vazamento por Hackers (dez 2024):\n\n3ª Turma: empresas responsáveis por vazamento mesmo com ataque hacker",
+    "references": [
+      "[23]"
+    ]
+  },
+  {
+    "text": "Responsabilidade não se exclui por fortuito externo",
+    "references": [
+      "[23]"
+    ]
+  },
+  {
+    "text": "2.5 Impactos para Empresas e Profissionais\n\nPara Empresas:\n\nNecessidade de governança robusta de segurança da informação",
+    "references": [
+      "[12]"
+    ]
+  },
+  {
+    "text": "Implementação de medidas adequadas e eficazes (prova de culpa exclusiva para excludente)",
+    "references": [
+      "[12]"
+    ]
+  },
+  {
+    "text": "Programa Nacional de Segurança e Resiliência Digital (PL 4752/2025)",
+    "references": [
+      "[20]"
+    ]
+  },
+  {
+    "text": "Para Advogados:\n\nEspecialização em compliance de cibersegurança\n\nAtuação em litígios por vazamento de dados\n\nAssessoria em auditorias de segurança\n\nDefesa em processos por ataques hackers\n\n2.6 Riscos e Desafios Jurídicos\n\n2.7 Recomendações Estratégicas\n\nPara Empresas:\n\nImplementar programa de cibersegurança baseado em normas internacionais (ISO 27001)\n\nRealizar testes de penetração e auditorias regulares\n\nCriar protocolo de resposta a incidentes\n\nDocumentar medidas de segurança para provar accountability\n\nPara Advogados:\n\nEspecializar em LGPD + cibersegurança\n\nMonitorar tramitação do PL 4752/2025\n\nAcompanhar jurisprudência do STJ sobre fortuito interno/externo\n\n3. ECA DIGITAL (Lei nº 15.211/2025)\n\n3.1 Conceitos Principais\n\n3.2 Contexto Histórico e Regulatório\n\nSancionada: 17 de setembro de 2025",
+    "references": [
+      "[5]"
+    ]
+  },
+  {
+    "text": "Entrada em vigor: 17 de março de 2026",
+    "references": [
+      "[5]"
+    ]
+  },
+  {
+    "text": "Não revoga o ECA original (Lei 8.069/1990), mas expande para ambiente digital",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "Fiscalização: ANPD (Autoridade Nacional de Proteção de Dados)",
+    "references": [
+      "[5]"
+    ]
+  },
+  {
+    "text": "Motivações Legislativas:\n\nExplosão do acesso digital infantojuvenil",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "Lacuna regulatória do Marco Civil + LGPD quanto à tutela específica",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "Influência do Direito Internacional",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "3.3 Legislação Relevante\n\nSobreposição Legal:\n\nECA Digital convive com LGPD e Marco Civil da Internet",
+    "references": [
+      "[24]"
+    ]
+  },
+  {
+    "text": "Risco de punições duplicadas pelo mesmo fato",
+    "references": [
+      "[24]"
+    ]
+  },
+  {
+    "text": "3.4 Obrigações das Plataformas\n\nQuatro Eixos (Art. 6º):\n\nPrevenção: medidas proativas antes do dano",
+    "references": [
+      "[24]"
+    ]
+  },
+  {
+    "text": "Proteção: mecanismos de supervisão parental",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "Informação: relatórios de transparência",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "Segurança: verificação de idade confiável",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "Métodos de Verificação de Idade:\n\nBiometria facial\n\nValidação financeira\n\nConsentimento verificável\n\nIntegração com bases governamentais",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "3.5 Influenciadores Mirins e Monetização\n\nProibições Centrais:\n\n3.6 Sanções e Responsabilidade Civil\n\nSanções Administrativas (escalonadas):\n\nAdvertência\n\nMulta simples\n\nMulta diária\n\nSuspensão de atividades\n\nProibição de operar no Brasil",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "Responsabilidade Civil:\n\nTese: aproximação da responsabilidade objetiva (Art. 927, CC, parágrafo único)",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "Quando plataforma não cumpre obrigações de resultado e dano ocorre → nexo causal presumido",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "Empresas argumentam: adotaram medidas razoáveis + dano por conduta de terceiro",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "Responsabilidade Solidária:\n\nToda cadeia digital responde: plataformas + desenvolvedores + lojas de apps + sistemas operacionais",
+    "references": [
+      "[24]"
+    ]
+  },
+  {
+    "text": "Lógica de responsabilidade estrutural",
+    "references": [
+      "[24]"
+    ]
+  },
+  {
+    "text": "3.7 Impactos Práticos\n\nPara Advogados:\n\nRevisão de contratos de assessoria a empresas de tecnologia",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "Atualização de modelos de peças",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "Monitoramento da produção normativa da ANPD",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "Nova linguagem: dark patterns, loot boxes, safety by design",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "Para Empresas de Tecnologia:\n\nRisco de responsabilidade civil direta por danos",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "Responsabilidade proativa: não podem esperar dano acontecer",
+    "references": [
+      "[24]"
+    ]
+  },
+  {
+    "text": "Necessidade de adequação imediata antes de sanções",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "3.8 Riscos e Desafios\n\n3.9 Recomendações Estratégicas\n\nPara Advogados:\n\nEspecializar em ECA Digital + LGPD\n\nCriar fluxogramas de responsabilidade das plataformas",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "Desenvolver modelos de contratos para empresas em adequação",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "Para Empresas:\n\nImplementar safety by design imediatamente",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "Criar mecanismos de supervisão parental",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "Desenvolver sistemas de verificação de idade confiáveis",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "Preparar relatórios de transparência",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "4. GOVERNANÇA DE IA\n\n4.1 Conceitos Principais\n\n4.2 Contexto e Legislação\n\nBrasil:\n\nPL 2338/2023: prevê estrutura de governança setorial",
+    "references": [
+      "[9]"
+    ]
+  },
+  {
+    "text": "ANPD: autoridade-chave na regulação e governança de IA (especialmente com dados pessoais)",
+    "references": [
+      "[13]"
+    ]
+  },
+  {
+    "text": "Comissão de Juristas: elaborou anteprojeto convertido em PL 2338/2023",
+    "references": [
+      "[13]"
+    ]
+  },
+  {
+    "text": "União Europeia:\n\nAI Act: estrutura rigorosa baseada em riscos",
+    "references": [
+      "[11]"
+    ]
+  },
+  {
+    "text": "Órgãos supervisores publicam orientações específicas",
+    "references": [
+      "[11]"
+    ]
+  },
+  {
+    "text": "Estados-membros definem implementação",
+    "references": [
+      "[11]"
+    ]
+  },
+  {
+    "text": "4.3 Riscos sem Governança\n\n4.4 Elementos Essenciais de Governança\n\nPolíticas de Uso de IA: definições claras de quando/how usar\n\nAuditorias Algorítmicas: testes periódicos para vieses\n\nTransparência: comunicar usuários sobre uso de IA\n\nSupervisão Humana: human-in-the-loop para decisões críticas\n\nDocumentação: registrar decisões, dados de treinamento, testes\n\nPlanos de Resposta: mitigação de danos quando ocorrem\n\n4.5 Recomendações para Empresas\n\nImplementar governança antes da regulamentação obrigatória",
+    "references": [
+      "[17]"
+    ]
+  },
+  {
+    "text": "Adotar frameworks internacionais (NIST AI RMF, ISO 42001)\n\nCriar comitê de ética em IA com diversidade\n\nRealizar auditorias independentes annually\n\nDesenvolver protocolos de explicabilidade\n\n5. FUTURO MARCO LEGAL DA IA NO BRASIL (PL nº 2338/2023)\n\n5.1 Status Tramitação\n\n5.2 Conteúdo Principal\n\nDispõe sobre o uso da Inteligência Artificial no Brasil",
+    "references": [
+      "[9]"
+    ]
+  },
+  {
+    "text": "Derivado do anteprojeto da Comissão de Juristas",
+    "references": [
+      "[13]"
+    ]
+  },
+  {
+    "text": "Objetivo: regulamentar uso e desenvolvimento de IA, assegurando transparência, responsabilidade e dignidade humana",
+    "references": [
+      "[7]"
+    ]
+  },
+  {
+    "text": "5.3 Análise Preliminar da ANPD (2023)\n\nPrincipais Sugestões da ANPD:\n\nANPD como autoridade-chave na regulação e governança de IA",
+    "references": [
+      "[13]"
+    ]
+  },
+  {
+    "text": "Especialmente em casos com tratamento de dados pessoais",
+    "references": [
+      "[13]"
+    ]
+  },
+  {
+    "text": "Maior segurança jurídica e convergência regulatória entre LGPD + IA",
+    "references": [
+      "[13]"
+    ]
+  },
+  {
+    "text": "5.4 Comparação: Brasil vs. UE vs. EUA\n\n5.5 Influência do AI Act Europeu\n\nAI Act serviu de referência para o projeto brasileiro",
+    "references": [
+      "[11]"
+    ]
+  },
+  {
+    "text": "Abordagem baseada em riscos convergente",
+    "references": [
+      "[7]"
+    ]
+  },
+  {
+    "text": "Diferenças: Brasil tem maior ênfase socioambiental e alinhamento ao CDC/CC",
+    "references": [
+      "[6]"
+    ]
+  },
+  {
+    "text": "Estrutura de governança setorial também convergente",
+    "references": [
+      "[6]"
+    ]
+  },
+  {
+    "text": "5.6 Debates Doutrinários\n\nDemocratização participativa: Brasil menos democratizado que UE",
+    "references": [
+      "[6]"
+    ]
+  },
+  {
+    "text": "Transparência: relatório da CTIA com menor transparência",
+    "references": [
+      "[6]"
+    ]
+  },
+  {
+    "text": "Responsabilidade: ambos centrados no titular",
+    "references": [
+      "[7]"
+    ]
+  },
+  {
+    "text": "Requirements: UE mais rigorosa (supervisão humana, transparência, mitigação)",
+    "references": [
+      "[7]"
+    ]
+  },
+  {
+    "text": "5.7 Tendências Futuras\n\nAprovação prevista: 2026-2027 (depende de CTIA)\n\nConvergência com LGPD: ANPD como autoridade única\n\nRegulamentação setorial: saúde, finanças, educação terão regras específicas\n\nCódigos de Prática: adoção voluntária com boa-fé presumida\n\n5.8 Recomendações para Profissionais\n\nMonitorar tramitação na CTIA regularmente\n\nParticipar de consultas públicas quando abertas\n\nEspecializar em compliance de IA antecipadamente\n\nDesenvolver expertise em LGPD + IA (convergência)\n\nAcompanhar orientações da ANPD\n\n6. TECNOLOGIA E DIREITO (LAW & TECHNOLOGY)\n\n6.1 Conceitos Principais\n\n6.2 Tendências 2025-2026\n\nTendências com maior impacto (Panorama Preâmbulo Tech 2026):\n\nGargalos da Transformação Digital:\n\n61,4% vêem processos manuais como maior gargalo",
+    "references": [
+      "[10]"
+    ]
+  },
+  {
+    "text": "61,4% vêem falta de padronização como problema",
+    "references": [
+      "[10]"
+    ]
+  },
+  {
+    "text": "6.3 Impactos no Judiciário\n\nJudiciário Brasileiro:\n\n77% dos profissionais usam IA com frequência",
+    "references": [
+      "[27]"
+    ]
+  },
+  {
+    "text": "41% recorrem a ferramentas em contas pessoais sem conhecimento da organização",
+    "references": [
+      "[27]"
+    ]
+  },
+  {
+    "text": "Uso gera efeitos disciplinares e éticos na profissão",
+    "references": [
+      "[27]"
+    ]
+  },
+  {
+    "text": "Precisa regulação para o Judiciário (especialistas alertam)",
+    "references": [
+      "[27]"
+    ]
+  },
+  {
+    "text": "Áreas Impactadas:\n\n6.4 Novas Áreas de Atuação Jurídica\n\n6.5 Riscos Éticos e Disciplinar\n\nUso de IA no Meio Jurídico:\n\n41% usam ferramentas pessoais sem consentimento organizacional",
+    "references": [
+      "[27]"
+    ]
+  },
+  {
+    "text": "Riscos: violação de sigilo, dados sensíveis em modelos públicos, decisões sem supervisão humana\n\nEfeitos disciplinares: OAB pode sanctionar uso inadequado",
+    "references": [
+      "[27]"
+    ]
+  },
+  {
+    "text": "6.6 Recomendações Estratégicas\n\nPara Advogados:\n\nDominar conceitos tecnológicos (IA, blockchain, cibersegurança)\n\nInvestir em IA generativa especializada (não genérica como ChatGPT)",
+    "references": [
+      "[1]"
+    ]
+  },
+  {
+    "text": "Participar de eventos Law & Technology (ex: Future Law)",
+    "references": [
+      "[25]"
+    ]
+  },
+  {
+    "text": "Especializar em 1-2 áreas (compliance digital, ECA Digital, cibersegurança)\n\nPara Escritórios:\n\nCriar departamento de inovação tecnológica\n\nTreinar equipe em ethical AI e accountability\n\nDesenvolver modelos de peças atualizados\n\nInvestir em legaltechs para automação\n\nPara Empresas:\n\nImplementar programas de compliance digital integrados\n\nCriar políticas de uso de IA internas\n\nRealizar auditorias regulares de segurança e IA\n\nDesenvolver protocolos de resposta a incidentes\n\nTABELA COMPARATIVA: BRASIL vs. UE vs. EUA\n\nCONCLUSÕES ESTRATÉGICAS\n\nPrincipais Achados:\n\nIA Generativa já é dominante: 76% dos profissionais do Direito usam semanalmente",
+    "references": [
+      "[1]"
+    ]
+  },
+  {
+    "text": "Regulação está acelerando: ECA Digital (2026), Marco Legal Cibersegurança (2025), PL 2338 (em tramitação)\n\nResponsabilidade civil está se expandindo: STF ampliou responsabilidade de plataformas (2025)",
+    "references": [
+      "[2]"
+    ]
+  },
+  {
+    "text": "Convergência LGPD + IA: ANPD será autoridade-chave",
+    "references": [
+      "[13]"
+    ]
+  },
+  {
+    "text": "Riscos reputacionais são críticos: além de multas, há exclusão de mercados",
+    "references": [
+      "[17]"
+    ]
+  },
+  {
+    "text": "Ações Prioritárias para Profissionais:\n\nOportunidades de Mercato:\n\nCompliance Digital: demanda crescente por adequação a múltiplas leis\n\nECA Digital: nova área com poucos especialistas\n\nGovernança de IA: empresas precisam antes da regulamentação obrigatória\n\nCibersegurança: litígios por vazamento aumentaram exponencialmente\n\nJurimetria + Legal Analytics: análise preditiva de casos\n\nREFERÊNCIAS COMPLETAS\n\nJusDocs. ECA Digital: guia completo e impactos jurídicos da Lei nº 15.211/2025. Mar 2026.",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "Human Rights Watch. Brasil aprova importante lei para proteger crianças no ambiente digital. Set 2025.",
+    "references": [
+      "[5]"
+    ]
+  },
+  {
+    "text": "Senado Federal. PL nº 2338/2023 - Marco Legal da Inteligência Artificial. 2023.",
+    "references": [
+      "[9]"
+    ]
+  },
+  {
+    "text": "ANPD. Análise preliminar do Projeto de Lei nº 2338/2023. Jul 2023.",
+    "references": [
+      "[13]"
+    ]
+  },
+  {
+    "text": "STF. Recursos Extraordinários 1.037.396 (Tema 987) e 1.057.258 (Tema 533). Jun 2025.",
+    "references": [
+      "[3]"
+    ]
+  },
+  {
+    "text": "STJ. Terceira Turma - Concessionária de Energia (ataque hacker). Dez 2024.",
+    "references": [
+      "[23]"
+    ]
+  },
+  {
+    "text": "Preâmbulo Tech. Panorama de Tendências para o Setor Jurídico 2026. Jan 2026.",
+    "references": [
+      "[10]"
+    ]
+  },
+  {
+    "text": "Jusbrasil. Uso de IA generativa por profissionais do Direito salta e já atinge 76%. 2026.",
+    "references": [
+      "[1]"
+    ]
+  },
+  {
+    "text": "Machado Meyer. Evolução da Cibersegurança no Cenário brasileiro. Mar 2026.",
+    "references": [
+      "[20]"
+    ]
+  },
+  {
+    "text": "Senado Federal. CCJ aprova Marco Legal da Cibersegurança (PL 4752/2025). Dez 2025.",
+    "references": [
+      "[21]"
+    ]
+  },
+  {
+    "text": "Governo Digital. Legislação Federal - Cibersegurança. 2025.",
+    "references": [
+      "[22]"
+    ]
+  },
+  {
+    "text": "USP. Regulação de inteligência artificial: estudo comparado Brasil vs. UE. Set 2025.",
+    "references": [
+      "[6]"
+    ]
+  },
+  {
+    "text": "GEDAI. Análise das Discussões que Conduziram à Regulamentação da IA. Jan 2025.",
+    "references": [
+      "[7]"
+    ]
+  },
+  {
+    "text": "Teixeira Filho. IA nas empresas: riscos jurídicos e compliance regulatório. 2026.",
+    "references": [
+      "[8]"
+    ]
+  },
+  {
+    "text": "KPMG. Governança de Inteligência Artificial no Brasil. Mai 2026.",
+    "references": [
+      "[17]"
+    ]
+  },
+  {
+    "text": "Juridico Brasil. Direito Digital e Regulação de Novas Tecnologias. Mai 2025.",
+    "references": [
+      "[28]"
+    ]
+  },
+  {
+    "text": "Migalhas. Pesquisa aponta que IA devolve tempo ao advogado. Mar 2026.",
+    "references": [
+      "[15]"
+    ]
+  },
+  {
+    "text": "Relatório elaborado em: Junho 21, 2026Autor: Perplexity (AI Assistant)Finalidade: Orientação estratégica para profissionais do Direito\n\n⁂\n\nhttps://sobre.jusbrasil.com.br/releases/uso-de-ia-generativa-por-profissionais-do-direito-salta-e-ja-atinge-76-no-brasil-segundo-estudo         \n\nhttps://madronaadvogados.com.br/publicacoes/conhecimento-em-foco/marco-civil-da-internet-stf-altera-regra-de-responsabilidade-das-plataformas-digitais/       \n\nhttps://www.demarest.com.br/stf-redefine-os-limites-da-responsabilidade-das-plataformas-digitais/   \n\nhttps://jusdocs.com/blog/eca-digital                                                \n\nhttps://www.instagram.com/reel/DMquEtiO_jr/     \n\nhttps://www.teses.usp.br/teses/disponiveis/107/107131/tde-28112025-112612/en.html                  \n\nhttps://gedai.ufpr.br/analise-das-discussoes-e-debates-que-conduziram-a-regulamentacao-da-ia/             \n\nhttps://www.teixeirafilho.com.br/informativo/1133/ia-nas-empresas--riscos-juridicos-e-compliance-regulatorio       \n\nhttps://www.unimed.coop.br/site/web/unimed-brasil-brasilia/-/pl-2338/2023              \n\nhttps://www.migalhas.com.br/quentes/448619/preambulo-tech-lanca-panorama-de-tendencias-para-o-setor-juridico-2026           \n\nhttps://www.anbima.com.br/data/files/B5/33/6B/AC/97BE89104762BE89EA2BA2A8/Drops2 - Regulacao de IA no Brasil e no mundo.pdf               \n\nhttps://www.eaa.com.br/artigos/a-evolucao-da-protecao-de-dados-no-brasil-e-a-postura-do-stj-sobre-responsabilidade-civil/                 \n\nhttps://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-analise-preliminar-do-projeto-de-lei-no-2338-2023-que-dispoe-sobre-o-uso-da-inteligencia-artificial            \n\nhttps://www.osul.com.br/poder-judiciario-brasileiro-condena-empresas-por-problemas-gerados-com-uso-de-inteligencia-artificial/   \n\nhttps://www.migalhas.com.br/quentes/452429/pesquisa-aponta-que-ia-devolve-tempo-ao-advogado-e-amplia-estrategias   \n\nhttps://gazetadaamazonia.com.br/14/11/2025/advocacia-e-tecnologia-direito/      \n\nhttps://kpmg.com/br/pt/insights/2026/05/governanca-inteligencia-artificial-brasil.html               \n\nhttps://www.grevepejon.adv.br/2025/11/07/o-impacto-da-regulacao-da-inteligencia-artificial-no-ambiente-empresarial-brasileiro/    \n\nhttps://www.youtube.com/watch?v=v300EeTrpek   \n\nhttps://www.machadomeyer.com.br/pt/inteligencia-juridica/publicacoes-ij/direito-digital/evolucao-da-ciberseguranca-no-cenario-brasileiro         \n\nhttps://www12.senado.leg.br/radio/1/noticia/2025/12/11/ccj-aprova-marco-legal-da-ciberseguranca     \n\nhttps://www.gov.br/governodigital/pt-br/privacidade-e-seguranca/legislacao-federal    \n\nhttps://www.almeidalaw.com.br/wp-content/uploads/2025/01/Boletim-Digital-8°-edicao.pdf    \n\nhttps://diarioic.totem.app.br/Noticias/879319/eca_digital_inaugura_novos_dilemas_juridicos_para_empresas_e_familias         \n\nhttps://www.instagram.com/reel/DOd1eSLDVHK/  \n\nhttps://abreuadvogados.com/blogs/tendencias-em-legaltechs-para-2025/  \n\nhttps://www.correiobraziliense.com.br/politica/2026/04/7391032-ia-avanca-sem-regras-no-direito.html      \n\nhttps://www.juridicobrasil.com/direito-digital-e-regulacao-de-novas-tecnologias-como-a-lei-esta-acompanhando-a-inovacao/    \n\nhttps://operalegal.org.br/direito-e-tecnologia-tendencias-desafios-e-oportunidades-em-2025/ \n\nhttps://revista.tjpr.jus.br/gralhaazul/article/download/190/143/517 \n\nhttps://www.unit.br/blog/direito-e-tecnologia-o-que-esperar \n\nhttps://revistaft.com.br/a-revolucao-digital-no-direito-implicacoes-e-desafios-da-tecnologia-na-advocacia-contemporanea-de-rio-branco-acre/ \n\nhttps://www.direito.ufmg.br/wp-content/uploads/2019/12/direito_tecnologia_globalizacao.pdf \n\nhttps://periodicorease.pro.br/rease/article/view/27008 \n\nhttps://www.hrw.org/pt/news/2025/09/17/brazil-passes-landmark-law-to-protect-children-online \n\nhttps://www.youtube.com/watch?v=hj0ECuyIsPg \n\nhttps://g1.globo.com/tecnologia/noticia/2024/11/27/marco-civil-internet-supremo-tribunal-federal.ghtml \n\nhttps://www.migalhas.com.br/coluna/migalhas-de-responsabilidade-civil/429643/a-imputacao-ao-dever-de-indenizar-na-utilizacao-da-ia-e-o-pl-2-338-23 \n\nhttps://tozzinifreire.com.br/site/conteudo/uploads/1-cybernews-ed0924-pt-6733a10e1e47f.pdf \n\nhttps://cj.estrategia.com/portal/marco-civil-internet-sites-commerce/",
+    "references": []
+  }
+]

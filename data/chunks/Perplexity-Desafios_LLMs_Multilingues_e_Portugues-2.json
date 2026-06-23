@@ -1,0 +1,276 @@
+[
+  {
+    "text": "**==> picture [192 x 49] intentionally omitted <==**\n\n## **Principais Desafios Técnicos e Éticos no Desenvolvimento de LLMs Multilíngues para Idiomas com Poucos Recursos** \n\nOs principais desafios são **escassez de dados de qualidade** , **ineficiência de tokenização** , **vieses culturais e linguísticos** , e **desigualdade de infraestrutura** . Para o português, apesar de ser um idioma de recurso intermediário, persistem lacunas significativas em relação ao inglês. \n\n## **Desafios Técnicos** \n\n|**Desafos Técnicos**|||\n|---|---|---|\n|Desafio|Descrição|Impacto no Português|\n|**Scarcidade de dados**|Poucos corpus limpos e grandes em<br>escala",
+    "references": [
+      "[1]"
+    ]
+  },
+  {
+    "text": "|Corpus como BrWaC (2B tokens) são<br>muito menores que os usados para<br>inglês",
+    "references": [
+      "[3]"
+    ]
+  },
+  {
+    "text": "|\n|**Tokenização inefciente**|Tokenizers otimizados para inglês<br>fragmentam demais palavras<br>não-latinas",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "|GPT-2 usa até 15× mais tokens por<br>palavra em alguns idiomas; português<br>sofre 8× mais adaptação lenta",
+    "references": [
+      "[5]"
+    ]
+  },
+  {
+    "text": "|\n|**Desbalanceamento de dados**|Dados de idiomas europeus<br>predominam, deixando línguas do<br>Global South sub-representadas",
+    "references": [
+      "[6]"
+    ]
+  },
+  {
+    "text": "|Português tem melhor desempenho<br>que línguas africanas, mas ainda 23%<br>abaixo do inglês em benchmarks",
+    "references": [
+      "[8]"
+    ]
+  },
+  {
+    "text": "|\n|**Custo computacional**|Infraestrutura para pré-treinamento é<br>extremamente cara",
+    "references": [
+      "[1]"
+    ]
+  },
+  {
+    "text": "|Meta: $65B em 2025; Brasil: <$5B para<br>2024-2028 inteiro",
+    "references": [
+      "[3]"
+    ]
+  },
+  {
+    "text": "|\n\n## **Desafios Éticos** \n\n|Desafio|Descrição|Exemplo|\n|---|---|---|\n|**Vieses to�xicos**|Modelos reproduzem estereótipos de<br>populações marginalizadas",
+    "references": [
+      "[9]"
+    ]
+  },
+  {
+    "text": "|ChatGPT-4 mostra preconceito<br>racial/gênero com nomes sugestivos",
+    "references": [
+      "[10]"
+    ]
+  },
+  {
+    "text": "|\n\n|**Misrepresentação cultural**|Conceitos culturais são mal<br>categorizados (ex: Diwali)",
+    "references": [
+      "[6]"
+    ]
+  },
+  {
+    "text": "|85% de sucesso em tarefas em inglês vs.<br>62% em tâmil",
+    "references": [
+      "[6]"
+    ]
+  },
+  {
+    "text": "|\n|---|---|---|\n|**Exclusão digital**|Comunidades não anglófonas perden<br>terreno na corrida da IA",
+    "references": [
+      "[8]"
+    ]
+  },
+  {
+    "text": "|Muitos LLMs têm baixo desempenho em<br>idiomas além do inglês",
+    "references": [
+      "[8]"
+    ]
+  },
+  {
+    "text": "|\n|**Transparência de dados**|Falta de auditoria transparente dos<br>dados de treinamento",
+    "references": [
+      "[6]"
+    ]
+  },
+  {
+    "text": "|Dados não são representativos de<br>contextos socioculturais",
+    "references": [
+      "[1]"
+    ]
+  },
+  {
+    "text": "|\n\n## **Avanços Recentes (últimos 5 anos)** \n\n## **Modelos específicos para português:** \n\n- **Sabiá-3** (2024): estado da arte em modelos generativos para PT-BR, com desempenho próximo ao GPT-4 ~~o~~[",
+    "references": [
+      "[3]"
+    ]
+  },
+  {
+    "text": "] \n\n- **Tucano** (2024): modelo open-weight com 2.4B parâmetros, eficiente \n\n- computacionalmente[",
+    "references": [
+      "[3]"
+    ]
+  },
+  {
+    "text": "] \n\n- **Bode** família: múltiplas variações (7B-13B) baseadas em Falcon, Mistral, Llam ~~a~~[",
+    "references": [
+      "[3]"
+    ]
+  },
+  {
+    "text": "] \n\n- **AlexaTM** (2023): 20B parâmetros, destaca-se em tarefas multilíngues para línguas de baixo recurs ~~o~~[",
+    "references": [
+      "[3]"
+    ]
+  },
+  {
+    "text": "] \n\n## **Técnicas inovadoras:** \n\n- **Fine-tuning com LoRA** : reduz custo computacional para adaptação em domínios técnicos portuguese ~~s~~[",
+    "references": [
+      "[11]"
+    ]
+  },
+  {
+    "text": "] \n\n- **SLIM-RAFT** : método cost-efficient de fine-tuning com Sequence-of-Sets (SoS)[",
+    "references": [
+      "[11]"
+    ]
+  },
+  {
+    "text": "] \n\n- **Two-Step RAG** : melhora recuperação com filtragem por metadado ~~s~~[",
+    "references": [
+      "[11]"
+    ]
+  },
+  {
+    "text": "] \n\n- **Universal Tokenizer** (2025): treinado em 62 idiomas, +20.2% win rate na adaptação[",
+    "references": [
+      "[5]"
+    ]
+  },
+  {
+    "text": "] \n\n## **Benchmarks Utilizados** \n\nBenchmark Abrangência Tarefas \n\n|**Poeta (Portuguese Evaluation**<br>**Tasks)**|14 datasets PT",
+    "references": [
+      "[3]"
+    ]
+  },
+  {
+    "text": "|Classificação, QA múltipla escolha,<br>sentiment analysis, entailment",
+    "references": [
+      "[3]"
+    ]
+  },
+  {
+    "text": "|\n|---|---|---|\n|**PORTULAN ExtraGLUE**|PT-BR/PT-PT",
+    "references": [
+      "[13]"
+    ]
+  },
+  {
+    "text": "|SST-2, MRPC, STS-B, MNLI, QNLI, RTE,<br>WNLI, BoolQ",
+    "references": [
+      "[13]"
+    ]
+  },
+  {
+    "text": "|\n|**Open Portuguese LLM**<br>**Leaderboard**|9 benchmarks PT-BR",
+    "references": [
+      "[3]"
+    ]
+  },
+  {
+    "text": "|ENEM, BLUEX, OAB Exams, ASSIN 2<br>RTE/STS, FaQuAD, HateBR",
+    "references": [
+      "[3]"
+    ]
+  },
+  {
+    "text": "|\n|**CLARIN-PT-LDB**(2024)|PT-PT",
+    "references": [
+      "[15]"
+    ]
+  },
+  {
+    "text": "|Leaderboard open para European<br>Portuguese",
+    "references": [
+      "[15]"
+    ]
+  },
+  {
+    "text": "|\n|**Global-MMLU/MMMLU**|200+ idiomas",
+    "references": [
+      "[3]"
+    ]
+  },
+  {
+    "text": "|Tradução, inferência textual,<br>razonamento aritmético",
+    "references": [
+      "[3]"
+    ]
+  },
+  {
+    "text": "|\n|**MEDAL**(2026)|Truly multilingual",
+    "references": [
+      "[17]"
+    ]
+  },
+  {
+    "text": "|Primeiro benchmark multilingual para<br>diálogo",
+    "references": [
+      "[17]"
+    ]
+  },
+  {
+    "text": "|\n\n## **Lacunas Existentes** \n\n1. **Benchmarking de geração natural (NLG)** : avaliações focam em tarefas discriminativas (classificação, QA múltipla escolha), não capturando coerência de discurso, qualidade de escrita[",
+    "references": [
+      "[3]"
+    ]
+  },
+  {
+    "text": "] \n\n2. **Cobertura limitada de PT-PT** : maioria dos benchmarks é PT-BR; European Portuguese tem menos recursos[",
+    "references": [
+      "[18]"
+    ]
+  },
+  {
+    "text": "] \n\n3. **Avaliação conversacional em PT** : ChatBot Arena não tem seção para português ainda[",
+    "references": [
+      "[3]"
+    ]
+  },
+  {
+    "text": "] \n\n4. **Dataset públicos** : Poeta não foi lançado como benchmark público, limitando reproducibilidad ~~e~~[",
+    "references": [
+      "[3]"
+    ]
+  },
+  {
+    "text": "] \n\n5. **Models open-weight inferiores** : modelos brasileiros open-weight não alcançam desempenho generativo de soluções proprietárias[",
+    "references": [
+      "[3]"
+    ]
+  },
+  {
+    "text": "] \n\n6. **Viés linguístico-cultural persistente** : LLMs tendem a reproduzir estereótipos e têm desempenho inferior em idiomas sub-representado ~~s~~[",
+    "references": [
+      "[7]"
+    ]
+  },
+  {
+    "text": "] \n\n7. **Acesso ao Global South** : LLMs majoritários não são acessíveis em partes do Global South \n\n   - e não estão atentos a contextos culturais relevante ~~s~~[",
+    "references": [
+      "[1]"
+    ]
+  },
+  {
+    "text": "] \n\n8. **Soluções escaláveis** : abordagens atuais (transfer learning, multilingual pre-training) \n\nainda enfrentam barreiras de escalabilidad ~~e~~[",
+    "references": [
+      "[6]"
+    ]
+  },
+  {
+    "text": "] \n\nA pesquisa futura deve explorar **estratégias de fine-tuning mais eficazes** , **desenvolvimento de modelos especializados por domínio** , **tokenizers universais** , e **governança ética com auditorias transparentes de dados** .[",
+    "references": [
+      "[6]"
+    ]
+  },
+  {
+    "text": "] \n\n⁂ \n\n|1.|https://hai.stanford.edu/policy/mind-the-language-gap-mapping-the-challenges-of-llm-development-in-low-resource-language-contexts|\n|---|---|\n|2.|https://www.arxiv.org/pdf/2410.07880.pdf|\n|3.|https://chatpaper.com/pt/chatpaper/paper/53608|\n|4.|https://pt.wikipedia.org/wiki/Modelos_de_linguagem_de_grande_escala|\n|5.|https://www.linkedin.com/posts/abel-marie-673565233_one-tokenizer-to-rule-them-all-activity-7377300244696412161-WPmv|\n|6.|https://api.eurokd.com/Uploads/Article/1522/ltrq.2025.49.13.pdf|\n|7.|https://ojs.revistadelos.com/ojs/index.php/delos/article/download/4444/2495/9977|\n|8.|https://pt.globalvoices.org/2026/04/22/perdidos-na-traducao-como-os-modelos-de-ia-impactam-comunidades-linguisticas-com-poucos-recursos/|\n|9.|https://sol.sbc.org.br/index.php/erbd/article/download/24351/24174|\n|10.|https://www.unite.ai/pt/addressing-current-issues-within-llms-looking-forward-to-whats-next/|\n|11.|https://repositorio.unb.br/handle/10482/54197?locale=es|\n|12.|https://repositorio.unb.br/bitstream/10482/54197/1/ViniciusDiOliveira_TESE.pdf|\n|13.|https://github.com/NaiveNeuron/awesome-multilingual-llm-benchmarks|\n|14.|https://aclanthology.org/2024.bucc-1.3/|\n|15.|https://aclanthology.org/2026.propor-1.7.pdf|\n\n16. https://arxiv.org/pdf/2603.12872.pdf \n\n17. https://aclanthology.org/2026.findings-eacl.109.pdf \n\n18. https://scholar.tecnico.ulisboa.pt/records/ewSWRzwGYKzUuopsDRruHju3kDwP_UxSyiIs \n\n19. https://ojs.revistadelos.com/ojs/index.php/delos/article/view/4444 20. https://www.unite.ai/pt/grandes-modelos-de-linguagem/ 21. https://www.managementsolutions.com/sites/default/files/minisite/static/72b0015f-39c9-4a52-ba63-872c115bfbd0/llm/pdf/ascensao-dos-llm.pdf 22. https://arxiv.org/html/2504.00725v1 23. https://arxiv.org/html/2603.12872v1 24. https://conf.researchr.org/details/fse-2026/fse-2026-journal-first/34/A-Survey-on-LLM-based-Code-Generation-for-Low-Resource-and-Domain-Specific-Programmin 25. https://sol.sbc.org.br/index.php/stil/article/view/31139 26. https://arxiv.org/pdf/2404.05333.pdf 27. https://linguamatica.com/index.php/linguamatica/article/download/454/526/ 28. https://journals-sol.sbc.org.br/index.php/jbcs/article/download/5814/3514/32502 29. https://www.youtube.com/watch?v=8DjaVIYMjvc 30. https://aclanthology.org/2025.acl-srw.89.pdf",
+    "references": []
+  }
+]

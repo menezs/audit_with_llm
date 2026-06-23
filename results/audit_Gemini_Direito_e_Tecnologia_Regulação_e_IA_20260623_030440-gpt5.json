@@ -1,0 +1,859 @@
+{
+  "chunks_file": "data/chunks/Gemini_Direito_e_Tecnologia_Regulação_e_IA.json",
+  "documents_dir": "data/documentos/gemini-direito",
+  "total_chunks": 65,
+  "timestamp": "2026-06-23T03:04:40.053",
+  "results": [
+    {
+      "chunk_index": 0,
+      "chunk_text": "## **Tratado sobre Regulação Digital, Inteligência Artificial e o Ecossistema Jurídico Contemporâneo: Um Guia para o Biênio 2025-2026** \n\nO cenário jurídico brasileiro e internacional no biênio 2025-2026 é marcado por uma transição definitiva: a tecnologia deixou de ser um objeto acessório do Direito para se tornar sua própria infraestrutura e um dos seus principais eixos regulatórios. A convergência entre a Inteligência Artificial (IA), a cibersegurança e a proteção de grupos vulneráveis no ambiente digital consolidou uma nova arquitetura de normas que exige dos profissionais uma compreensão transdisciplinar, unindo fundamentos técnicos a uma hermenêutica voltada aos direitos fundamentais. A maturidade da Lei Geral de Proteção de Dados (LGPD), a entrada em vigor do Estatuto Digital da Criança e do Adolescente (ECA Digital) e o avanço das discussões sobre o Marco Legal da Inteligência Artificial (PL 2338/2023) redesenham as responsabilidades de empresas, escritórios e órgãos públicos, transformando o exercício da advocacia em uma atividade intrinsecamente ligada à governança algorítmica e à segurança da informação.",
+      "references": [
+        "[1]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_000.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia parcialmente temas como consolidação da IA, relevância da LGPD, avanço do PL 2338/2023 e importância crescente de cibersegurança e governança. Porém não menciona a entrada em vigor do Estatuto Digital da Criança e do Adolescente/ECA Digital nem a proteção de grupos vulneráveis como eixo consolidado, e não sustenta integralmente todas as afirmações amplas do claim.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:04:47.342"
+    },
+    {
+      "chunk_index": 1,
+      "chunk_text": "## **Inteligência Artificial: Fundamentos Técnicos, Jurídicos e a Revolução Generativa** \n\nA Inteligência Artificial, em sua acepção técnica contemporânea, refere-se a sistemas computacionais capazes de simular comportamentos inteligentes humanos, como o aprendizado, o julgamento e a tomada de decisão.",
+      "references": [
+        "[4]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_001.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma que IA pode ser descrita como o uso de computadores para simular comportamentos inteligentes humanos e aprender comportamentos como aprendizado, julgamento e tomada de decisão, correspondendo diretamente ao conteúdo da alegação.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:04:51.757"
+    },
+    {
+      "chunk_index": 2,
+      "chunk_text": "No contexto jurídico de 2026, a distinção fundamental reside entre a chamada \"IA fraca\" — voltada para tarefas específicas e restritas, como triagem processual e análise de padrões — e a \"IA generativa\", baseada em modelos de linguagem de grande escala (LLMs) que produzem conteúdos originais, petições, pareceres e análises contratuais complexas.",
+      "references": [
+        "[5]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_002.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia partes da descrição de IA generativa, incluindo criação de conteúdos originais, uso de LLMs e produção de análises, petições, pareceres e análise contratual. Também afirma que a 'IA fraca' é usada para fins específicos e restritos. Porém, não estabelece explicitamente que, no contexto jurídico de 2026, a distinção fundamental seja entre IA fraca e IA generativa, nem vincula claramente triagem processual e análise de padrões especificamente à IA fraca.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:05:04.698"
+    },
+    {
+      "chunk_index": 3,
+      "chunk_text": "Historicamente, a regulação da IA evoluiu de diretrizes éticas voluntárias para normas mandatórias. No Brasil, esse percurso foi acelerado pela percepção de que a opacidade algorítmica poderia gerar vieses discriminatórios e comprometer a segurança jurídica. O desenvolvimento dessas tecnologias fundamenta-se agora na centralidade da pessoa humana, exigindo que o ciclo de vida da IA seja pautado pelo respeito aos valores democráticos, ao livre desenvolvimento da personalidade e à proteção de dados.",
+      "references": [
+        "[7]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_003.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia parcialmente que normas brasileiras propostas/descritas têm fundamentos como centralidade da pessoa humana, valores democráticos, livre desenvolvimento da personalidade, não discriminação e proteção de dados. Também menciona transparência, vieses e deveres de governança. Porém não demonstra historicamente uma evolução geral de diretrizes éticas voluntárias para normas mandatórias, nem que no Brasil esse percurso foi acelerado pela percepção de opacidade algorítmica capaz de comprometer a segurança jurídica, nem menciona exigência sobre todo o ciclo de vida da IA.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:05:14.248"
+    },
+    {
+      "chunk_index": 4,
+      "chunk_text": "Juridicamente, a IA é tratada não apenas como um software, mas como um agente de processamento que deve observar a boa-fé e princípios como a explicabilidade e a supervisão humana efetiva.",
+      "references": [
+        "[7]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_004.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência menciona princípios como explicabilidade, transparência, auditabilidade e supervisão humana no uso de IA, além de distinguir IA de softwares jurídicos tradicionais. Porém, não afirma que juridicamente a IA seja tratada como um “agente de processamento” nem que deva observar a boa-fé.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:05:20.210"
+    },
+    {
+      "chunk_index": 5,
+      "chunk_text": "## **Tabela 1: Fundamentos Técnicos e Jurídicos da Inteligência Artificial** \n\n**Conceito** \n\n**Definição Técnica** \n\n**Implicação** \n\n**Fonte Principal** \n\n|||**Jurídica**||\n|---|---|---|---|\n|**Machine Learning**|Algoritmos que<br>identificam padrões<br>e aperfeiçoam<br>decisões sem<br>programação<br>explícita.|Necessidade de<br>auditabilidade para<br>identificar a origem<br>de decisões<br>automatizadas.|5|\n|**IA Generativa**|Modelos (GPT-4,<br>Claude, Gemini)<br>que geram dados<br>sintéticos a partir de<br>volumes massivos.|Desafios de<br>propriedade<br>intelectual e<br>responsabilidade<br>por \"alucinações\"<br>ou erros.|6|\n|**RAG**<br>**(Retrieval-Augmen**<br>**ted Generation)**|Técnica que ancora<br>a IA em bases de<br>dados confiáveis e<br>atualizadas.|Redução do risco<br>de erros jurídicos e<br>aumento da<br>precisão em<br>pesquisas<br>jurisprudenciais.|6|\n|**Supervisão**<br>**Humana**|Intervenção de uma<br>pessoa física no<br>monitoramento do<br>sistema de IA.|Requisito de<br>validade para<br>decisões que<br>produzam efeitos<br>jurídicos relevantes.|7|\n|**Explicabilidade**|Capacidade do<br>sistema de<br>demonstrar a lógica<br>por trás de um<br>resultado.|Direito do cidadão<br>de entender os<br>fatores que<br>influenciaram uma<br>negativa de crédito<br>ou justiça.|7|\n\nO impacto da IA generativa no setor jurídico brasileiro em 2026 é quantificável: cerca de 55% dos advogados já incorporam ferramentas de IA em seu cotidiano.",
+      "references": [
+        "[6]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_005.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência menciona conceitos como IA generativa, LLMs, RAG, riscos de alucinação e necessidade de supervisão humana, mas não comprova integralmente as definições e implicações jurídicas da tabela. Além disso, não há evidência de que cerca de 55% dos advogados brasileiros já incorporem IA em 2026; o dado disponível refere-se a 45,8% de tribunais e conselhos usando IA generativa, não a advogados.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:05:26.139"
+    },
+    {
+      "chunk_index": 6,
+      "chunk_text": "A tecnologia atua em três camadas estratégicas: automatização de tarefas manuais (triagem e extração de dados), aumento da capacidade analítica (revisão de contratos em segundos) e análise preditiva de \n\ndecisões judiciais.",
+      "references": [
+        "[9]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_006.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia partes da afirmação, como automação de tarefas incluindo triagem e análise preditiva de decisões/processos judiciais. Também menciona revisão de contratos, mas não afirma revisão 'em segundos', nem organiza a atuação da tecnologia exatamente em 'três camadas estratégicas' com extração de dados nesses termos.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:05:32.314"
+    },
+    {
+      "chunk_index": 7,
+      "chunk_text": "Contudo, essa adoção acelerada expõe o profissional a riscos éticos e regulatórios, como a violação do sigilo profissional ao inserir dados de clientes em IAs públicas e a possibilidade de sanções pela Ordem dos Advogados do Brasil (OAB) em casos de protocolos baseados em jurisprudências inexistentes ou \"alucinadas\".",
+      "references": [
+        "[6]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_007.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma que usar IA pública com dados de clientes pode violar o sigilo profissional e configurar infração disciplinar, com casos de multas/suspensões pela OAB. Também menciona riscos de jurisprudências inexistentes/alucinadas, necessidade de validação humana e casos de advogados sancionados por peças com conteúdo fabricado por ChatGPT.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:05:43.441"
+    },
+    {
+      "chunk_index": 8,
+      "chunk_text": "## **Governança de IA e o Futuro Marco Legal no Brasil (PL nº 2338/2023)** \n\nA governança da Inteligência Artificial consolidou-se como o elemento estrutural das decisões corporativas e públicas em 2026. Ela não é mais tratada como uma formalidade, mas como uma estrutura jurídica voltada à identificação e mitigação de riscos.",
+      "references": [
+        "[2]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_008.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia que a governança de IA não deve ser tratada como formalidade e que é uma estrutura jurídica/organizacional voltada à identificação e mitigação de riscos. Porém, não afirma que a governança de IA tenha se consolidado em 2026 como elemento estrutural das decisões corporativas e públicas; a evidência menciona isso apenas para a Inteligência Artificial nas decisões corporativas, sem cobrir claramente governança nem decisões públicas.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:05:50.516"
+    },
+    {
+      "chunk_index": 9,
+      "chunk_text": "No centro dessa discussão está o Projeto de Lei nº 2338/2023, que busca criar normas gerais para o desenvolvimento e uso ético da IA no Brasil.",
+      "references": [
+        "[7]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_009.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência identifica o PL 2338/2023 como o principal projeto para regular o desenvolvimento, implementação e uso de sistemas de IA no Brasil e afirma que seu Art. 1º estabelece normas gerais nacionais para o desenvolvimento, implementação e uso responsável da IA no país.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:05:55.628"
+    },
+    {
+      "chunk_index": 10,
+      "chunk_text": "O projeto, aprovado pelo Senado no final de 2024 e em debate na Câmara dos Deputados em 2025-2026, adota uma abordagem baseada em riscos, classificando sistemas como de risco excessivo (proibidos) ou de alto risco (fortemente regulados).",
+      "references": [
+        "[7]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_010.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia que o PL 2.338/2023 foi aprovado no Senado em dezembro de 2024, debatido na Câmara em 2025 e adota abordagem baseada em riscos com categorias de risco excessivo e alto risco. Porém, não afirma que o debate ocorreu em 2026 nem que sistemas de risco excessivo são proibidos; apenas menciona que serão regulamentados.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:06:05.142"
+    },
+    {
+      "chunk_index": 11,
+      "chunk_text": "O PL 2338/2023 introduz diretrizes rigorosas de transparência ativa. Os usuários devem ser informados previamente sobre o caráter automatizado da interação e têm o direito de solicitar explicações sobre os critérios e a lógica do sistema.",
+      "references": [
+        "[7]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_011.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia que pessoas afetadas devem receber previamente informações claras sobre o caráter automatizado da interação e decisão (Art. 7º). Também menciona transparência ativa em alguns trechos. Porém, não há trecho que estabeleça explicitamente o direito de solicitar explicações sobre os critérios e a lógica do sistema.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:06:11.901"
+    },
+    {
+      "chunk_index": 12,
+      "chunk_text": "Em cenários de alto risco, como na saúde, investigação criminal ou veículos autônomos, o texto exige que o operador implemente medidas de supervisão humana significativa e garanta o direito de contestação de decisões automatizadas.",
+      "references": [
+        "[7]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_012.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia que sistemas de alto risco podem exigir supervisão humana e que há direito de contestar decisões automatizadas ou solicitar intervenção/revisão humana. Porém, não comprova plenamente os exemplos citados no claim, especialmente veículos autônomos, nem estabelece de forma específica que esses cenários listados sejam abrangidos pelo mesmo texto.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:06:22.474"
+    },
+    {
+      "chunk_index": 13,
+      "chunk_text": "A governança proposta pelo projeto brasileiro é inovadora ao detalhar obrigações específicas para o setor público, como a promoção da cultura e língua portuguesa e o estímulo ao desenvolvimento de sistemas nacionais.",
+      "references": [
+        "[14]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_013.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência menciona governança, medidas para sistemas governamentais de IA e regras aplicáveis ao setor público, mas não afirma que o projeto seja inovador por detalhar obrigações específicas como promoção da cultura e da língua portuguesa ou estímulo ao desenvolvimento de sistemas nacionais.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:06:27.530"
+    },
+    {
+      "chunk_index": 14,
+      "chunk_text": "## **Tabela 2: Estrutura de Riscos no Marco Legal da IA (PL 2338/2023)** \n\n|**Classificação de**<br>**Risco**|**Exemplos de**<br>**Aplicação**|**Requisitos de**<br>**Conformidade**|**Fonte Principal**|\n|---|---|---|---|\n|**Risco Excessivo**<br>**(Banhado)**|Ranqueamento<br>social,<br>reconhecimento de<br>emoções no<br>trabalho,<br>exploração de<br>vulnerabilidades.|Proibição total de<br>implementação e<br>uso no território<br>nacional.|13|\n|**Alto Risco**|Diagnósticos<br>médicos,<br>administração da|Avaliação de<br>impacto, gestão de<br>riscos sistêmicos,|7|\n\n||justiça, biometria,<br>crédito,<br>infraestrutura<br>crítica.|transparência e<br>supervisão humana.||\n|---|---|---|---|\n|**IA Generativa**|Criação de textos,<br>imagens e sons<br>sintéticos em larga<br>escala.|Identificação de<br>conteúdo sintético e<br>transparência sobre<br>dados de<br>treinamento<br>autorais.|1|\n|**Baixo ou Minimal**<br>**Risco**|Filtros de spam,<br>sistemas de<br>recomendação<br>simples, assistentes<br>de jogos.|Estímulo a códigos<br>de conduta e<br>transparência<br>voluntária.|13|\n\nUma análise comparativa realizada pelo ITS Rio destaca que o PL 2338/2023 é mais extenso em obrigações do que o seu inspirador, o _AI Act_ europeu. Enquanto o marco europeu foca na responsabilidade pontual do desenvolvedor, a proposta brasileira adota uma estratégia de responsabilidade solidária entre fornecedores, aplicadores e distribuidores, criando uma rede de \"agentes de inteligência artificial\".",
+      "references": [
+        "[14]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_014.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia apenas partes gerais, como a existência de avaliação preliminar, risco excessivo com implementação e uso vedados, alto risco e avaliação de impacto/governança. Porém não traz suporte suficiente para vários exemplos e requisitos específicos da tabela, para a categoria de baixo/minimal risco, para as obrigações específicas de IA generativa, nem para a análise comparativa atribuída ao ITS Rio sobre o AI Act europeu e responsabilidade solidária.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:06:33.123"
+    },
+    {
+      "chunk_index": 15,
+      "chunk_text": "Essa escolha regulatória visa garantir que o cidadão lesado possa buscar reparação integral em qualquer ponto da cadeia de valor da tecnologia, refletindo a tradição protetiva do Direito do Consumidor e da responsabilidade civil objetiva brasileira.",
+      "references": [
+        "[7]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_015.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência menciona reparação integral por fornecedor ou operador de sistema de IA e aplicação do Código de Defesa do Consumidor em relações de consumo, além de responsabilidade objetiva em certos casos. Porém, não afirma que o cidadão lesado possa buscar reparação em qualquer ponto da cadeia de valor da tecnologia nem que essa escolha reflita uma tradição protetiva específica do Direito do Consumidor e da responsabilidade civil objetiva brasileira.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:06:40.511"
+    },
+    {
+      "chunk_index": 16,
+      "chunk_text": "## **Análise Comparativa Internacional: Brasil, União Europeia e Estados Unidos** \n\nO cenário regulatório internacional em 2026 apresenta-se como um campo de forças entre a proteção de direitos fundamentais e o incentivo à inovação desimpedida. O _AI Act_ da União Europeia, cujas obrigações para IAs de propósito geral começaram a ser aplicadas em agosto de 2025, estabeleceu o padrão global de conformidade, forçando empresas do mundo todo a adaptarem seus sistemas para o mercado europeu.",
+      "references": [
+        "[13]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_016.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma que o AI Act da UE entrou em vigor com implementação faseada, que as obrigações para IA de propósito geral/GPAI se tornaram efetivas em agosto de 2025, que o regime tem alcance extraterritorial para organizações que colocam sistemas no mercado europeu, e que é o regime mais rigoroso/modelo global. Também há evidência de contraste regulatório entre proteção de direitos fundamentais e inovação/crescimento industrial em UE, EUA e Brasil.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:06:49.773"
+    },
+    {
+      "chunk_index": 17,
+      "chunk_text": "O marco europeu foca na segurança do produto e na conformidade técnica, com multas que podem atingir 7% do faturamento global das empresas em casos de violações graves.",
+      "references": [
+        "[13]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_017.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia que o EU AI Act prevê multas de até 7% do faturamento global anual para violações graves, mas não afirma explicitamente que o marco europeu foca na segurança do produto e na conformidade técnica.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:06:56.150"
+    },
+    {
+      "chunk_index": 18,
+      "chunk_text": "Em contraste, os Estados Unidos, sob a administração federal iniciada em 2025, adotaram uma postura de desregulamentação para assegurar a liderança na corrida tecnológica. Através de Ordens Executivas (como a de dezembro de 2025), o governo americano buscou centralizar a regulação a nível federal para eliminar o \"mosaico\" de leis estaduais (como as de Colorado, Califórnia e Texas) que impunham requisitos de transparência e auditoria de viés considerados \"burocráticos\".",
+      "references": [
+        "[15]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_018.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia que a administração Trump iniciada em 2025 adotou enfoque de competitividade/desregulamentação e buscou centralizar a regulação federal para reduzir leis estaduais fragmentadas, incluindo Califórnia, Texas e Colorado. Porém, a evidência não demonstra especificamente que essas leis impunham requisitos de auditoria de viés nem que tais requisitos foram caracterizados como 'burocráticos'.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:07:07.696"
+    },
+    {
+      "chunk_index": 19,
+      "chunk_text": "Essa abordagem visa remover barreiras para as empresas de tecnologia, mas \n\nenfrenta resistência de estados que buscam manter proteções mais rigorosas para os seus cidadãos, resultando em uma disputa judicial sobre a primazia federal na regulação da IA em 2026.",
+      "references": [
+        "[15]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_019.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma que a administração federal busca remover barreiras regulatórias e limitar regras estaduais fragmentadas, que estados continuam com seus próprios regimes e podem contestar a primazia federal, e que o DOJ está desafiando leis estaduais em meio ao caos jurídico de 2026 sobre preempção federal.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:07:18.716"
+    },
+    {
+      "chunk_index": 20,
+      "chunk_text": "O Brasil ocupa uma posição intermediária, tentando equilibrar a influência do rigor europeu com a necessidade de fomentar o desenvolvimento tecnológico local. A influência do _AI Act_ na regulação brasileira é inegável, especialmente no que tange à classificação baseada em riscos e aos direitos dos titulares. Contudo, o Brasil inova ao incluir obrigações específicas de sustentabilidade, priorizando a eficiência energética nos modelos de IA, e ao detalhar 12 obrigações exclusivas para o uso de IA pelo setor público, algo que a legislação europeia não faz de forma tão minuciosa.",
+      "references": [
+        "[1]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_020.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência mostra que a proposta brasileira adota abordagem baseada em riscos, direitos fundamentais, desenvolvimento tecnológico/inovação e menciona proteção ambiental/desenvolvimento sustentável como fundamento. Também mostra que o AI Act europeu classifica IA por risco. Porém, não comprova influência 'inegável' do AI Act na regulação brasileira, nem uma posição intermediária do Brasil, nem obrigações específicas de sustentabilidade com prioridade à eficiência energética, nem a existência de 12 obrigações exclusivas para IA no setor público ou comparação minuciosa com a legislação europeia.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:07:25.089"
+    },
+    {
+      "chunk_index": 21,
+      "chunk_text": "## **Tabela 3: Matriz de Divergências Regulatórias Internacionais (2026)** \n\n|**Critério**|**Brasil**<br>**(Substitutivo PL**<br>**2338)**|**União Europeia (AI**<br>**Act)**|**Estados Unidos**<br>**(Marco Federal**<br>**2025/26)**|\n|---|---|---|---|\n|**Foco da**<br>**Responsabilidade**|Solidariedade entre<br>todos os agentes<br>da cadeia.|Concentrada no<br>Desenvolvedor<br>(_Provider_).|Baseada no dano<br>demonstrado e no<br>_Fair Use_.|\n|**Direitos Autorais**|Remuneração de<br>autores e<br>obrigações de<br>_opt-out_.|Transparência nos<br>dados de<br>treinamento.|Discussão centrada<br>na transformação<br>da obra.|\n|**Setor Público**|Regras específicas<br>para transparência<br>e uso<br>governamental.|Menos<br>detalhamento de<br>obrigações<br>públicas.|Incentivo ao uso<br>massivo para<br>pesquisa e defesa.|\n|**Sanções Máximas**|Multas e proibição<br>temporária de uso.|Até 7% do<br>faturamento global<br>anual.|Principalmente<br>danos civis e perda<br>de subsídios.|\n|**Fonte**|1|13|15|\n\n## **Cibersegurança e o Papel Crítico na Proteção de** \n\n## **Dados e Gestão de Incidentes** \n\nA cibersegurança em 2026 deixou de ser um tópico técnico para se tornar uma obrigação jurídica central. O volume de informações compartilhadas digitalmente aumentou drasticamente, e a dependência de softwares de gestão jurídica e judiciária nunca foi tão grande.",
+      "references": [
+        "[18]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_021.md",
+      "label": "CONTRADICTED",
+      "justification": "The evidence supports only limited parts of the claim, such as the EU AI Act penalty ceiling of 7% global turnover and parts of the cybersecurity paragraph. However, it explicitly conflicts with key table entries: the evidence lists Brazil PL 2338 as 'Stalled' with penalty ceiling 'TBD', while the claim states specific Brazilian sanctions; and it lists US Federal penalties as 'N/A (executive action)', while the claim says they are mainly civil damages and loss of subsidies.",
+      "score": 0.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:07:35.570"
+    },
+    {
+      "chunk_index": 22,
+      "chunk_text": "No Brasil, a média de 2.667 ataques cibernéticos semanais por empresa em 2025 forçou o mercado jurídico a adotar certificações reais como parâmetro de confiança. A ISO/IEC 27001 tornou-se o \"padrão ouro\" para escritórios e departamentos jurídicos, garantindo a integridade, confidencialidade e disponibilidade dos dados.",
+      "references": [
+        "[18]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_022.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência menciona aumento de ataques no Brasil e média de 2.667 incidentes semanais por empresa, além de afirmar que a ISO 27001 se tornou o “padrão ouro” no contexto jurídico. Porém, não estabelece que isso ocorreu em 2025, nem comprova que a certificação “garante” integralmente a integridade, confidencialidade e disponibilidade dos dados; fala em proteção, prioridade e redução de riscos.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:07:45.273"
+    },
+    {
+      "chunk_index": 23,
+      "chunk_text": "Juridicamente, a cibersegurança está intrinsecamente ligada ao princípio da segurança e à responsabilidade civil na LGPD. O Superior Tribunal de Justiça (STJ) consolidou o entendimento de que a ausência de medidas eficazes de segurança caracteriza o \"fortuito interno\". No julgamento do REsp 2.147.374/SP (dezembro de 2024), o tribunal decidiu que empresas que lidam com volumes massivos de dados assumem o risco da atividade e devem demonstrar precauções adequadas, ou serão responsabilizadas objetivamente por incidentes, independentemente da autoria do ataque hacker.",
+      "references": [
+        "[20]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_023.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência confirma que, no REsp 2.147.374/SP, o STJ concluiu que a ausência de medidas eficazes de segurança caracteriza fortuito interno e que o controlador assumiu o risco da atividade e deveria demonstrar precauções adequadas. Também menciona responsabilidade objetiva na LGPD. Porém, não afirma especificamente que a decisão se aplica a empresas que lidam com volumes massivos de dados nem que a responsabilização ocorre independentemente da autoria do ataque hacker.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:07:54.462"
+    },
+    {
+      "chunk_index": 24,
+      "chunk_text": "A Autoridade Nacional de Proteção de Dados (ANPD) amadureceu sua atuação com o Regulamento de Dosimetria e o Regulamento de Comunicação de Incidentes.",
+      "references": [
+        "[3]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_024.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma que a ANPD “amadureceu significativamente” ao publicar regulamentações complementares e lista entre essas regulamentações o Regulamento de Dosimetria e o Regulamento de Comunicação de Incidentes.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:07:58.166"
+    },
+    {
+      "chunk_index": 25,
+      "chunk_text": "Em 2025, o lançamento do Painel de Fiscalização permitiu ao mercado monitorar quais setores estão sendo mais visados por sanções. A conformidade prática em 2026 exige que as organizações tenham um Encarregado de Dados (DPO) ativo, planos de resposta a incidentes testados e processos de auditoria contínua, especialmente para sistemas que utilizam IA e tratam dados sensíveis ou de menores de idade.",
+      "references": [
+        "[3]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_025.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência sustenta que a ANPD lançou em 2025 o Painel de Fiscalização com dados agregados, incluindo ramo de atividade, dados sensíveis e dados de crianças/adolescentes. Porém, não afirma que a conformidade prática em 2026 exige planos de resposta a incidentes testados, processos de auditoria contínua ou um DPO ativo nos termos amplos do claim, nem estabelece esses requisitos especialmente para sistemas de IA.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:08:05.108"
+    },
+    {
+      "chunk_index": 26,
+      "chunk_text": "## **Tabela 4: Framework de Compliance em Cibersegurança para 2026** \n\n|**Medida de Segurança**|**Descrição Técnica e**<br>**Organizacional**|**Base Legal/Normativa**|\n|---|---|---|\n|**ISO 27701:2025**|Extensão de privacidade<br>independente para gestão<br>de PIIs.|23|\n|**Criptografia de Ponta a**<br>**Ponta**|Proteção de dados em<br>repouso e em trânsito<br>(e-mails e mensagens).|25|\n|**Gestão de**<br>**Vulnerabilidades**|Monitoramento contínuo e<br>patches de segurança em<br>sistemas jurídicos.|3|\n\n|**Plano de Resposta (ETIR)**|Equipe preparada para<br>conter vazamentos e<br>notificar a ANPD em<br>48h-72h.|22|\n|---|---|---|\n|**Avaliação de Impacto**<br>**(RIPD)**|Relatório documentando<br>riscos em novos<br>tratamentos de dados.|3|\n\n## **ECA Digital: O Novo Marco de Proteção Infantojuvenil (Lei nº 15.211/2025)** \n\nO Estatuto Digital da Criança e do Adolescente (ECA Digital), promulgado em setembro de 2025 e em pleno vigor em 2026, representa uma resposta legislativa robusta aos desafios da \"adultização\" precoce e dos riscos de exploração no ambiente on-line.",
+      "references": [
+        "[27]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_026.md",
+      "label": "CONTRADICTED",
+      "justification": "A evidência identifica a ABNT NBR ISO/IEC 27701 como versão 2020 e como extensão da ISO/IEC 27001 e 27002, enquanto a claim afirma “ISO 27701:2025” e a descreve como extensão de privacidade independente. Além disso, várias outras partes da tabela não são verificadas pela evidência.",
+      "score": 0.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:08:14.957"
+    },
+    {
+      "chunk_index": 27,
+      "chunk_text": "A Lei nº 15.211/2025 obriga as empresas de tecnologia a removerem imediatamente conteúdos relacionados a abuso, automutilação, suicídio, pornografia e venda de jogos de azar para menores de 18 anos.",
+      "references": [
+        "[28]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_027.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma que a Lei nº 15.211/2025/ECA Digital obriga empresas de tecnologia da informação a remover imediatamente conteúdos relacionados a abuso ou exploração infantil e inclui nesse rol publicações sobre conteúdo pornográfico, automutilação e suicídio e venda de jogos de azar, no contexto da proteção de menores de 18 anos.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:08:26.900"
+    },
+    {
+      "chunk_index": 28,
+      "chunk_text": "A lei introduz o conceito de \"acesso provável\", o que significa que mesmo serviços não direcionados especificamente a crianças, mas que possuam atratividade para elas ou facilidade de acesso, devem cumprir as obrigações de proteção.",
+      "references": [
+        "[29]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_028.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma que a lei se aplica a produtos ou serviços direcionados a crianças e adolescentes ou de “acesso provável” por eles. Define acesso provável como situações de probabilidade de uso e atratividade, ou facilidade considerável de acesso e utilização por crianças e adolescentes, e impõe obrigações de proteção a esses fornecedores.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:08:31.270"
+    },
+    {
+      "chunk_index": 29,
+      "chunk_text": "As empresas tiveram seis meses para adaptação, o que gerou uma corrida por tecnologias de verificação etária e ferramentas de supervisão parental.",
+      "references": [
+        "[28]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_029.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência afirma que as empresas tiveram seis meses de adaptação e menciona obrigações relacionadas a verificação de idade e ferramentas de supervisão parental, mas não afirma nem permite inferir diretamente que isso gerou uma 'corrida' por essas tecnologias.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:08:36.676"
+    },
+    {
+      "chunk_index": 30,
+      "chunk_text": "A ANPD atua como guardiã dessa proteção, com foco em fiscalizar se os dados coletados para verificação de idade estão sendo desviados para finalidades comerciais.",
+      "references": [
+        "[30]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_030.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma que a ANPD zela pela proteção de dados e fiscaliza o cumprimento da lei, que a ANPD é responsável pela fiscalização do ECA Digital, e que dados coletados para verificação de idade só podem ser usados para essa finalidade, sendo vedado uso comercial ou para outros propósitos.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:08:48.239"
+    },
+    {
+      "chunk_index": 31,
+      "chunk_text": "## **Impactos Práticos para Plataformas e Responsabilidade Compartilhada** \n\nA implementação do ECA Digital desloca o paradigma da responsabilidade. A proteção da criança no ambiente digital passa a ser um dever compartilhado entre família, sociedade, Estado e plataformas, reforçando o princípio do \"melhor interesse\".",
+      "references": [
+        "[32]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_031.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma explicitamente que a nova legislação foca na responsabilidade compartilhada e que a proteção da criança no ambiente digital é dever dividido entre Família, Sociedade, Estado e Plataformas, reforçando o princípio do melhor interesse da criança e do adolescente.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:08:53.210"
+    },
+    {
+      "chunk_index": 32,
+      "chunk_text": "Para os advogados, isso abre uma frente de atuação em litígios sobre falhas nos sistemas de controle parental e na defesa de direitos contra a publicidade predatória voltada a menores.",
+      "references": [
+        "[27]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_032.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência menciona obrigações de empresas sobre ferramentas de controle parental e prevenção de publicidade predatória contra crianças e adolescentes, mas não afirma nem permite inferir diretamente que isso abre uma frente de atuação para advogados em litígios sobre falhas nesses sistemas ou na defesa contra essa publicidade.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:08:58.864"
+    },
+    {
+      "chunk_index": 33,
+      "chunk_text": "## **Tabela 5: Obrigações das Plataformas sob o ECA Digital (Lei 15.211)** \n\n|**Categoria**|**Obrigação**<br>**Principal**|**Punição/Impacto**|**Fonte**|\n|---|---|---|---|\n\n|**Verificação de**<br>**Idade**|Métodos eficazes<br>que substituam a<br>autodeclaração<br>simples.|Suspensão de<br>serviços<br>inadequados.|27|\n|---|---|---|---|\n|**Vinculação de**<br>**Contas**|Perfis de menores<br>de 16 anos devem<br>estar vinculados a<br>um responsável.|Responsabilidade<br>por comunicações<br>não autorizadas.|28|\n|**Configuração de**<br>**Privacidade**|Padrões de<br>segurança e<br>privacidade mais<br>elevados por<br>_default_.|Danos morais<br>coletivos.|1|\n|**Notificação de**<br>**Autoridades**|Relatar<br>imediatamente<br>casos de<br>exploração ou<br>abuso sexual.|Crime por omissão<br>e multas pesadas.|28|\n|**Bloqueio de**<br>**Geolocalização**|Restringir<br>compartilhamento<br>de localização em<br>tempo real para<br>menores.|Risco à segurança<br>física do menor.|28|\n\n## **Tecnologia e o Judiciário: Automação, Provas Digitais e o Precedente do STJ** \n\nO Poder Judiciário brasileiro consolidou sua transformação digital em 2026, operando sob a égide do programa \"Justiça 4.0\" e da Plataforma Digital do Poder Judiciário (PDPJ-Br).",
+      "references": [
+        "[34]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_033.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia apenas aspectos gerais do ECA Digital, como regras para proteção online, verificação de idade, ferramentas de controle parental, remoção de conteúdos de abuso/exploração infantil com notificação às autoridades e possíveis sanções. Porém, não comprova várias obrigações e punições específicas da tabela, como vinculação obrigatória de contas de menores de 16 anos a responsáveis, privacidade por default, danos morais coletivos, crime por omissão, bloqueio de geolocalização ou as fontes numeradas. Também não há evidência suficiente de que o Judiciário brasileiro tenha consolidado sua transformação digital em 2026 sob o programa Justiça 4.0 e a PDPJ-Br.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:09:05.406"
+    },
+    {
+      "chunk_index": 34,
+      "chunk_text": "A automação de tarefas, desde a triagem de petições até a elaboração de minutas baseadas em IA, permitiu uma celeridade sem precedentes, mas também trouxe à tona debates cruciais sobre a confiabilidade algorítmica. O CNJ, através da Resolução 615/2025, impôs princípios de ética e transparência que obrigam os tribunais a realizarem auditorias contínuas em seus modelos de IA para evitar violações de direitos fundamentais.",
+      "references": [
+        "[6]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_034.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia que a Resolução CNJ nº 615/2025 estabelece princípios de ética, transparência, auditabilidade e monitoramento contínuo para soluções de IA, com observância de direitos fundamentais. Também menciona IA auxiliando triagem de processos e aumentando capacidade de processamento. Porém, não comprova que houve 'celeridade sem precedentes', nem menciona triagem de petições especificamente ou elaboração de minutas baseadas em IA.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:09:12.522"
+    },
+    {
+      "chunk_index": 35,
+      "chunk_text": "## **A Jurisprudência do STJ sobre IA Generativa como Prova** \n\nUm divisor de águas na prática jurídica ocorreu em abril de 2026, quando a Quinta Turma do Superior Tribunal de Justiça (STJ) rejeitou a utilização de um relatório produzido por IA generativa como prova em uma ação penal.",
+      "references": [
+        "[37]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_035.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma que, em abril de 2026, a Quinta Turma do STJ decidiu que relatório produzido por IA generativa não poderia ser usado como prova em processo penal e determinou sua exclusão dos autos, descrevendo a decisão como inédita e relevante.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:09:17.086"
+    },
+    {
+      "chunk_index": 36,
+      "chunk_text": "No caso em questão (referente a uma injúria racial em um estádio de futebol em 2025), a polícia utilizou ferramentas como Gemini e Perplexity para analisar um áudio que a perícia técnica oficial (Instituto de Criminalística) considerou inconclusivo. O relatório da IA afirmou que a expressão ofensiva fora proferida, servindo de base para a denúncia do Ministério Público.",
+      "references": [
+        "[37]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_036.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma que o caso envolveu injúria racial em jogo de futebol em Mirassol em 2025; que a perícia oficial do Instituto de Criminalística não confirmou a palavra/ofensa no áudio; que investigadores/polícia usaram Gemini e Perplexity para analisar o conteúdo; e que o relatório de IA concluiu que a expressão ofensiva havia sido pronunciada, servindo de base para a denúncia do Ministério Público de São Paulo.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:09:28.475"
+    },
+    {
+      "chunk_index": 37,
+      "chunk_text": "O ministro Reynaldo Soares da Fonseca fundamentou a decisão na falta de racionalidade humana e de confirmação pericial. O STJ estabeleceu que o resultado da IA, por ser probabilístico e sujeito a \"alucinações\", não possui a confiabilidade necessária para sustentar o ônus probatório em processos criminais.",
+      "references": [
+        "[38]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_037.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma que Reynaldo Soares da Fonseca fundamentou a decisão na ausência de racionalidade humana e na falta de confirmação por peritos, além de destacar que a IA generativa opera por probabilidades, pode produzir alucinações e não possui 'confiabilidade epistêmica mínima' para ser admitida como prova em processo penal.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:09:34.722"
+    },
+    {
+      "chunk_index": 38,
+      "chunk_text": "Esse precedente impõe um novo limite para o uso de tecnologias no sistema de justiça: a IA pode ser uma ferramenta de auxílio investigativo, mas jamais pode substituir o laudo pericial técnico ou a fundamentação lógica exercida pelo magistrado e peritos humanos.",
+      "references": [
+        "[37]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_038.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma que o STJ estabeleceu precedente relevante sobre limites da IA no sistema de Justiça, permitindo seu uso como apoio investigativo, mas destacando que ela não substitui método científico, perícia qualificada, responsabilidade humana nem a atividade intelectual e decisória dos magistrados.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:09:42.593"
+    },
+    {
+      "chunk_index": 39,
+      "chunk_text": "## **Tabela 6: Inovações Tecnológicas no Judiciário (2025-2026)** \n\n|**Ferramenta/Plataf**<br>**orma**|**Funcionalidade**<br>**Principal**|**Objetivo**<br>**Estratégico**|**Fonte**|\n|---|---|---|---|\n|**Sinapses 2.0**|Ecossistema<br>unificado para<br>treinar e auditar<br>modelos de IA no<br>Judiciário.|Reduzir a<br>fragmentação<br>tecnológica e<br>garantir soberania<br>digital.|41|\n|**Projeto VICTOR**<br>**(STF)**|IA para análise de<br>recursos<br>extraordinários e<br>temas de<br>repercussão geral.|Agilizar a triagem<br>de processos (de<br>30 min para 5 min<br>por servidor).|42|\n|**Apoia (Justiça 4.0)**|Primeira ferramenta<br>de IA generativa<br>oficial para<br>assistência em<br>tribunais.|Fomentar o<br>desenvolvimento<br>colaborativo de<br>soluções digitais.|35|\n|**DataJud / Codex**|Base nacional de|Consolidar um|5|\n\n||dados e extração<br>automatizada de<br>informações<br>processuais.|ecossistema<br>orientado por dados<br>para gestão<br>judiciária.||\n|---|---|---|---|\n\n## **Contratos Inteligentes, Blockchain e Tokenização de** \n\n## **Ativos** \n\nA economia digital de 2026 é impulsionada pela tokenização de ativos e pela utilização de _smart contracts_ para a desintermediar negócios.",
+      "references": [
+        "[43]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_039.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência menciona genericamente Justiça 4.0, DataJud, Codex e Sinapses, mas não confirma as afirmações específicas da tabela sobre Sinapses 2.0, Projeto VICTOR, Apoia, objetivos estratégicos, fontes citadas, nem a afirmação sobre economia digital de 2026, tokenização, blockchain e smart contracts.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:09:49.087"
+    },
+    {
+      "chunk_index": 40,
+      "chunk_text": "A tokenização — conversão de ativos tangíveis (imóveis, commodities) ou intangíveis (títulos, direitos autorais) em representações digitais em blockchain — movimentou R$ 4 bilhões no Brasil em 2025.",
+      "references": [
+        "[43]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_040.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma que o mercado brasileiro de tokenização movimentou aproximadamente R$ 4 bilhões em 2025 e define tokenização como a conversão de ativos tangíveis ou intangíveis em representações digitais registradas em blockchain.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:09:53.135"
+    },
+    {
+      "chunk_index": 41,
+      "chunk_text": "Esse crescimento é sustentado pelo avanço do Drex (moeda digital brasileira) e pela liderança do país na regulação de ativos virtuais através da Lei 14.478/2022 e das diretrizes do Banco Central e CVM.",
+      "references": [
+        "[44]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_041.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência afirma que o Brasil tem avanços regulatórios, que a Lei 14.478/2022 definiu diretrizes e que o Drex coloca o país na vanguarda da digitalização monetária, além de mencionar crescimento do mercado. Porém, não afirma explicitamente que esse crescimento é sustentado pelo avanço do Drex e pela liderança regulatória.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:10:02.437"
+    },
+    {
+      "chunk_index": 42,
+      "chunk_text": "Os _smart contracts_ (contratos inteligentes) são fundamentais para a \"desjudicialização da execução civil\". Ao permitirem que cláusulas contratuais sejam redigidas em linguagem computacional e executadas automaticamente por algoritmos quando condições pré-definidas são cumpridas, esses instrumentos conferem maior efetividade ao adimplemento contratual sem a necessidade de intervenção judicial.",
+      "references": [
+        "[46]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_042.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia que smart contracts executam automaticamente cláusulas/obrigações por algoritmos quando condições são satisfeitas e que podem ser alternativas promissoras, potenciais e efetivas para inovar/desjudicializar a execução civil. Porém, não afirma de modo suficiente que eles são 'fundamentais' para a desjudicialização; ao contrário, também os descreve como tecnologia ainda incipiente.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:10:14.685"
+    },
+    {
+      "chunk_index": 43,
+      "chunk_text": "Contudo, a doutrina ressalta a necessidade de adequação desses contratos à \"Escada Ponteana\" (existência, validade e eficácia), garantindo que princípios de boa-fé e função social sejam respeitados mesmo em ambientes descentralizados.",
+      "references": [
+        "[47]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_043.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma que smart contracts são analisados quanto à conformação com o ordenamento brasileiro, especialmente às exigências da “Escada Ponteana”, e questiona seus elementos de existência, validade e eficácia. Também afirma que contratos autônomos/descentralizados devem respeitar princípios fundamentais como boa-fé e função social.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:10:21.760"
+    },
+    {
+      "chunk_index": 44,
+      "chunk_text": "## **Inovações no Mercado Financeiro e Imobiliário** \n\nEm 2026, a tokenização de debêntures e fundos de investimento tornou-se comum, com testes pilotos liderados pela Anbima envolvendo mais de 50 instituições financeiras.",
+      "references": [
+        "[45]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_044.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia que a Anbima liderou um projeto-piloto de tokenização em debêntures e fundos envolvendo mais de 50 instituições, mas não afirma que isso ocorreu em 2026 nem que a tokenização desses ativos 'tornou-se comum'.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:10:31.402"
+    },
+    {
+      "chunk_index": 45,
+      "chunk_text": "No setor imobiliário, os _smart contracts_ via blockchain facilitam o registro público e a transferência de frações de propriedades, aumentando a liquidez do mercado.",
+      "references": [
+        "[44]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_045.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma que smart contracts em blockchain automatizam transferências de propriedade, que a tokenização pode envolver um imóvel e criar tokens que definem regras de propriedade e transferência, que as transações ficam registradas em livro-razão imutável/transparente, e que a tokenização oferece liquidez aprimorada.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:10:41.512"
+    },
+    {
+      "chunk_index": 46,
+      "chunk_text": "Para os advogados, a compreensão desses mecanismos passou a ser exigida até mesmo em concursos públicos, como o ENAM 2026.1, sinalizando que a tecnologia agora integra o currículo fundamental da magistratura.",
+      "references": [
+        "[50]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_046.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência afirma que profissionais do Direito, magistrados e servidores precisam se atualizar e receber treinamento em tecnologia, mas não menciona concursos públicos, o ENAM 2026.1, nem que essa compreensão passou a ser exigida em currículo fundamental da magistratura.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:10:45.321"
+    },
+    {
+      "chunk_index": 47,
+      "chunk_text": "## **Impactos da IA nas Relações de Trabalho, Consumo e Propriedade Intelectual** \n\nAs relações laborais em 2026 atingiram um divisor de águas com a integração profunda da IA e a consolidação da economia de plataforma.",
+      "references": [
+        "[51]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_047.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência afirma que a IA em 2026 passou a integrar processos estratégicos, inclusive na área trabalhista, e que a economia gig/plataformas impacta relações trabalhistas. Porém, não afirma explicitamente que as relações laborais em 2026 atingiram um 'divisor de águas' nem que houve consolidação da economia de plataforma nesse ano.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:10:52.189"
+    },
+    {
+      "chunk_index": 48,
+      "chunk_text": "Estima-se que 40% da população ocupada no Brasil possua alta exposição à IA, mas com baixa complementaridade, tornando esses trabalhadores vulneráveis à perda de emprego por substituição.",
+      "references": [
+        "[52]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_048.md",
+      "label": "CONTRADICTED",
+      "justification": "A evidência afirma explicitamente que, no Brasil, aproximadamente 20% da população ocupada possui alta exposição e baixa complementaridade com a IA e é vulnerável à perda de emprego. O percentual de 40% aparece apenas como proporção geral de trabalhadores expostos à IA em economias emergentes, não como alta exposição com baixa complementaridade.",
+      "score": 0.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:10:56.262"
+    },
+    {
+      "chunk_index": 49,
+      "chunk_text": "Por outro lado, para profissionais com ensino superior, a IA tem atuado de forma complementar, aumentando a produtividade e reconfigurando tarefas operacionais para funções de julgamento ético e supervisão.",
+      "references": [
+        "[52]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_049.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia que a IA pode aumentar produtividade, atuar como ferramenta complementar e deslocar tarefas rotineiras para julgamento, supervisão e gestão da IA. Porém, ela não afirma especificamente que isso ocorre para 'profissionais com ensino superior', tornando a claim insuficientemente verificada pelo material fornecido.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:11:05.066"
+    },
+    {
+      "chunk_index": 50,
+      "chunk_text": "Juridicamente, o foco migrou para a governança algorítmica nas empresas. Colaboradores têm \n\no direito de saber quando e como as decisões que afetam suas carreiras são tomadas por máquinas.",
+      "references": [
+        "[51]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_050.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma que o debate jurídico passou a focar a forma como a IA é implementada, supervisionada e integrada às decisões das organizações, tornando a governança da IA tema central. Também indica direitos de informação, transparência e compreensão adequada sobre decisões tomadas por sistemas de IA, inclusive em contextos de automação de decisões de RH no ambiente de trabalho.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:11:13.353"
+    },
+    {
+      "chunk_index": 51,
+      "chunk_text": "A doutrina trabalhista defende que a tecnologia deve estar a serviço do homem, preservando a dignidade humana e exigindo a requalificação profissional diante da automação massiva.",
+      "references": [
+        "[53]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_051.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência afirma que a tecnologia e a inteligência artificial devem estar a serviço do homem e que se deve preservar a dignidade humana/trabalho humano. Porém, não há informação suficiente sobre exigência de requalificação profissional diante da automação massiva.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:11:17.559"
+    },
+    {
+      "chunk_index": 52,
+      "chunk_text": "No Direito do Consumidor, o debate gira em torno da precificação dinâmica por algoritmos e da responsabilidade das plataformas por conteúdos gerados por IA que violem direitos do consumidor.",
+      "references": [
+        "[1]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_052.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência menciona responsabilidade civil por danos causados por IA em relações de consumo e direitos como transparência e contestação, mas não trata especificamente de precificação dinâmica por algoritmos nem da responsabilidade de plataformas por conteúdos gerados por IA que violem direitos do consumidor.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:11:22.245"
+    },
+    {
+      "chunk_index": 53,
+      "chunk_text": "## **A Batalha pelos Direitos Autorais na Era da IA Generativa** \n\nO uso de obras protegidas para o treinamento de sistemas de IA gerou disputas judiciais decisivas em 2026. O conflito central reside em saber se empresas como OpenAI e Google podem utilizar conteúdos de terceiros sob a doutrina do _Fair Use_ (uso justo) ou se devem remunerar os detentores de direitos.",
+      "references": [
+        "[55]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_053.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma que a briga judicial sobre cópia de material protegido para treinar IA pode entrar em fase decisiva em 2026 e que está em jogo se empresas como OpenAI e Google podem invocar uso justo ou devem reembolsar detentores de direitos autorais.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:11:26.794"
+    },
+    {
+      "chunk_index": 54,
+      "chunk_text": "Nos EUA, o caso _NYT vs. OpenAI_ revelou o fenômeno da \"Regurgitação\", onde a IA reproduz conteúdos idênticos à fonte de treinamento, enfraquecendo a tese de que o uso seria \"transformador\".",
+      "references": [
+        "[56]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_054.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma que o caso NYT vs OpenAI se centra em “Regurgitation”, que a descoberta teria mostrado que modelos às vezes memorizam, e que a queixa incluiu exemplos de saídas “nearly identical” ou “substantially similar copies” de conteúdo do New York Times usado no treinamento. Também liga isso à defesa de fair use e à questão de ser ou não transformativo, afirmando que a defesa estaria “crumbling”.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:11:39.217"
+    },
+    {
+      "chunk_index": 55,
+      "chunk_text": "No Brasil, o PL 2338/2023 busca uma solução intermediária, exigindo transparência sobre os conteúdos utilizados no treinamento e garantindo aos autores a prerrogativa de vetar ( _opt-out_ ) o uso de suas obras.",
+      "references": [
+        "[1]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_055.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma que a versão aprovada pelo Senado busca equilibrar direitos de artistas, interesses de empresas de tecnologia e interesse público, e que exige transparência dos desenvolvedores sobre treinamentos com obras protegidas, especificando conteúdos usados aos titulares de direitos, além de incluir mecanismos de opt-out.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:11:46.748"
+    },
+    {
+      "chunk_index": 56,
+      "chunk_text": "Além disso, emerge o desafio da autoria: obras criadas integralmente por IA ainda carecem de proteção jurídica de titularidade no Brasil, o que gera incerteza para a economia criativa e para as empresas que buscam comercializar esses conteúdos.",
+      "references": [
+        "[59]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_056.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma que, no Brasil, há ausência de proteção jurídica específica e silêncio normativo sobre obras criadas integralmente por IA, com a lei centrada no autor humano. Também menciona incertezas quanto à titularidade e riscos à sustentabilidade econômica da cadeia criativa, incluindo impactos econômicos e patrimoniais relacionados a conteúdos gerados por IA.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:11:56.766"
+    },
+    {
+      "chunk_index": 57,
+      "chunk_text": "## **Oportunidades Profissionais e Novas Áreas de Atuação Jurídica** \n\nA digitalização acelerada e a nova carga regulatória criaram um ecossistema de oportunidades inéditas para advogados e consultores em 2026. Áreas que antes eram nichos periféricos tornaram-se pilares rentáveis da carreira jurídica moderna.",
+      "references": [
+        "[60]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_057.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia que a digitalização acelerada, a LGPD/regulações mais rígidas e áreas como Direito Digital, Compliance e Agronegócio geram demanda e oportunidades rentáveis em 2026. Porém, não afirma que essas oportunidades são 'inéditas', que abrangem consultores, nem que as áreas eram antes 'nichos periféricos'.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:12:02.817"
+    },
+    {
+      "chunk_index": 58,
+      "chunk_text": "## **Tabela 7: Novas Áreas e Oportunidades Profissionais no Direito (2026)** \n\n|**Área de Atuação**|**Foco Prático e**<br>**Demanda**|**Perfil Profissional**<br>**Exigido**|**Fonte**|\n|---|---|---|---|\n|**DPO e Compliance**<br>**Digital**|Gestão de<br>privacidade e<br>adequação<br>contínua à LGPD e<br>resoluções da<br>ANPD.|Especialização em<br>privacidade,<br>certificação ISO<br>27701.|3|\n\n|**Planejamento**<br>**Sucessório Digital**|Gestão de herança<br>digital, ativos<br>virtuais (cripto) e<br>contas em nuvem.|Domínio de Direito<br>Civil e tecnologia<br>blockchain.|62|\n|---|---|---|---|\n|**Auditoria de**<br>**Algoritmos**|Verificação de viés<br>e conformidade<br>ética de IAs em<br>processos<br>corporativos.|Advogado com<br>conhecimento<br>técnico em Ciência<br>de Dados.|2|\n|**Advocacia de**<br>**Plataforma**|Defesa de direitos<br>de trabalhadores da<br>economia gig e<br>usuários de redes.|Especialista em<br>regulação digital e<br>Direito do Trabalho.|51|\n|**Tokenização de**<br>**Ativos**|Estruturação<br>jurídica de tokens<br>imobiliários e<br>financeiros (Drex).|Advogado<br>empresarial com<br>foco em mercado<br>de capitais e DLT.|44|\n\nO Direito Digital em 2026 exige que o profissional vá além do domínio de códigos e leis tradicionais. A formação agora conecta prática jurídica à inovação, networking com ecossistemas de startups e a aplicação prática da LGPD em novos modelos de negócios.",
+      "references": [
+        "[33]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_058.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia apenas de forma geral que Direito Digital, LGPD, Compliance, inovação, startups e herança digital são temas relevantes para 2026. Porém não contém informações suficientes para verificar a tabela específica, incluindo DPO com ISO 27701, auditoria de algoritmos, advocacia de plataforma, tokenização de ativos, perfis profissionais detalhados e as fontes numeradas indicadas.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:12:07.923"
+    },
+    {
+      "chunk_index": 59,
+      "chunk_text": "A \"herança digital\" exemplifica essa mudança: ignorar a existência de ativos virtuais e chaves privadas no planejamento sucessório pode comprometer a integridade do patrimônio de famílias empresárias, exigindo uma visão preventiva que une técnica jurídica a protocolos de segurança digital.",
+      "references": [
+        "[63]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_059.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma que a herança digital exige mudança no planejamento sucessório, que ignorar ativos digitais compromete a integridade do patrimônio, que ativos virtuais dependem de chaves privadas/credenciais e podem se tornar irrecuperáveis sem acesso, e recomenda medidas preventivas como assessoria jurídica, instrumentos sucessórios e organização segura de credenciais e acessos para famílias, empresas e empresários.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:12:17.180"
+    },
+    {
+      "chunk_index": 60,
+      "chunk_text": "## **Recomendações Estratégicas e Conclusões** \n\nO biênio 2025-2026 consolidou a tecnologia como o principal vetor de transformação do Direito. Para advogados, escritórios e órgãos públicos, a conformidade não é mais um evento isolado, mas um processo de governança contínua. As principais recomendações estratégicas para enfrentar esse cenário incluem: \n\nA adoção de Inteligência Artificial generativa na advocacia deve ser pautada pela segurança. Jamais insira dados reais de clientes em versões públicas de LLMs. A opção por IAs \"Enterprise\" com contratos de proteção de dados (DPA) ou soluções locais (air-gapped) é o requisito mínimo para evitar violações éticas e multas da ANPD.",
+      "references": [
+        "[6]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_060.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia que a IA se tornou estratégica em 2026, que a adoção deve envolver governança, segurança, supervisão e proteção de dados, e que colar dados de clientes em IA pública é apontado como risco. Porém, não comprova integralmente o biênio 2025-2026 nem afirma que IAs Enterprise com DPA ou soluções locais air-gapped sejam o requisito mínimo para evitar violações éticas e multas da ANPD.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:12:27.336"
+    },
+    {
+      "chunk_index": 61,
+      "chunk_text": "A cibersegurança deve ser encarada sob a ótica da responsabilidade civil objetiva. O investimento em certificações como a ISO 27001 e a implementação de planos de resposta a incidentes são fundamentais para elidir a presunção de \"fortuito interno\" em casos de \n\nvazamento de dados.",
+      "references": [
+        "[18]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_061.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência afirma que a responsabilidade civil digital na LGPD tem natureza objetiva e que ISO 27001 e planos/controles de resposta a incidentes ajudam na proteção de dados e conformidade. Porém, não há informação de que esses investimentos sejam fundamentais para elidir uma presunção de 'fortuito interno' em casos de vazamento de dados.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:12:32.064"
+    },
+    {
+      "chunk_index": 62,
+      "chunk_text": "As empresas que operam no ambiente digital brasileiro devem realizar auditorias urgentes em seus mecanismos de verificação etária e parental, sob o risco de sanções pesadas e dano reputacional imediato com a fiscalização ativa da Lei 15.211/2025.",
+      "references": [
+        "[1]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_062.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência apoia que a Lei 15.211/2025 prevê mecanismos de verificação de idade e supervisão parental, fiscalização pela ANPD e sanções como multas, suspensão e proibição de atividades. Porém, não afirma que as empresas devam realizar auditorias urgentes, nem demonstra risco de dano reputacional imediato; além disso, a fiscalização é descrita como gradual, com monitoramento em 2026 e medidas mais rigorosas a partir de 2027.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:12:41.659"
+    },
+    {
+      "chunk_index": 63,
+      "chunk_text": "Acompanhar a tramitação do PL 2338/2023 é essencial para antecipar obrigações de transparência e governança algorítmica. A preparação para avaliações de impacto de IA será a próxima grande demanda de conformidade para o setor corporativo.",
+      "references": [
+        "[2]"
+      ],
+      "doc_path": "data/documentos/gemini-direito/result_063.md",
+      "label": "UNSUPPORTED",
+      "justification": "A evidência mostra que o PL 2338/2023 trata de transparência, governança algorítmica e avaliação de impacto algorítmico, inclusive como obrigação para sistemas de alto risco. Porém, não afirma diretamente que acompanhar sua tramitação seja essencial nem que a preparação para avaliações de impacto de IA será a próxima grande demanda de conformidade do setor corporativo.",
+      "score": 0.5,
+      "error": null,
+      "timestamp": "2026-06-23T03:12:47.033"
+    },
+    {
+      "chunk_index": 64,
+      "chunk_text": "Em conclusão, a regulação tecnológica no Brasil e no cenário internacional evoluiu para um modelo de \"responsabilidade por design\". O Direito não busca mais apenas punir o dano tecnológico após sua ocorrência, mas impor uma arquitetura de prevenção e governança que garanta que a inovação ocorra sem sacrificar os direitos fundamentais, a segurança jurídica e a dignidade humana no ambiente digital.",
+      "references": [],
+      "doc_path": "data/documentos/gemini-direito/result_064.md",
+      "label": "SUPPORTED",
+      "justification": "A evidência afirma que há amadurecimento regulatório no Brasil e no exterior com foco em responsabilidade, segurança jurídica, proteção de dados e supervisão humana; que não se trata apenas de sancionar falhas, mas de incentivar práticas que preservem a dignidade; e que empresas devem demonstrar controle, governança, documentação, avaliação contínua e atuação preventiva no uso de tecnologias.",
+      "score": 1.0,
+      "error": null,
+      "timestamp": "2026-06-23T03:12:55.064"
+    }
+  ],
+  "errors": [],
+  "summary": {
+    "total_supported": 24,
+    "total_unsupported": 38,
+    "total_contradicted": 3,
+    "total_errors": 0,
+    "overall_score": 0.6615384615384615
+  }
+}
