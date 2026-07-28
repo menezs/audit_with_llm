@@ -1,8 +1,9 @@
 [
   {
-    "text": "## Resumo Executivo \n\nNos últimos cinco anos (2021–2026), avançaram-se significativamente os LLMs multilíngues, mas desafios persistem para línguas de poucos recursos como o português. A maioria dos LLMs de ponta (e.g. GPT-4, LLaMA, BLOOM, Qwen) são arquiteturas Transformer (geralmente decodificadoras) com bilhões de parâmetros",
+    "text": "# Resumo Executivo \n\nNos últimos cinco anos (2021–2026), avançaram-se significativamente os LLMs multilíngues, mas desafios persistem para línguas de poucos recursos como o português. A maioria dos LLMs de ponta (e.g. GPT-4, LLaMA, BLOOM, Qwen) são arquiteturas Transformer (geralmente decodificadoras) com bilhões de parâmetros",
     "references": [
-      "[1]"
+      "[1]",
+      "[2]"
     ]
   },
   {
@@ -26,7 +27,8 @@
   {
     "text": ", mas esses dados de ajuste são, em grande parte, em inglês. Em termos de benchmarks, constatou-se que o português europeu é subrepresentado: avaliações multilíngues com frequência usam traduções MT (e.g. XTREME) ou corpus genéricos (Common Crawl)",
     "references": [
-      "[5]"
+      "[5]",
+      "[6]"
     ]
   },
   {
@@ -68,7 +70,8 @@
   {
     "text": "), desinformação (hallucinações em pt podem propagar fake news) e direitos autorais (controversas legais como o processo Folha vs OpenAI no Brasil sobre uso de conteúdo protegido",
     "references": [
-      "[11]"
+      "[11]",
+      "[12]"
     ]
   },
   {
@@ -98,13 +101,15 @@
   {
     "text": "). Em termos de benchmarks, comparamos GLUE/ExtraGLUE, XTREME/XTREME-R, FLORES-101, MMLU/MMLU-ProX, MASSIVE, ASSIN, BRaWaC etc, observando que apenas ExtraGLUE, MMLU-ProX e MASSIVE incluem português explicitamente",
     "references": [
-      "[7]"
+      "[7]",
+      "[16]"
     ]
   },
   {
     "text": "; muitas tarefas genéricas (NER, QA) carecem de versões em pt. Como lacunas, faltam modelos de larga escala (>10B) para pt, benchs de QA e diálogo nativos em pt, e métricas culturais-linguísticas finas. Recomenda-se: priorizar corpora em pt de alta qualidade (como GigaVerbo, ClassiCC",
     "references": [
-      "[4]"
+      "[4]",
+      "[17]"
     ]
   },
   {
@@ -168,7 +173,7 @@
     ]
   },
   {
-    "text": ". Iniciativas recentes em português (p. ex. Tucano 2 e Amália) também aplicam ajuste de instruções usando conjuntos criados por tradutores e especialistas em pt (ver seção de métodos). \n\n**==> picture [389 x 183] intentionally omitted <==**\n\n## Desafios técnicos \n\n- Dados (escassez e qualidade): Apesar de grande número de falantes, o português carece de corpora filtrados comparáveis a línguas de alta-recurso. Corpora multilíngues amplos (mC4, OSCAR, Wiki) incluem apenas modestos terabytes em pt",
+    "text": ". Iniciativas recentes em português (p. ex. Tucano 2 e Amália) também aplicam ajuste de instruções usando conjuntos criados por tradutores e especialistas em pt (ver seção de métodos). \n\n## Desafios técnicos \n\n- Dados (escassez e qualidade): Apesar de grande número de falantes, o português carece de corpora filtrados comparáveis a línguas de alta-recurso. Corpora multilíngues amplos (mC4, OSCAR, Wiki) incluem apenas modestos terabytes em pt",
     "references": [
       "[8]"
     ]
@@ -188,7 +193,8 @@
   {
     "text": ". Ainda assim, o balanceamento permanece: textos científicos e educacionais são raros; conteúdo do web (blogs, notícias) domina. A curadoria com múltiplos filtros (idioma, domínio, toxicidade) tem sido empregada",
     "references": [
-      "[4]"
+      "[4]",
+      "[21]"
     ]
   },
   {
@@ -224,7 +230,8 @@
   {
     "text": "e pode ser aplicada ao português. Ainda assim, não há solução única: treinamentos contínuos em pt (fine-tuning no idioma) tendem a melhorar desempenho",
     "references": [
-      "[22]"
+      "[22]",
+      "[21]"
     ]
   },
   {
@@ -242,7 +249,8 @@
   {
     "text": ". Além disso, otimizações de infraestrutura (atenção linear, FlashAttention) e paralelismo distribuído (DDP/FSDP) têm sido adotadas nas implementações mais recentes",
     "references": [
-      "[1]"
+      "[1]",
+      "[24]"
     ]
   },
   {
@@ -296,7 +304,8 @@
   {
     "text": ". \n\n- Desinformação: LLMs multilíngues podem criar narrativas convincentes sem verificação de fatos, potencializando fake news. Em comunidades lusófonas, onde revisão de conteúdo digital é menor, há risco aumentado de disparo de desinformação. A literatura sugere uso de grounding (ligar respostas a fontes confiáveis) e modelos de fact-checking, mas implementações para português ainda são incipientes. \n\n- Direitos Autorais e uso ético: A legalidade de usar textos protegidos em treino de LLMs é controversa. No Brasil, por exemplo, a Folha de S.Paulo entrou com ação contra OpenAI (agosto de 2025), alegando que o ChatGPT foi treinado sem autorização em conteúdos protegidos do jornal, violando direitos de reprodução e causando concorrência desleal",
     "references": [
-      "[11]"
+      "[11]",
+      "[12]"
     ]
   },
   {
@@ -320,7 +329,8 @@
   {
     "text": ", incentivando que futuras políticas de AI apoiem modelos específicos por região. \n\n## Abordagens e soluções propostas \n\n- Filtros e curadoria de dados: Projetos como ClassiCC-PT e GigaVerbo/GigaVerbo-v2 utilizam pipelines robustos de filtragem (detecção de idioma, qualidade educacional, toxicidade) para obter corpora limpos",
     "references": [
-      "[4]"
+      "[4]",
+      "[17]"
     ]
   },
   {
@@ -332,7 +342,8 @@
   {
     "text": ". Metodologias de filtragem LLM-driven (FineWeb, Textbooks need filters) surgem na literatura",
     "references": [
-      "[21]"
+      "[21]",
+      "[4]"
     ]
   },
   {
@@ -362,7 +373,8 @@
   {
     "text": ". Tais técnicas tornam possível adaptar modelos “prontos” (e.g. Qwen ou Llama) para português sem retraíno completo. \n\n- Ajuste fino multilíngue: Estudos indicam ganho ao treinar modelos base (inicialmente em inglês) com dados específicos do idioma alvo",
     "references": [
-      "[22]"
+      "[22]",
+      "[21]"
     ]
   },
   {
@@ -402,25 +414,25 @@
     ]
   },
   {
-    "text": ". \n\n## Benchmarks multilíngues e em português \n\n|||||Port.|\n|---|---|---|---|---|\n|||||coberto? /|\n|||||Observaçõe|\n|Benchmark|Ano|Tarefas|Idiomas|s|\n|GLUE|2018|Classificaçã|Inglês (9|Não inclui|\n|||o (NLI,|tasks)|PT. Base de|\n|||CoLA, etc),||muitas|\n|||QA simples||tarefas de|\n|||||NLU em|\n|||||inglês.|\n|PORTULAN|2024|Tarefas|pt-PT, pt-BR|Sim|\n|ExtraGLUE||GLUE/Super||(pt-PT/pt-BR|\n|||GLUE||). Primeiro|\n|||traduzidas||conjunto|\n|||(NLI, CoLA||GLUE-like|\n|||etc.)||completo em|\n|||||português",
+    "text": ". \n\n## Benchmarks multilíngues e em português \n\n|Benchmark|Ano|Tarefas|Idiomas|Port.<br>coberto? /<br>Observaçõe<br>s|\n|---|---|---|---|---|\n|GLUE|2018|Classificaçã<br>o (NLI,<br>CoLA, etc),<br>QA simples|Inglês (9<br>tasks)|Não inclui<br>PT. Base de<br>muitas<br>tarefas de<br>NLU em<br>inglês.|\n|PORTULAN<br>ExtraGLUE|2024|Tarefas<br>GLUE/Super<br>GLUE<br>traduzidas<br>(NLI, CoLA<br>etc.)|pt-PT, pt-BR|Sim<br>(pt-PT/pt-BR<br>). Primeiro<br>conjunto<br>GLUE-like<br>completo em<br>português",
     "references": [
       "[7]"
     ]
   },
   {
-    "text": "|\n|||||.|\n|XTREME|2020|XNLI,|40 línguas|Português|\n|||PAWS-X,|(multilíngue)|não teve|\n|||POS, NER,||conjuntos|\n|||QA (XQuAD,||dedicados|\n|||MLQA),||(foco em|\n|||Tatoeba,||idiomas|\n|||BUCC||como en, es,|\n|||||zh).|\n|XTREME-R|2022|Expande|~50 línguas|Similarment|\n|||XTREME||e não|\n|||com mais||enfatiza PT.|\n|||tarefas e|||\n|||estilos|||\n|FLORES-10|2021|Tradução|101 línguas|Inclui|\n|1||automática||Português|\n|||(conjunto de||(pt-PT e|\n|||teste||pt-BR) para|\n|||multilingue)||pares en-pt.|\n|||||Foco em|\n|||||tradução.|\n|MMLU|2021|Conhecimen|14 línguas|Inclui|\n|(Multi)||to geral e|(traduzidas)|Português|\n|||||(perguntas|\n\n|||||Port.|\n|---|---|---|---|---|\n|||||coberto? /|\n|||||Observaçõe|\n|Benchmark|Ano|Tarefas|Idiomas|s|\n|||raciocínio||traduzidas).|\n|||(57 subj.)||Mede|\n|||||desempenh|\n|||||o de|\n|||||conheciment|\n|||||o.|\n|MMLU-ProX|2023|Evolução de|29 línguas|Inclui|\n|||MMLU (29||Português|\n|||línguas)||(PT)",
+    "text": "<br>.|\n|XTREME|2020|XNLI,<br>PAWS-X,<br>POS, NER,<br>QA (XQuAD,<br>MLQA),<br>Tatoeba,<br>BUCC|40 línguas<br>(multilíngue)|<br>Português<br>não teve<br>conjuntos<br>dedicados<br>(foco em<br>idiomas<br>como en, es,<br>zh).|\n|XTREME-R|2022|Expande<br>XTREME<br>com mais<br>tarefas e<br>estilos|~50 línguas|Similarment<br>e não<br>enfatiza PT.|\n|FLORES-10<br>1|2021|Tradução<br>automática<br>(conjunto de<br>teste<br>multilingue)|101 línguas|Inclui<br>Português<br>(pt-PT e<br>pt-BR) para<br>pares en-pt.<br>Foco em<br>tradução.|\n|MMLU|2021|Conhecimen|14 línguas|Inclui|\n|(Multi)||to geral e|(traduzidas)|Português<br>(perguntas|\n\n|Benchmark|Ano|Tarefas<br>raciocínio<br>(57 subj.)|Idiomas|Port.<br>coberto? /<br>Observaçõe<br>s<br>traduzidas).<br>Mede<br>desempenh<br>o de<br>conheciment<br>o.|\n|---|---|---|---|---|\n|MMLU-ProX|2023|Evolução de<br>MMLU (29<br>línguas)|29 línguas|Inclui<br>Português<br>(PT)",
     "references": [
       "[16]"
     ]
   },
   {
-    "text": ".|\n|||||Foca em|\n|||||raciocínio de|\n|||||alto nível.|\n|MASSIVE|2023|NLU|51 línguas|Inclui|\n|||(intents/slots||Português|\n|||) para||(pt-PT)",
+    "text": ".<br>Foca em<br>raciocínio de<br>alto nível.|\n|MASSIVE|2023|NLU<br>(intents/slots<br>) para<br>assistentes<br>virtuais|51 línguas|Inclui<br>Português<br>(pt-PT)",
     "references": [
       "[16]"
     ]
   },
   {
-    "text": ".|\n|||assistentes||Conjunto|\n|||virtuais||grande (1M|\n|||||utter.) para|\n|||||diálogos.|\n|ASSIN/ASSI|2019|Similaridade|Português|Sim.|\n|N2||semântica e|(pt-BR/pt-PT|Conjuntos|\n|||entailment|)|de avaliação|\n|||em PT||criados em|\n|||||pt (SemEval|\n|||||da USP).|\n|BRaWaC|2018|Corpus web|Português|Sim (corpus|\n|(BRWeb as||massivo|(Brasil)|aberto de|\n|Corpus)||(treino LMs,||~8B tokens|\n|||não||para PT).|\n|||avaliação)||Não é|\n|||||benchmark,|\n|||||mas base de|\n|||||dados.|\n|ALBA|2026|Geração em|Português|Sim. Novo|\n|||pt-PT (8|(pt-PT)|benchmark|\n|||dimensões||qualitativo|\n|||linguísticas)||desenhado|\n|||||para|\n|||||pt-PT",
+    "text": ".<br>Conjunto<br>grande (1M<br>utter.) para<br>diálogos.|\n|ASSIN/ASSI<br>N2|2019|Similaridade<br>semântica e<br>entailment<br>em PT|Português<br>(pt-BR/pt-PT<br>)|Sim.<br>Conjuntos<br>de avaliação<br>criados em<br>pt (SemEval<br>da USP).|\n|BRaWaC<br>(BRWeb as<br>Corpus)|2018|Corpus web<br>massivo<br>(treino LMs,<br>não<br>avaliação)|Português<br>(Brasil)|Sim (corpus<br>aberto de<br>~8B tokens<br>para PT).<br>Não é<br>benchmark,<br>mas base de<br>dados.|\n|ALBA|2026|Geração em<br>pt-PT (8<br>dimensões<br>linguísticas)|Português<br>(pt-PT)|Sim. Novo<br>benchmark<br>qualitativo<br>desenhado<br>para<br>pt-PT",
     "references": [
       "[5]"
     ]
@@ -444,25 +456,25 @@
     ]
   },
   {
-    "text": ", exames escolares, e ferramentas de métrica cultural para PT. \n\n## Modelos e corpora em português \n\n||||Corpus|||\n|---|---|---|---|---|---|\n|||Parâmetr|PT||Observaç|\n|Modelo|Ano|os|(tokens)|Tipo|ões|\n|Curió|2023|~1.1B|~120B|Open-sou|Baseado|\n|(Rodrigue|||(coletados|rce|em|\n|s et al.)|||)||TinyLlama|\n||||||; obteve|\n||||||ganhos|\n||||||em|\n||||||tarefas|\n||||||pt",
+    "text": ", exames escolares, e ferramentas de métrica cultural para PT. \n\n## Modelos e corpora em português \n\n||||Corpus|||\n|---|---|---|---|---|---|\n|Modelo|Ano|Parâmetr<br>os|PT<br>(tokens)|Tipo|Observaç<br>ões|\n|Curió<br>(Rodrigue<br>s et al.)|2023|~1.1B|~120B<br>(coletados<br>)|Open-sou<br>rce|Baseado<br>em<br>TinyLlama<br>; obteve<br>ganhos<br>em<br>tarefas<br>pt",
     "references": [
       "[3]"
     ]
   },
   {
-    "text": ".|\n|Sabia 7B /|2024|7B / 65B|10B|Open-sou|Dominó|\n|65B|||(CLUWEB|rce|em|\n||||-A)||tarefas PT|\n||||||após|\n||||||continuas|\n||||||no pt",
+    "text": ".|\n|Sabia 7B /<br>65B|2024|7B / 65B|10B<br>(CLUWEB<br>-A)|Open-sou<br>rce|Dominó<br>em<br>tarefas PT<br>após<br>continuas<br>no pt",
     "references": [
       "[3]"
     ]
   },
   {
-    "text": ".|\n|GlorIA|2024|~1.3B|~120B|Open-sou|Baseado|\n|(NILC)|||(ClueWeb|rce|em|\n||||/A)||GPT-J,|\n||||||usou|\n||||||grandes|\n||||||textões de|\n||||||Web em|\n||||||pt.|\n|Tucano 2|2026|0.6B|320B|Open-sou|Modelo pt|\n|(0.6B)|||(GigaVerb|rce|puro, 49K|\n||||o-v2)||vocabs,|\n||||||outperfor|\n||||||m em|\n||||||benchmar|\n||||||ks PT",
+    "text": ".|\n|GlorIA<br>(NILC)|2024|~1.3B|~120B<br>(ClueWeb<br>/A)|Open-sou<br>rce|Baseado<br>em<br>GPT-J,<br>usou<br>grandes<br>textões de<br>Web em<br>pt.|\n|Tucano 2<br>(0.6B)|2026|0.6B|320B<br>(GigaVerb<br>o-v2)|Open-sou<br>rce|Modelo pt<br>puro, 49K<br>vocabs,<br>outperfor<br>m em<br>benchmar|\n||||||ks PT",
     "references": [
       "[4]"
     ]
   },
   {
-    "text": ".|\n\n||||Corpus|||\n|---|---|---|---|---|---|\n|||Parâmetr|PT||Observaç|\n|Modelo|Ano|os|(tokens)|Tipo|ões|\n|Tucano 2|2026|3.7B|320B|Open-sou|Modelo pt|\n|(3.7B)|||(GigaVerb|rce|puro,|\n||||o-v2)||melhores|\n||||||resultados|\n||||||em|\n||||||compreen|\n||||||são de|\n||||||texto.|\n|LLaMA-7|2023|7B|1.4T|Open-sou|Multilíngu|\n|B(Meta)|||(diversos)|rce|e, treino|\n||||||geral|\n||||||(1.4T|\n||||||tokens)|\n||||||com|\n||||||CC+Wikip|\n||||||edia.|\n|MALIA/A|2025|não|Dados|Open-sou|Foco em|\n|mália||especific.|PT-PT|rce|português|\n||||dedicados||europeu|\n||||||(criando|\n||||||benchmar|\n||||||ks|\n||||||próprios)[|\n||||||15].|\n|BLOOM|2023|176B|366B|Open-sou|Suporta|\n|(BigScien|||(multilíngu|rce|PT; foi|\n|ce)|||e)||treinado|\n||||||em 46|\n||||||línguas,|\n||||||vocabs|\n||||||grandes.|\n|GPT-4|2023|fechado|?|Fechado|Suporte pt|\n|(OpenAI)|||(diversos)||avançado;|\n||||||porém|\n||||||modelo|\n||||||proprietári|\n||||||o da|\n||||||OpenAI.|\n\nPara LLMs em português, observa-se que os modelos abertos atuais operam com parâmetros de centenas de milhões a poucos bilhões, ou seja, mais leves que os 100B+ padrões. Por exemplo, Tucano 2 (Corrêa et al. 2026) disponibilizou modelos de 0.5–3.7B treinados com 320B tokens pt",
+    "text": ".|\n\n|Modelo|Ano|Parâmetr<br>os|Corpus<br>PT<br>(tokens)|Tipo|Observaç<br>ões|\n|---|---|---|---|---|---|\n|Tucano 2<br>(3.7B)|2026|3.7B|320B<br>(GigaVerb<br>o-v2)|Open-sou<br>rce|Modelo pt<br>puro,<br>melhores<br>resultados<br>em<br>compreen<br>são de<br>texto.|\n|LLaMA-7<br>B(Meta)|2023|7B|1.4T<br>(diversos)|Open-sou<br>rce|Multilíngu<br>e, treino<br>geral<br>(1.4T<br>tokens)<br>com<br>CC+Wikip<br>edia.|\n|MALIA/A<br>mália|2025|não<br>especific.|Dados<br>PT-PT<br>dedicados|Open-sou<br>rce|Foco em<br>português<br>europeu<br>(criando<br>benchmar<br>ks<br>próprios)[<br>15].|\n|BLOOM<br>(BigScien<br>ce)|2023|176B|366B<br>(multilíngu<br>e)|Open-sou<br>rce|Suporta<br>PT; foi<br>treinado<br>em 46<br>línguas,<br>vocabs<br>grandes.|\n|GPT-4<br>(OpenAI)|2023|fechado|?<br>(diversos)|Fechado|Suporte pt<br>avançado;<br>porém<br>modelo<br>proprietári<br>o da<br>OpenAI.|\n\nPara LLMs em português, observa-se que os modelos abertos atuais operam com parâmetros de centenas de milhões a poucos bilhões, ou seja, mais leves que os 100B+ padrões. Por exemplo, Tucano 2 (Corrêa et al. 2026) disponibilizou modelos de 0.5–3.7B treinados com 320B tokens pt",
     "references": [
       "[4]"
     ]
@@ -492,9 +504,156 @@
     ]
   },
   {
-    "text": "). - Aspectos éticos: Criar guias e ferramentas em português para revisão e moderação de conteúdo gerado. Inserir cláusulas claras de privacidade e anonimização em coletas de dados. Investir em métricas de bias em pt, adaptando métodos globais (e.g. WEAT) para fonemas/vidas lusófonas. - Indústria: As empresas devem adotar licenças abertas e transparentes para LLMs que suportam pt, estimulando ecossistema local. Uso de LLMs em produto precisa de validação específica em português (testes de QA e segurança em pt). O projeto Governamental Amália exemplifica cooperação universidade-governo para superar barreiras de idioma. \n\nConclusão: Em resumo, avanços em LLMs multilíngues vêm ampliando capacidades, mas o português ainda precisa de dedicação especial: data governance, modelos dedicados, e critérios de avaliação localizados. O esforço coordenado entre academia, indústria e governos (como visto em ALBA, Amália, Tucano2) deverá continuar, preenchendo lacunas em dados, modelos e éticas para que LLMs sejam realmente úteis e seguros para a comunidade lusófona.",
+    "text": "). - Aspectos éticos: Criar guias e ferramentas em português para revisão e moderação de conteúdo gerado. Inserir cláusulas claras de privacidade e anonimização em coletas de dados. Investir em métricas de bias em pt, adaptando métodos globais (e.g. WEAT) para fonemas/vidas lusófonas. - Indústria: As empresas devem adotar licenças abertas e transparentes para LLMs que suportam pt, estimulando ecossistema local. Uso de LLMs em produto precisa de validação específica em português (testes de QA e segurança em pt). O projeto Governamental Amália exemplifica cooperação universidade-governo para superar barreiras de idioma. \n\nConclusão: Em resumo, avanços em LLMs multilíngues vêm ampliando capacidades, mas o português ainda precisa de dedicação especial: data governance, modelos dedicados, e critérios de avaliação localizados. O esforço coordenado entre academia, indústria e governos (como visto em ALBA, Amália, Tucano2) deverá continuar, preenchendo lacunas em dados, modelos e éticas para que LLMs sejam realmente úteis e seguros para a comunidade lusófona. \n\nReferências e links: (são listados abaixo todos os documentos consultados) \n\n- Almeida et al. (2025) Building High-Quality Datasets for Portuguese LLMs… – descrição de ClassiCC-PT e GigaVerbo (120B tokens)",
     "references": [
-      "[17]"
+      "[17]",
+      "[3]"
     ]
+  },
+  {
+    "text": ". \n\n- Carvalho et al. (2023) Cerebras-GPT-1.3B… – LLM galician/portuguese joint (6B palavras)",
+    "references": [
+      "[27]"
+    ]
+  },
+  {
+    "text": ". \n\n- Corrêa et al. (2025) Tucano: Advancing Neural Text Generation for Portuguese – intro ao projeto Tucano (modelos pt até 2.4B)",
+    "references": [
+      "[3]"
+    ]
+  },
+  {
+    "text": ". \n\n- Corrêa et al. (2026) Tucano 2: Better Open Source LLMs for Portuguese – 320B tokens pt, 9.3B sintéticos, modelos 0.5–3.7B",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": ". \n\n- Kazemi et al. (2024) Cultural fidelity in LLMs… – desempenho cultural de GPT-4 varia com recursos da língua",
+    "references": [
+      "[9]",
+      "[28]"
+    ]
+  },
+  {
+    "text": ". \n\n- Penedo et al. (2025) FineWeb 2.0: Scaling up Large Language Model Data Curation – sobre pipelines de filtragem (referências)",
+    "references": [
+      "[4]",
+      "[14]"
+    ]
+  },
+  {
+    "text": ". \n\n- Vieira et al. (2026) ALBA: Benchmark para Português Europeu – novo benchmark pt-PT em 8 dimensões linguísticas",
+    "references": [
+      "[5]",
+      "[6]"
+    ]
+  },
+  {
+    "text": ". \n\n- FitzGerald et al. (2023) MASSIVE: 51-Language NLU Dataset – 1M utterances em 51 línguas, inclui PT",
+    "references": [
+      "[29]"
+    ]
+  },
+  {
+    "text": "(pt-PT listado na tabela",
+    "references": [
+      "[16]"
+    ]
+  },
+  {
+    "text": "). \n\n- PORTULANExtraGLUE (BUCC 2024) – benchmark pt via MT de GLUE/SuperGLUE",
+    "references": [
+      "[7]"
+    ]
+  },
+  {
+    "text": ". \n\n- Lyu et al. (2025) Mitigating MIAs in LLMs (Findings of ACL) – LLMs memorizam dados de treino (privacidade)",
+    "references": [
+      "[10]"
+    ]
+  },
+  {
+    "text": ". \n\n- Wolters Kluwer Blog (2025) – artigo “Brazil’s first major AI copyright case”: Folha vs OpenAI (ação de 2025) sobre ChatGPT e direitos autorais",
+    "references": [
+      "[11]",
+      "[12]"
+    ]
+  },
+  {
+    "text": ". \n\n- ECO Lusa (29 Dez 2025) – “Amália com melhor desempenho em português europeu”: relatório do LLM Amália (Portugal) menciona ausência de benchmarks pt-PT",
+    "references": [
+      "[15]"
+    ]
+  },
+  {
+    "text": ".",
+    "references": [
+      "[1]"
+    ]
+  },
+  {
+    "text": "Better Open Source LLMs for Portuguese \n\nhttps://arxiv.org/html/2603.03543v1",
+    "references": [
+      "[2]"
+    ]
+  },
+  {
+    "text": "Multilingual Large Language Models: A Systematic Survey \n\nhttps://arxiv.org/html/2411.11072v1",
+    "references": [
+      "[3]"
+    ]
+  },
+  {
+    "text": "Building High-Quality Datasets for Portuguese LLMs: From Common Crawl Snapshots to Industrial-Grade Corpora \n\nhttps://arxiv.org/html/2509.08824v1",
+    "references": [
+      "[5]"
+    ]
+  },
+  {
+    "text": "ALBA: A European Portuguese Benchmark for Evaluating Language and Linguistic Dimensions in Generative LLMs \n\nhttps://arxiv.org/html/2603.26516v1",
+    "references": [
+      "[7]"
+    ]
+  },
+  {
+    "text": "PORTULAN ExtraGLUE Datasets and Models: Kick-starting a Benchmark for the Neural Processing of Portuguese \n\nhttps://aclanthology.org/2024.bucc-1.3.pdf",
+    "references": [
+      "[9]"
+    ]
+  },
+  {
+    "text": "arxiv.org \n\nhttps://arxiv.org/pdf/2410.10489",
+    "references": [
+      "[10]"
+    ]
+  },
+  {
+    "text": "aclanthology.org \n\nhttps://aclanthology.org/2025.findings-acl.1174.pdf",
+    "references": [
+      "[11]"
+    ]
+  },
+  {
+    "text": "The first major Generative AI and copyright case in Brazil: first impressions and challenges ahead | Kluwer Copyright Blog \n\nhttps://legalblogs.wolterskluwer.com/copyright-blog/the-first-major-generative-ai-and-co pyright-case-in-brazil-first-impressions-and-challenges-ahead/",
+    "references": [
+      "[14]"
+    ]
+  },
+  {
+    "text": "Aligning Large Language Models to Low-Resource Languages through LLM-Based Selective Translation: A Systematic Study \n\nhttps://arxiv.org/html/2507.14304v1",
+    "references": [
+      "[15]"
+    ]
+  },
+  {
+    "text": "Amália com melhor desempenho em português europeu face a outros modelos abertos – ECO \n\nhttps://eco.sapo.pt/2025/12/29/amalia-com-melhor-desempenho-em-portugues-europeu -face-a-outros-modelos-abertos/",
+    "references": [
+      "[16]"
+    ]
+  },
+  {
+    "text": "aclanthology.org \n\nhttps://aclanthology.org/2023.acl-long.235.pdf",
+    "references": []
   }
 ]

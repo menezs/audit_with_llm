@@ -1,8 +1,9 @@
 [
   {
-    "text": "## Principais temas tecnológicos e regulatórios \n\n## 1. Inteligência Artificial (IA) \n\n- **Conceitos:** IA engloba sistemas de aprendizado de máquina (ML) e algoritmos capazes de realizar tarefas cognitivas (visão computacional, processamento de linguagem etc.). Destacam-se IA generativa (por exemplo, modelos que criam texto ou imagens) e IA de risco, segundo classificações regulatórias. No Direito, é importante entender técnicas como redes neurais, aprendizado profundo e análise de dados, bem como os princípios de transparencia e auditabilidade dos algoritmos",
+    "text": "# Principais temas tecnológicos e regulatórios \n\n## 1. Inteligência Artificial (IA) \n\n- **Conceitos:** IA engloba sistemas de aprendizado de máquina (ML) e algoritmos capazes de realizar tarefas cognitivas (visão computacional, processamento de linguagem etc.). Destacam-se IA generativa (por exemplo, modelos que criam texto ou imagens) e IA de risco, segundo classificações regulatórias. No Direito, é importante entender técnicas como redes neurais, aprendizado profundo e análise de dados, bem como os princípios de transparencia e auditabilidade dos algoritmos",
     "references": [
-      "[1]"
+      "[1]",
+      "[2]"
     ]
   },
   {
@@ -26,7 +27,8 @@
   {
     "text": ". Assim, métodos de IA já devem obedecer à LGPD e suas sanções. Em execução, agências reguladoras brasileiras estão atentas: a ANPD incluiu IA e tecnologias emergentes entre temas prioritários de fiscalização (plano 2026–27) e opera um sandbox regulatório para testes controlados",
     "references": [
-      "[6]"
+      "[6]",
+      "[2]"
     ]
   },
   {
@@ -38,13 +40,15 @@
   {
     "text": ". Prevê diretrizes de proteção de direitos fundamentais (direito à informação, intervenção humana, não discriminação, correção de vieses) e cria o **Sistema Nacional de Regulação e Governança de IA (SIA)** , coordenado pela ANPD",
     "references": [
-      "[7]"
+      "[7]",
+      "[8]"
     ]
   },
   {
     "text": ". Há também projetos setoriais e regionais (ex.: propostas de lei estadual, resoluções municipais). \n\n- **Casos reais/precedentes:** O Judiciário já convive com IA: ex. uso de sistemas de análise preditiva de jurisprudência e de rostos em audiências. Embora ainda não haja precedentes sobre responsabilidade civil de IA no Brasil, no exterior surgem casos de discriminação algorítmica (ex.: recusa de crédito por algoritmo enviesado) e contencioso de direitos autorais de modelos generativos. No Brasil, foi noticiado bloqueio de funcionalidades de apps que treinavam IA com dados de usuários sem base legal (ex.: suspensão de funcionalidades do que vírus de rede social) pela ANPD como medida cautelar. \n\n- **Exemplos práticos:** Sistemas de IA já são usados em escritórios para triagem de documentos, pesquisa jurídica automatizada, jurimetria (estatísticas judiciais) e contratação algorítmica. Tribunais usam IA para distribuir processos ou transcrever áudios. Departamentos jurídicos testam chatbots e assistentes virtuais para atendeção e controle de prazos. Plataformas globais de contenção (YouTube, Meta etc.) aplicam IA para moderar conteúdo e recomendação. No futuro, espera-se IA para resolução de litígios online e memorandos gerados automaticamente. \n\n- **Impactos práticos:** Advogados precisam compreender como a IA funciona (para avaliar proveito e riscos). Escritórios devem orientar clientes sobre contratações de soluções de IA (avaliação de contratos de licenciamento de software de IA, garantias de performance, cláusulas de treinamento de modelo). Em investigações, ferramentas de IA auxiliam na analise de grandes volumes de dados (e-discovery e forense digital). No Judiciário, cresce a discussão sobre validade de provas algorítmicas e imperfeições de sistemas; vídeos deepfake desafiam a prova indiciária e exigem novas perícias. Em consumo e trabalho, contratos podem prever uso de IA (e.g. cláusulas de transparência em apps); riscos de discriminação por IA contratual ou seleção de pessoal com algoritmos podem gerar demandas trabalhistas e consumeristas. \n\n- **Debates doutrinários:** Discussões giram em torno da responsabilidade civil por dano causado por IA (fraude, erro autónomo de algorítmica) – em geral adaptando a teoria civil do risco – e de quem seriam os “criadores”: o programador ou o usuário de um sistema autónomo? Outra questão importante é a proteção de propriedade intelectual: se um texto ou imagem gerados por IA são inéditos, surgem questões sobre titularidade e direito autoral. Debates envolvendo laborais incluem a necessidade de revisão humana de decisões algorítmicas para garantir contradição e devido processo. A influência de vieses implícitos nos dados de treinamento e a necessidade de auditoria de algorítmica também são pontos centrais. \n\n- **Tendências futuras:** Prevêem-se regulações mais detalhadas sobre IA (e.g., eventual marcos setoriais), expansão de usos de IA em massa (assistentes virtuais, tradutores jurídicos) e avanço de padronizações internacionais (ISO/IEC 42001, 42002 de governança de IA). Internacionalmente, espera-se que o AI Act entre em vigor (previsto nos próximos anos na UE) e que outras jurisdições \n\nsigam o modelo. No Brasil, é provável a edição de decretos e resoluções complementares ao PL 2338/23, e possível criação de autoridade especializada ou instâncias de \"governança de IA\". No setor privado, aumentará o investimento em compliance de IA, insurance para riscos algorítmicos e certificações de algoritmos justos. \n\n- **Riscos e desafios jurídicos:** Advogados devem mapear riscos de compliance em IA: privacidade (ex: uso de dados pessoais sem base legal), vieses discriminatórios (proibidos pelo Direito), responsabilidade civil por resultado de algorítmo, e segurança de sistemas para evitar fraudes. No Brasil, preocupação constitucional sobre iniciativa legislativa do Executivo (o projeto do Senado delega normas à ANPD). A inovação veloz do setor faz com que leis possam ficar defasadas ao saírem do Congresso, exigindo flexibilização e reavaliação contínua de normas. \n\n- **Recomendações:** Profissionais do Direito devem estudar os princípios técnicos de IA (como funcionam redes neurais e bases de dados) e também os direitos fundamentais em jogo. Recomenda-se criar checklists de compliance de IA, capacitar equipes (cross training técnico-jurídico) e estruturar governança de IA nas organizações (comitês internos, autorregulamentação, auditorias independentes). É importante acompanhar o andamento legislativo (incluir contribuições públicas no PL 2338/2023) e conhecer tanto a regulação brasileira quanto a estrangeira (ex.: AI Act, Diretrizes O’Regan). Escritórios devem orientar clientes sobre a adequação de sistemas, inclusive sob a LGPD, e sugerir revisões contratuais que reflitam obrigações de IA (pela LGPD, pelo futuro marco de IA, ou por recomendações da ANPD). \n\n## 2. Cibersegurança \n\n- **Conceitos:** Trata-se da proteção de sistemas e dados contra ameaças digitais (malware, hacking, ransomware etc.). Envolve confidecialidade, integridade e disponibilidade da informação. Advogados precisam conhecer elementos técnicos básicos (criptografia, firewalls, planos de resposta a incidentes) e seus fundamentos legais (segurança é exigida pela LGPD). \n\n- **Histórico e regulação:** No Brasil, a segurança da informação recebeu foco no **Marco Civil da Internet** (Lei 12.965/2014, art. 10 exige que provedores guardem logs) e principalmente na LGPD (Lei 13.709/2018, art. 46 obriga adoção de medidas de segurança). Recentemente, o Poder Executivo apresentou a **Estratégia Nacional de Cibersegurança (E-Ciber)** em 2025 (Decreto 12.573/2025)",
     "references": [
-      "[9]"
+      "[9]",
+      "[10]"
     ]
   },
   {
@@ -56,7 +60,8 @@
   {
     "text": ", prevendo a cooperação público-privada, capacitação de profissionais, criação de um programa nacional de segurança digital e padrões mínimos para contratos de tecnologia",
     "references": [
-      "[12]"
+      "[12]",
+      "[13]"
     ]
   },
   {
@@ -200,7 +205,8 @@
   {
     "text": ". A Resolução CNJ 615/2025 (Judiciário) impõe governança interna: comitês, avaliações de risco, diretrizes de aquisição. No âmbito privado, surgem iniciativas voluntárias (códigos de ética algorítmica, certificação de sistemas, políticas de IA responsáveis). \n\n- **Políticas internas e normas:** Organizações devem estabelecer diretrizes claras: comitê de governança de IA, com especialistas multidisciplinares; regras de documentação de projetos de IA; avaliações de risco e impactos (p.ex. análise de vieses e segurança). Empresas podem adotar frameworks internacionais (como o \"AI Principles\" da IEEE) ou nacionais. A ANPD permitiu que agentes criem seus próprios códigos de boas práticas de IA, reconhecidos pela autoridade",
     "references": [
-      "[30]"
+      "[30]",
+      "[31]"
     ]
   },
   {
@@ -248,13 +254,15 @@
   {
     "text": ". Em termos de governança, cria o **Sistema Nacional de Regulação e Governança de IA (SIA)** coordenado pela ANPD",
     "references": [
-      "[7]"
+      "[7]",
+      "[8]"
     ]
   },
   {
     "text": ", visando integrar órgãos setoriais e acompanhar evolução tecnológica. Prevê ainda regras sobre licitude de uso de dados protegidos (autores podiam vetar treinamento de IA) – em debate na Câmara. \n\n- **Projetos relacionados:** Além do PL principal, tramita projeto de lei complementar criando formalmente o SIA/ANPD, e outras propostas isoladas abordam temas específicos (automação no trabalho, fomento à pesquisa etc.). O governo e alguns órgãos como o CNMP e tribunais editam até resoluções para suprir lacunas. \n\n- **Casos reais/precedentes:** Ainda não existem aplicações diretas do PL (ele não está em vigor). Entretanto, como antecedente prático, destacam-se casos administrativos em que a ANPD teve de julgar usos de IA sob a LGPD (ex.: suspensão de uso de dados de usuário por plataforma global) – indicando que, mesmo na vigência do PL, já se aplica LGPD a IA comercial. Fora do Brasil, a decisão do Tribunal de Justiça da União Europeia que invalidou algoritmo de reconhecimento facial (Schrems II, analogamente) serve de guia analógico para direitos fundamentais. \n\n- **Exemplos práticos:** Uma grande plataforma que usa IA para moderar conteúdo deverá, no futuro, classificar seu algorítmica segundo risco e possivelmente submeter-se a auditoria obrigatória se for “alto risco” (por exemplo, se influencia decisões de contratação). Empresas de crédito que usem scoring algorítmico deverão documentar seus modelos e permitir revisão humana em negativas automáticas (isto já é direito do titular pela LGPD e reforçado no PL). Organismos públicos usando IA terão àrea reguladores próprios sob o SIA (como PAD no estado). Consultores jurídicos orientarão clientes a elaborar “políticas de IA” internas e registrar relatórios de impacto sempre que o àmbito de uso se enquadrar nos critérios de alto risco do PL. \n\n- **Impactos para empresas e profissionais:** O marco legal de IA, quando aprovado, imporá obrigações de compliance semelhantes a leis de proteção de dados: dever de documentar fluxos algorítmicos, relatórios de transparência e auditorias peródicas. Escritórios e departamentos jurídicos deverão ajudar empresas a classificar seus sistemas, realizar DPIAs específicos de IA e elaborar políticas internas de governança. Tendem a surgir litígios sobre interpretação do que é “risco excessivo” e contestadores de vícios automatizados (direito de revisão pelo TI). As mulas extrangeiras de sanções (multas equivalentes às da GDPR) também atigem subsidiárias e filiais no Brasil. \n\n- **Principais debates:** Entre especialistas, discute-se o nível de rigidez do texto: setores de tecnologia criticam obrigações ex ante rigorosas (compliance antes \n\ndo uso), enquanto entidades de direitos questionam a retirada de proteções trabalhistas e de direitos autorais na versão aprovada. A regulação de direitos autorais em IA generativa (quem é autor de obras treinadas) é tema espinhoso – o texto permite uso de obra protegida para pesquisa, jornalismo e educação, mas traz debätes se o escopo é demasiado aberto",
     "references": [
-      "[35]"
+      "[35]",
+      "[36]"
     ]
   },
   {
@@ -300,7 +308,7 @@
     ]
   },
   {
-    "text": ". Em termos práticos, advogados transnacionais devem domínio das convergências/divergências: por exemplo, em direitos autorais de IA generativa, a UE deu veto total (os autores do EU Act podem vetar usos de suas obras), enquanto o Brasil está discutindo foco parecido",
+    "text": ". Em termos práticos, advogados transnacionais devem domínio das \n\nconvergências/divergências: por exemplo, em direitos autorais de IA generativa, a UE deu veto total (os autores do EU Act podem vetar usos de suas obras), enquanto o Brasil está discutindo foco parecido",
     "references": [
       "[36]"
     ]
@@ -308,7 +316,8 @@
   {
     "text": ". \n\n- **Ética, transparência algorítmica e accountability:** Esses temas são centrais. A regulação emergente (incluindo o PL brasileiro) reforça princípios de explicabilidade e não discriminação",
     "references": [
-      "[2]"
+      "[2]",
+      "[1]"
     ]
   },
   {
@@ -336,7 +345,85 @@
     ]
   },
   {
-    "text": ", o que exige que qualquer organi zação tenha plano para ciberataques. Em relação à investigação, profissionais do Direito se beneficiam do uso de técnicas de forense digital, colaborando com perícias para identificar responsabilida des de hackers ou insiders mal-intencionados. A cultura de segurança (conscientização, treinamento) também é recomendação estratégica: tanto advogado quanto empresas devem estar preparados para detectar fraudes eletrônicas, praticar due diligence de parceiros de TI (avaliar ciber proteção de fornecedores) e subs crição de políticas corporativas de seguranca da informacao.",
+    "text": ", o que exige que qualquer organi zação tenha plano para ciberataques. Em relação à investigação, profissionais do Direito se beneficiam do uso de técnicas de forense digital, colaborando com perícias para identificar responsabilida des de hackers ou insiders mal-intencionados. A cultura de segurança (conscientização, treinamento) também é recomendação estratégica: tanto advogado quanto empresas devem estar preparados para detectar fraudes eletrônicas, praticar due diligence de parceiros de TI (avaliar ciber proteção de fornecedores) e subs crição de políticas corporativas de seguranca da informacao. \n\n**Fontes:** Pesquisas recentes sobre regulação de IA e cibersegurança no Brasil e no exterior",
+    "references": [
+      "[41]",
+      "[3]",
+      "[16]",
+      "[2]",
+      "[14]",
+      "[42]",
+      "[37]"
+    ]
+  },
+  {
+    "text": "demonstram o panorama atualizado, incluindo legislações (Lei 15.211/2025, LGPD, PL 2338/2023), decretos (E-Ciber), resoluções (CNJ 615/2025), bem como publicações de instituições (ANPD, CNJ, HRW, CNN, blogs específicos). Esses documentos serviram de base para compilar os conceitos, impactos práticos, riscos e tendências listados acima. Cada tema foi relacionado à LGPD, responsabilidade civil, direitos fundamentais e propriedade intelectual, e ilustrado com exemplos nacionais e internacionais (comparativo Brasil-UE-EUA), conforme solicitado.",
+    "references": [
+      "[1]"
+    ]
+  },
+  {
+    "text": "Projeto de Lei 2338/2023 – Wikipédia, a enciclopédia livre https://pt.wikipedia.org/wiki/Projeto_de_Lei_2338/2023",
+    "references": [
+      "[2]"
+    ]
+  },
+  {
+    "text": "ANPD defende legislação transparente para boa governança de IA \n\nhttps://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-defende-legislacao-transparente-p ara-boa-governanca-de-ia",
+    "references": [
+      "[4]"
+    ]
+  },
+  {
+    "text": "Brazil AI Regulation Overview - Brazil | Regulations.AI - The Site on AI Laws and Regulations | Regulations.ai \n\nhttps://regulations.ai/regulations/RAI-BR-NA-SUMMARY-2026",
+    "references": [
+      "[5]"
+    ]
+  },
+  {
+    "text": "Regulamentação Da Inteligência Artificial No Brasil: Estado Atual E Perspectivas - Barbieri Advogados | Barbieri Advogados \n\nhttps://www.barbieriadvogados.com/regulamentacao-inteligencia-artificial-brasil/",
+    "references": [
+      "[9]"
+    ]
+  },
+  {
+    "text": "E-Ciber (Estratégia Nacional de Cibersegurança) — Gabinete de Segurança Institucional \n\nhttps://www.gov.br/gsi/pt-br/assuntos/seguranca-da-informacao-e-cibernetica/estrategianacional-de-ciberseguranca-eciber",
+    "references": [
+      "[10]"
+    ]
+  },
+  {
+    "text": "DECRETO Nº 12.573, DE 4 DE AGOSTO DE 2025 - DECRETO Nº 12.573, DE 4 DE AGOSTO DE 2025 - DOU - Imprensa Nacional \n\nhttps://www.in.gov.br/web/dou/-/decreto-n-12.573-de-4-de-agosto-de-2025-646200784",
+    "references": [
+      "[11]"
+    ]
+  },
+  {
+    "text": "Marco legal da cibersegurança começa a ser analisado no Senado — Rádio Senado \n\nhttps://www12.senado.leg.br/radio/1/noticia/2025/10/06/marco-legal-da-cibersegurancacomeca-a-ser-analisado-no-senado",
+    "references": [
+      "[14]"
+    ]
+  },
+  {
+    "text": "Comunicação de Incidente de Segurança \n\nhttps://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-d e-incidente-de-seguranca-cis",
+    "references": [
+      "[16]"
+    ]
+  },
+  {
+    "text": "Estatuto Digital da Criança e do Adolescente (Lei nº 15.211/2025) entra em vigor em 17 de março de 2026 \n\nhttps://www.machadomeyer.com.br/pt/inteligencia-juridica/publicacoes-ij/direito-digital/e statuto-digital-da-crianca-e-do-adolescente-lei-n-15-211-2025-entra-em-vigor-em-17-demarco-de-2026",
+    "references": [
+      "[37]"
+    ]
+  },
+  {
+    "text": "O papel da IA na popularização de LegalTechs no Brasil \n\nhttps://www.mattosfilho.com.br/unico/ia-popularizacao-legaltechs-brasil/",
+    "references": [
+      "[42]"
+    ]
+  },
+  {
+    "text": "O que é o ECA Digital? Documento entra em vigor nesta terça (17) | CNN Brasil \n\nhttps://www.cnnbrasil.com.br/tecnologia/o-que-e-o-eca-digital-documento-entra-em-vigo r-nesta-terca-17/",
     "references": []
   }
 ]
